@@ -6,7 +6,7 @@ logic — the freezer in `system_server`, the vendor app that restricts autostar
 the thermal/power daemon — with a link to the dump each one was read from on
 [the Android Dumps archive](https://dumps.tadiphone.dev/).
 
-400 files across 119 dumps, 86 of them Android 13 or newer, covering 23 OEM families.
+614 files across 172 dumps, 140 of them Android 13 or newer, covering 23 OEM families.
 
 ## What is in each CSV
 
@@ -73,29 +73,29 @@ Consequences, which shape the data here:
 
 | OEM | skin | dumps | files | tiers | Android |
 | --- | --- | --- | --- | --- | --- |
-| [OPPO / OnePlus / Realme](csv/coloros.csv) | ColorOS / OxygenOS / Realme UI | 7 | 40 | high:2, low:2, mid:2, untiered:1 | 15, 16, 17 |
-| [Xiaomi / Redmi / POCO](csv/hyperos.csv) | MIUI / HyperOS | 8 | 55 | high:2, low:2, mid:2, untiered:2 | 14, 15, 17 |
-| [Samsung](csv/oneui.csv) | One UI | 6 | 22 | high:2, low:2, mid:2 | 15, 16 |
+| [OPPO / OnePlus / Realme](csv/coloros.csv) | ColorOS / OxygenOS / Realme UI | 13 | 74 | high:4, low:4, mid:4, untiered:1 | 14, 15, 16, 17 |
+| [Xiaomi / Redmi / POCO](csv/hyperos.csv) | MIUI / HyperOS | 14 | 104 | high:4, low:4, mid:4, untiered:2 | 13, 14, 15, 17 |
+| [Samsung](csv/oneui.csv) | One UI | 12 | 45 | high:4, low:4, mid:4 | 14, 15, 16 |
 | [Honor](csv/magicos.csv) | MagicOS | 2 | 6 | mid:2 | 16 |
 | [Huawei](csv/emui.csv) | EMUI / HarmonyOS | 2 | 10 | untiered:2 | 12 |
 | [vivo / iQOO](csv/funtouch.csv) | Funtouch OS / OriginOS | 3 | 17 | high:3 | 14, 16 |
-| [Tecno / Infinix / itel](csv/hios.csv) | HiOS / XOS / itel OS | 5 | 16 | low:5 | 13, 14 |
-| [ASUS](csv/zenui.csv) | ZenUI / ROG UI | 6 | 30 | high:2, low:2, mid:2 | 13, 14, 15, 16 |
-| [Meizu](csv/flyme.csv) | Flyme | 4 | 23 | high:2, low:2 | 14, 15 |
-| [Motorola](csv/myux.csv) | My UX | 6 | 17 | high:2, low:2, mid:2 | 16, 17, 18, 9 |
-| [Lenovo](csv/zui.csv) | ZUI | 6 | 21 | high:2, low:2, mid:2 | 13, 14, 17 |
-| [nubia / RedMagic](csv/myos.csv) | MyOS / RedMagic OS | 4 | 12 | high:2, mid:2 | 13, 14, 15 |
+| [Tecno / Infinix / itel](csv/hios.csv) | HiOS / XOS / itel OS | 5 | 16 | low:5 | 13, 14, 8 |
+| [ASUS](csv/zenui.csv) | ZenUI / ROG UI | 9 | 46 | high:2, low:3, mid:4 | 13, 14, 15, 16 |
+| [Meizu](csv/flyme.csv) | Flyme | 7 | 40 | high:4, low:3 | 14, 15 |
+| [Motorola](csv/myux.csv) | My UX | 11 | 31 | high:4, low:3, mid:4 | 15, 16, 17 |
+| [Lenovo](csv/zui.csv) | ZUI | 11 | 38 | high:3, low:4, mid:4 | 13, 14, 17 |
+| [nubia / RedMagic](csv/myos.csv) | MyOS / RedMagic OS | 6 | 19 | high:4, mid:2 | 13, 14, 15 |
 | [ZTE](csv/zte.csv) | MyOS | 2 | 6 | untiered:2 | 12 |
-| [HMD / Nokia](csv/hmdnokia.csv) | near-AOSP | 4 | 11 | low:2, mid:2 | 15 |
-| [Sony](csv/sony.csv) | near-AOSP | 6 | 12 | high:2, low:2, mid:2 | 13, 14, 15, 16 |
-| [Nothing](csv/nothing.csv) | Nothing OS | 5 | 5 | high:2, low:1, mid:2 | 15, 16, 17 |
-| [Google Pixel](csv/pixel.csv) | Pixel / AOSP | 4 | 8 | high:2, mid:2 | 16, 17 |
+| [HMD / Nokia](csv/hmdnokia.csv) | near-AOSP | 8 | 21 | low:4, mid:4 | 14, 15 |
+| [Sony](csv/sony.csv) | near-AOSP | 10 | 22 | high:3, low:3, mid:4 | 13, 14, 15, 16 |
+| [Nothing](csv/nothing.csv) | Nothing OS | 9 | 11 | high:4, low:1, mid:4 | 15, 16, 17 |
+| [Google Pixel](csv/pixel.csv) | Pixel / AOSP | 8 | 14 | high:4, mid:4 | 15, 16, 17 |
 | [LG](csv/lgux.csv) | LG UX | 3 | 6 | high:2, mid:1 | 13 |
-| [Fairphone](csv/fairphone.csv) | near-AOSP | 3 | 8 | low:1, mid:2 | 13, 14, 16 |
+| [Fairphone](csv/fairphone.csv) | near-AOSP | 4 | 11 | low:1, mid:3 | 13, 14, 16 |
 | [Black Shark](csv/joyui.csv) | JOYUI | 2 | 9 | untiered:2 | 11, 12 |
 | [TCL](csv/tclui.csv) | TCL UI | 2 | 4 | untiered:2 | 11 |
 | [AOSP reference](csv/aosp.csv) | AOSP | 1 | 2 | untiered:1 | 13 |
-| [long-tail OEMs](csv/others.csv) | vendor Android forks | 28 | 60 | low:5, untiered:23 | 10, 11, 12, 13, 14, 15, 8, 9, ? |
+| [long-tail OEMs](csv/others.csv) | vendor Android forks | 28 | 62 | low:5, untiered:23 | 10, 11, 12, 13, 14, 15, 5, 8, 9 |
 
 Near-AOSP vendors (Pixel, Nothing, Sony, HMD/Nokia, Fairphone) legitimately come
 out thin: their background management *is* AOSP's `CachedAppOptimizer`, App

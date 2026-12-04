@@ -61,7 +61,7 @@
  "oppo": {
   "a1601": {
    "ref": "full_oppo6750_15331-user-5.1-LMY47I-1577332894-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/oppo/a1601 - 1 build \u00b7 latest: full_oppo6750_15331-user 5.1 LMY47I 1577332894 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -70,7 +70,7 @@
   },
   "a1603": {
    "ref": "full_oppo6582_15093-user-5.1-LMY47I-1490702528-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/oppo/a1603 - 1 build \u00b7 latest: Add system for full_oppo6582_15093-user 5.1 LMY47I 1490702528 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -79,7 +79,7 @@
   },
   "a33w": {
    "ref": "full_oppo6582_15093-user-5.1-LMY47I-1551842523-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/oppo/a33w - 1 build \u00b7 latest: Add system for full_oppo6582_15093-user 5.1 LMY47I 1551842523 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -88,7 +88,7 @@
   },
   "a37fw": {
    "ref": "msm8916_64-user-5.1.1-LMY47V-eng.root.20190711.032745-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/oppo/a37fw - 2 builds \u00b7 latest: Add system for msm8916_64-user 5.1.1 LMY47V eng.root.20161014.182551 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -98,7 +98,7 @@
   },
   "a73t": {
    "ref": "full_oppo6763_17031-user-7.1.1-N6F26Q-1569264842-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/oppo/a73t - 1 build \u00b7 latest: Add system for full_oppo6763_17031-user 7.1.1 N6F26Q 1569264842 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -107,7 +107,7 @@
   },
   "cph1609": {
    "ref": "full_oppo6750_16391-user-6.0-MRA58K-1577469416-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/oppo/cph1609 - 1 build \u00b7 latest: full_oppo6750_16391-user 6.0 MRA58K 1577469416 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -116,7 +116,7 @@
   },
   "cph1613": {
    "ref": "msm8952_64-user-6.0.1-MMB29M-eng.root.20190307.100547-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/oppo/cph1613 - 2 builds \u00b7 latest: msm8952_64-user 6.0.1 MMB29M eng.root.20190307.100547 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -126,7 +126,7 @@
   },
   "cph1707": {
    "ref": "sdm660_64-user-7.1.1-NMF26X-eng.root.20200711.020053-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/oppo/cph1707 - 1 build \u00b7 latest: sdm660_64-user 7.1.1 NMF26X eng.root.20200711.020053 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -146,7 +146,7 @@
   },
   "cph1823": {
    "ref": "full_oppo6771_18311-user-8.1.0-O11019-1572104148-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/oppo/cph1823 - 1 build \u00b7 latest: Add system for full_oppo6771_18311-user 8.1.0 O11019 1572104148 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -201,7 +201,7 @@
   },
   "cph1893": {
    "ref": "sdm660_64-user-8.1.0-OPM1.171019.011-eng.root.20190926.161506-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/oppo/cph1893 - 3 builds \u00b7 latest: Add system for sdm660_64-user 8.1.0 OPM1.171019.011 eng.root.20190926.161506 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -212,7 +212,7 @@
   },
   "cph1909": {
    "ref": "full_oppo6765_18511-user-8.1.0-O11019-1616154336-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/oppo/cph1909 - 1 build \u00b7 latest: full_oppo6765_18511-user 8.1.0 O11019 1616154336 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -994,7 +994,7 @@
   },
   "paft00": {
    "ref": "sdm845-user-8.1.0-OPM1.171019.026-eng.root.20180801.012954-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/oppo/paft00 - 1 build \u00b7 latest: Add sdm845-user 8.1.0 OPM1.171019.026 eng.root.20180801.012954 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -1003,7 +1003,7 @@
   },
   "pbcm10": {
    "ref": "sdm660_64-user-8.1.0-OPM1.171019.011-eng.root.20190827.030246-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/oppo/pbcm10 - 1 build \u00b7 latest: Add sdm660_64-user 8.1.0 OPM1.171019.011 eng.root.20190827.030246 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -1062,7 +1062,7 @@
  "oneplus": {
   "a0001": {
    "ref": "bacon-user-5.1.1-LMY47V-1436811304-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/oneplus/a0001 - 2 builds \u00b7 latest: bacon-user-5.1.1-LMY47V-1436811304-release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -1123,7 +1123,7 @@
   },
   "oneplus2": {
    "ref": "OnePlus2-user-6.0.1-MMB29M-7-dev-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/oneplus/oneplus2 - 1 build \u00b7 latest: OnePlus2-user 6.0.1 MMB29M 7 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -1251,8 +1251,23 @@
    ]
   },
   "oneplus7pro": {
-   "error": "no refs",
-   "title": ""
+   "ref": "qssi-user-12-SKQ1.211113.001-P.202303221510-release-keys",
+   "android": 12,
+   "title": "dumps/oneplus/oneplus7pro - 25 builds \u00b7 latest: qssi-user 12 SKQ1.211113.001 P.202303221510 release-keys",
+   "nrefs": 11,
+   "all_refs": [
+    "OnePlus7Pro-user-10-QKQ1.190716.003-2101212056-release-keys",
+    "qssi-user-11-RKQ1.201022.002-2206162227-release-keys",
+    "qssi-user-11-RKQ1.201022.002-2206171030-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202206222011-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202208011307-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202208171858-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202210112115-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202212132005-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202301251815-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202302151402-release-keys",
+    "qssi-user-12-SKQ1.211113.001-P.202303221510-release-keys"
+   ]
   },
   "oneplus7pro_ch": {
    "ref": "qssi-user-11-RKQ1.201022.002-2101110951-release-keys",
@@ -3173,7 +3188,7 @@
   },
   "rmx1831": {
    "ref": "full_oppo6771_18611-user-8.1.0-O11019-1556007842-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/realme/rmx1831 - 1 build \u00b7 latest: full_oppo6771_18611-user 8.1.0 O11019 1556007842 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -3556,7 +3571,7 @@
  "xiaomi": {
   "achilles": {
    "ref": "achilles-user-7.1.1-NMF26X-7.6.14-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/achilles - 1 build \u00b7 latest: Add achilles-user 7.1.1 NMF26X 7.6.14 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -3738,7 +3753,7 @@
   },
   "cancro": {
    "ref": "cancro-user-6.0.1-MMB29M-V10.1.1.0.MXDCNFI-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/xiaomi/cancro - 1 build \u00b7 latest: Add system for cancro-user 6.0.1 MMB29M V10.1.1.0.MXDCNFI release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -3747,7 +3762,7 @@
   },
   "cappu": {
    "ref": "cappu-user-7.0-NRD90M-V10.2.1.0.NCICNXM-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/cappu - 3 builds \u00b7 latest: Add cappu-user 7.0 NRD90M 9.7.18 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -3758,7 +3773,7 @@
   },
   "capricorn": {
    "ref": "capricorn-user-8.0.0-OPR1.170623.032-V11.0.2.0.OAGCNXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/capricorn - 2 builds \u00b7 latest: Add system for capricorn-user 8.0.0 OPR1.170623.032 V11.0.2.0.OAGCNXM release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -3781,7 +3796,7 @@
   },
   "centaur": {
    "ref": "centaur-user-7.1.1-NMF26X-7.7.15-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/centaur - 1 build \u00b7 latest: Add centaur-user 7.1.1 NMF26X 7.7.15 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -3865,7 +3880,7 @@
   },
   "clover": {
    "ref": "clover-user-8.1.0-OPM1.171019.019-V10.3.2.0.ODJCNXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/clover - 3 builds \u00b7 latest: clover-user 8.1.0 OPM1.171019.019 V10.3.2.0.ODJCNXM release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -4023,7 +4038,7 @@
   },
   "dangalfhd": {
    "ref": "dangalFHD-user-8.1.0-OPM1.171019.011-1637-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/dangalfhd - 1 build \u00b7 latest: Add dangalFHD-user 8.1.0 OPM1.171019.011 1637 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -4032,7 +4047,7 @@
   },
   "dangaluhd": {
    "ref": "dangalUHD-user-8.1.0-OPM1.171019.011-1808-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/dangaluhd - 1 build \u00b7 latest: Add dangalUHD-user 8.1.0 OPM1.171019.011 1808 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -4181,7 +4196,7 @@
   },
   "gemini": {
    "ref": "gemini-user-8.0.0-OPR1.170623.032-V10.2.2.0.OAAMIXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/gemini - 3 builds \u00b7 latest: Add system for gemini-user 8.0.0 OPR1.170623.032 V10.2.2.0.OAAMIXM release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -4285,7 +4300,7 @@
   },
   "hm2014811": {
    "ref": "2014811-user-4.4.4-KTU84P-HM2014811-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/xiaomi/hm2014811 - 1 build \u00b7 latest: 2014811-user 4.4.4 KTU84P HM2014811 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -4322,7 +4337,7 @@
   },
   "ido": {
    "ref": "ido-user-5.1.1-LMY47V-V9.6.2.0.LAIMIFD-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/xiaomi/ido - 2 builds \u00b7 latest: ido-user 5.1.1 LMY47V V7.5.2.0.LAIMIDE release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -4350,7 +4365,7 @@
   },
   "jasmine": {
    "ref": "jasmine-user-8.1.0-OPM1.171019.011-V9.6.5.0.ODIMIFE-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/jasmine - 4 builds \u00b7 latest: Add xiaomi/jasmine/jasmine_sprout:8.1.0/OPM1.171019.011/8.9.20:user/release-keys",
    "nrefs": 4,
    "all_refs": [
@@ -4411,7 +4426,7 @@
   },
   "kenzo": {
    "ref": "kenzo-user-6.0.1-MMB29M-V10.2.1.0.MHOMIXM-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/xiaomi/kenzo - 1 build \u00b7 latest: kenzo-user 6.0.1 MMB29M V10.2.1.0.MHOMIXM release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -4429,7 +4444,7 @@
   },
   "land": {
    "ref": "land-user-6.0.1-MMB29M-V10.2.2.0.MALMIXM-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/xiaomi/land - 1 build \u00b7 latest: Add system for land-user 6.0.1 MMB29M V10.2.2.0.MALMIXM release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -4486,7 +4501,7 @@
   },
   "lithium": {
    "ref": "lithium-user-8.0.0-OPR1.170623.032-V10.2.1.0.OAHMIXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/lithium - 5 builds \u00b7 latest: lithium-user 6.0.1 MXB48T 7.1.5 release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -4559,7 +4574,7 @@
   },
   "markw": {
    "ref": "markw-user-6.0.1-MMB29M-V10.2.2.0.MBEMIXM-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/xiaomi/markw - 1 build \u00b7 latest: Add system for markw-user 6.0.1 MMB29M V10.2.2.0.MBEMIXM release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -4605,7 +4620,7 @@
   },
   "meri": {
    "ref": "song-user-7.1.2-N2G47J-9.7.4-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/meri - 1 build \u00b7 latest: Add song-user 7.1.2 N2G47J 9.7.4 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -4626,7 +4641,7 @@
   },
   "mi_lx04": {
    "ref": "mi_lx04-userdebug-8.1.0-O11019-1588591077-test-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/mi_lx04 - 2 builds \u00b7 latest: mi_lx04-userdebug 8.1.0 O11019 1588591077 test-keys",
    "nrefs": 2,
    "all_refs": [
@@ -4636,7 +4651,7 @@
   },
   "mido": {
    "ref": "mido-user-7.0-NRD90M-V11.0.2.0.NCFMIXM-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/mido - 5 builds \u00b7 latest: mido-user 7.0 NRD90M V11.0.2.0.NCFCNXM release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -4770,7 +4785,7 @@
   },
   "natrium": {
    "ref": "natrium-user-8.0.0-OPR1.170623.032-V11.0.2.0.OBGCNXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/natrium - 5 builds \u00b7 latest: Add system for natrium-user 8.0.0 OPR1.170623.032 V11.0.2.0.OBGCNXM release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -4799,7 +4814,7 @@
   },
   "nikel": {
    "ref": "nikel-user-6.0-MRA58K-V10.2.2.0.MBFCNXM-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/xiaomi/nikel - 1 build \u00b7 latest: nikel-user 6.0 MRA58K V10.2.2.0.MBFCNXM release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -5135,7 +5150,7 @@
   },
   "riva": {
    "ref": "riva-user-8.1.0-OPM1.171019.026-V11.0.2.0.OCKMIXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/riva - 4 builds \u00b7 latest: Add system for riva-user 8.1.0 OPM1.171019.026 V11.0.2.0.OCKMIXM release-keys",
    "nrefs": 4,
    "all_refs": [
@@ -5147,7 +5162,7 @@
   },
   "rolex": {
    "ref": "rolex-user-7.1.2-N2G47H-V10.2.3.0.NCCMIXM-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/rolex - 1 build \u00b7 latest: Add rolex-user 7.1.2 N2G47H V10.2.3.0.NCCMIXM release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -5156,7 +5171,7 @@
   },
   "rosy": {
    "ref": "rosy-user-8.1.0-OPM1.171019.026-9.7.11-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/rosy - 3 builds \u00b7 latest: rosy-user 7.1.2 N2G47H V9.2.3.0.NDAMIEK release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -5231,7 +5246,7 @@
   },
   "santoni": {
    "ref": "santoni-user-7.1.2-N2G47H-V11.0.2.0.NAMMIXM-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/santoni - 5 builds \u00b7 latest: Add system for santoni-user 7.1.2 N2G47H 9.6.20 release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -5244,7 +5259,7 @@
   },
   "scorpio": {
    "ref": "scorpio-user-8.0.0-OPR1.170623.032-V10.2.1.0.OADMIXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/scorpio - 1 build \u00b7 latest: Add scorpio-user 8.0.0 OPR1.170623.032 V10.2.1.0.OADMIXM release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -5299,7 +5314,7 @@
   },
   "song": {
    "ref": "song-user-7.1.2-N2G47J-9.7.18-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/song - 1 build \u00b7 latest: Add song-user 7.1.2 N2G47J 9.7.18 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -5354,7 +5369,7 @@
   },
   "taurus": {
    "ref": "taurus-user-4.1.1-JRO03L-JLB54.0-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/xiaomi/taurus - 1 build \u00b7 latest: Add taurus-user 4.1.1 JRO03L JLB54.0 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -5393,7 +5408,7 @@
   },
   "tiare": {
    "ref": "tiare-user-8.1.0-OPM1.171019.026-V10.2.22.0.OCLMIXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/tiare - 5 builds \u00b7 latest: tiare-user 8.1.0 OPM1.171019.026 V10.2.19.0.OCLINXM release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -5406,7 +5421,7 @@
   },
   "tiffany": {
    "ref": "tiffany-user-8.1.0-OPM1.171019.019-9.9.24-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/tiffany - 2 builds \u00b7 latest: Add tiffany-user 8.1.0 OPM1.171019.019 9.9.24 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -5416,7 +5431,7 @@
   },
   "tissot": {
    "ref": "tissot-user-8.1.0-OPM1.171019.026-V9.6.5.0.ODHMIFE-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/tissot - 1 build \u00b7 latest: Add tissot-user 8.1.0 OPM1.171019.026 V9.6.5.0.ODHMIFE release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -5463,7 +5478,7 @@
   },
   "ugg": {
    "ref": "ugg-user-7.1.2-N2G47H-V11.0.2.0.NDKMIXM-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/ugg - 3 builds \u00b7 latest: Add system for ugg-user 7.1.2 N2G47H V11.0.2.0.NDKMIXM release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -5474,7 +5489,7 @@
   },
   "ugglite": {
    "ref": "ugglite-user-7.1.2-N2G47H-V11.0.2.0.NDFCNXM-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/xiaomi/ugglite - 3 builds \u00b7 latest: Add system for ugglite-user 7.1.2 N2G47H V11.0.2.0.NDFCNXM release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -5595,7 +5610,7 @@
   },
   "vince": {
    "ref": "vince-user-8.1.0-OPM1.171019.019-V10.0.4.0.OEGMIFH-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/vince - 3 builds \u00b7 latest: vince-user 8.1.0 OPM1.171019.019 8.4.24 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -5606,7 +5621,7 @@
   },
   "vince_global": {
    "ref": "vince-user-8.1.0-OPM1.171019.019-V11.0.2.0.OEGMIXM-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/xiaomi/vince_global - 1 build \u00b7 latest: Add system for vince-user 8.1.0 OPM1.171019.019 V11.0.2.0.OEGMIXM release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -5627,7 +5642,7 @@
   },
   "virgo": {
    "ref": "virgo_lte_ct-user-4.4.4-KTU84P-5.12.4-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/xiaomi/virgo - 1 build \u00b7 latest: Add virgo_lte_ct-user 4.4.4 KTU84P 5.12.4 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -6857,7 +6872,7 @@
   },
   "rango": {
    "ref": "rango-userdebug-11-RTT0.210630.002-373-release-keys",
-   "android": 11,
+   "android": null,
    "title": "dumps/redmi/rango - 1 build \u00b7 latest: rango-userdebug 11 RTT0.210630.002 373 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -7877,7 +7892,7 @@
  "vivo": {
   "1716": {
    "ref": "msm8953_64-user-8.1.0-OPM1.171019.026-eng.compil.20200103.190502-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1716 - 3 builds \u00b7 latest: Add system for msm8953_64-user 8.1.0 OPM1.171019.026 eng.compil.20200103.190502 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -7888,7 +7903,7 @@
   },
   "1718": {
    "ref": "msm8953_64-user-8.1.0-OPM1.171019.026-eng.compil.20190929.183333-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1718 - 1 build \u00b7 latest: Add system for msm8953_64-user 8.1.0 OPM1.171019.026 eng.compil.20190929.183333 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -7915,7 +7930,7 @@
   },
   "1726": {
    "ref": "full_k62v1_64_bsp-user-8.1.0-O11019-1569335232-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1726 - 1 build \u00b7 latest: Add system for full_k62v1_64_bsp-user 8.1.0 O11019 1569335232 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -7934,7 +7949,7 @@
   },
   "1802": {
    "ref": "full_k62v1_64_bsp-user-8.1.0-O11019-1569335325-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1802 - 1 build \u00b7 latest: Add system for full_k62v1_64_bsp-user 8.1.0 O11019 1569335325 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -7952,7 +7967,7 @@
   },
   "1808": {
    "ref": "full_k62v1_64_bsp-user-8.1.0-O11019-1574044599-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1808 - 2 builds \u00b7 latest: Add system for full_k62v1_64_bsp-user 8.1.0 O11019 1574044599 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -7962,7 +7977,7 @@
   },
   "1812": {
    "ref": "full_k61v1_64_bsp-user-8.1.0-O11019-1582031891-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1812 - 2 builds \u00b7 latest: Add system for full_k61v1_64_bsp-user 8.1.0 O11019 1582031891 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -7972,7 +7987,7 @@
   },
   "1815": {
    "ref": "full_k62v1_64_bsp-user-8.1.0-O11019-1578284320-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1815 - 2 builds \u00b7 latest: Add system for full_k62v1_64_bsp-user 8.1.0 O11019 1578284320 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -8001,7 +8016,7 @@
   },
   "1820": {
    "ref": "full_k62v1_64_bsp-user-8.1.0-O11019-1582655164-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/1820 - 3 builds \u00b7 latest: Add system for full_k62v1_64_bsp-user 8.1.0 O11019 1582655164 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -8350,7 +8365,7 @@
   },
   "pd1522a": {
    "ref": "msm8952_64-user-5.1.1-LMY47V-eng.compiler.20180719.124538-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/vivo/pd1522a - 1 build \u00b7 latest: Add msm8952_64-user 5.1.1 LMY47V eng.compiler.20180719.124538 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -8359,7 +8374,7 @@
   },
   "pd1718": {
    "ref": "full_bbk6763_66_n1-user-7.1.1-N6F26Q-1558951606-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/vivo/pd1718 - 1 build \u00b7 latest: Add system for full_bbk6763_66_n1-user 7.1.1 N6F26Q 1558951606 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -8387,7 +8402,7 @@
   },
   "pd1732cf_ex": {
    "ref": "full_k61v1_64_bsp-user-8.1.0-O11019-1563155832-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/pd1732cf_ex - 1 build \u00b7 latest: Add full_k61v1_64_bsp-user 8.1.0 O11019 1563155832 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -8414,7 +8429,7 @@
   },
   "pd1818c": {
    "ref": "full_k62v1_64_bsp-user-8.1.0-O11019-1561720574-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vivo/pd1818c - 1 build \u00b7 latest: Add full_k62v1_64_bsp-user 8.1.0 O11019 1561720574 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -9459,7 +9474,7 @@
   },
   "a3xelte": {
    "ref": "a3xeltexx-user-5.1.1-LMY47X-A310FXXU1AOL7-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/a3xelte - 1 build \u00b7 latest: a3xeltexx-user 5.1.1 LMY47X A310FXXU1AOL7 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -9468,7 +9483,7 @@
   },
   "a3y17lte": {
    "ref": "a3y17ltexx-user-8.0.0-R16NW-A320FXXS7CTI1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/a3y17lte - 1 build \u00b7 latest: a3y17ltexx-user 8.0.0 R16NW A320FXXS7CTI1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -9578,7 +9593,7 @@
   },
   "a5xelte": {
    "ref": "a5xeltexx-user-7.0-NRD90M-A510FXXS8CSF6-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/a5xelte - 1 build \u00b7 latest: Add system for a5xeltexx-user 7.0 NRD90M A510FXXS8CSF6 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -9587,7 +9602,7 @@
   },
   "a5y17lte": {
    "ref": "a5y17ltexx-user-8.0.0-R16NW-A520FXXUCCSK2-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/a5y17lte - 1 build \u00b7 latest: Add system for a5y17ltexx-user 8.0.0 R16NW A520FXXUCCSK2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -9811,7 +9826,7 @@
   },
   "c7ltechn": {
    "ref": "c7ltezh-user-8.0.0-R16NW-C7000ZHS3CRJ1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/c7ltechn - 2 builds \u00b7 latest: c7ltezh-user 7.0 NRD90M C7000ZHU3BRG1 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -9821,7 +9836,7 @@
   },
   "c7proltechn": {
    "ref": "c7proltezc-user-8.0.0-R16NW-C7010ZCS3CSC1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/c7proltechn - 2 builds \u00b7 latest: c7proltezc-user 8.0.0 R16NW C7010ZCS3CSC1 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -9831,7 +9846,7 @@
   },
   "coreprimevelte": {
    "ref": "coreprimeveltexx-user-5.1.1-LMY48B-G361FXXU1APB1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/coreprimevelte - 1 build \u00b7 latest: coreprimeveltexx-user 5.1.1 LMY48B G361FXXU1APB1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -9976,7 +9991,7 @@
   },
   "dream2qltesq": {
    "ref": "dream2qltesq-user-7.0-NRD90M-G955USQU1AQC9-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/dream2qltesq - 1 build \u00b7 latest: Add dream2qltesq-user 7.0 NRD90M G955USQU1AQC9 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10124,7 +10139,7 @@
   },
   "goyavewifi": {
    "ref": "goyavewifixx-user-4.4.4-KTU84P-T113XXS0AQC2-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/samsung/goyavewifi - 1 build \u00b7 latest: goyavewifixx-user 4.4.4 KTU84P T113XXS0AQC2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10133,7 +10148,7 @@
   },
   "gracelte": {
    "ref": "graceltexx-user-6.0.1-MMB29K-FA60_N930FXXU2APK3-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/samsung/gracelte - 1 build \u00b7 latest: graceltexx-user 6.0.1 MMB29K FA60_N930FXXU2APK3 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10151,7 +10166,7 @@
   },
   "grandpplte": {
    "ref": "grandpplteins-user-6.0.1-MMB29T-G532GDDU1APL1-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/samsung/grandpplte - 1 build \u00b7 latest: grandpplteins-user 6.0.1 MMB29T G532GDDU1APL1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10325,7 +10340,7 @@
   },
   "gtaxllte": {
    "ref": "gtaxlltexx-user-8.1.0-M1AJQ-T585XXU6CTI1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/gtaxllte - 1 build \u00b7 latest: gtaxlltexx-user 8.1.0 M1AJQ T585XXU6CTI1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10353,7 +10368,7 @@
   },
   "gts28vewifi": {
    "ref": "gts28vewifixx-user-7.0-NRD90M-T713XXS2BSG1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/gts28vewifi - 1 build \u00b7 latest: gts28vewifixx-user 7.0 NRD90M T713XXS2BSG1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10468,7 +10483,7 @@
   },
   "gvlteatt": {
    "ref": "gvlteub-user-5.1.1-LMY47X-FA51_T677AUBU1APH1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/gvlteatt - 1 build \u00b7 latest: gvlteub-user 5.1.1 LMY47X FA51_T677AUBU1APH1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10477,7 +10492,7 @@
   },
   "ha3g": {
    "ref": "ha3gxx-user-5.0-LRX21V-N900XXSEBRH3-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/ha3g - 2 builds \u00b7 latest: ha3gub-user 5.0 LRX21V N900UBUEBOK1 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -10487,7 +10502,7 @@
   },
   "hero2lte": {
    "ref": "hero2ltexx-user-8.0.0-R16NW-G935FXXS7ETAB-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/hero2lte - 1 build \u00b7 latest: Add system for hero2ltexx-user 8.0.0 R16NW G935FXXS7ETAB release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10496,7 +10511,7 @@
   },
   "hero2qlteue": {
    "ref": "hero2qlteue-user-8.0.0-R16NW-G935UUESBCTA3-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/hero2qlteue - 1 build \u00b7 latest: Add system for hero2qlteue-user 8.0.0 R16NW G935UUESBCTA3 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10505,7 +10520,7 @@
   },
   "herolte": {
    "ref": "heroltexx-user-8.0.0-R16NW-G930FXXS8ETC9-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/herolte - 1 build \u00b7 latest: heroltexx-user 8.0.0 R16NW G930FXXS8ETC9 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10514,7 +10529,7 @@
   },
   "heroqltespr": {
    "ref": "heroqltespr-user-8.0.0-R16NW-G930PVPS9CSD1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/heroqltespr - 1 build \u00b7 latest: Add system for heroqltespr-user 8.0.0 R16NW G930PVPS9CSD1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10523,7 +10538,7 @@
   },
   "hlteatt": {
    "ref": "hlteuc-user-4.2.2-JDQ39-N900AUCUAMGP-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/samsung/hlteatt - 1 build \u00b7 latest: hlteuc-user 4.2.2 JDQ39 N900AUCUAMGP release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10532,7 +10547,7 @@
   },
   "j1x3g": {
    "ref": "j1x3gxx-user-5.1.1-LMY47V-J120HXXU0ARB1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/j1x3g - 1 build \u00b7 latest: j1x3gxx-user 5.1.1 LMY47V J120HXXU0ARB1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10541,7 +10556,7 @@
   },
   "j2corelte": {
    "ref": "j2coreltecis-user-8.1.0-M1AJB-J260FXXU9AUD3-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/j2corelte - 1 build \u00b7 latest: j2coreltecis-user 8.1.0 M1AJB J260FXXU9AUD3 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10550,7 +10565,7 @@
   },
   "j2y18lte": {
    "ref": "j2y18lteser-user-7.1.1-NMF26X-J250FXWU2ATL1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/j2y18lte - 2 builds \u00b7 latest: j2y18lteser-user 7.1.1 NMF26X J250FXWU2ATL1 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -10560,7 +10575,7 @@
   },
   "j3xlte": {
    "ref": "j3xltejt-user-5.1.1-LMY47V-J320FXXU0ARL2-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/j3xlte - 1 build \u00b7 latest: Add system for j3xltejt-user 5.1.1 LMY47V J320FXXU0ARL2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10569,7 +10584,7 @@
   },
   "j3xproltechn": {
    "ref": "j3xproltezc-user-5.1.1-LMY47X-J3110ZCS1ARG2-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/j3xproltechn - 1 build \u00b7 latest: Add system for j3xproltezc-user 5.1.1 LMY47X J3110ZCS1ARG2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10588,7 +10603,7 @@
   },
   "j4corelte": {
    "ref": "j4corelteub-user-8.1.0-M1AJB-J410GUBS1ASK5-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/j4corelte - 2 builds \u00b7 latest: Add system for j4coreltejx-user 8.1.0 M1AJB J410FXXS2ASI2 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -10628,7 +10643,7 @@
   },
   "j5xnlte": {
    "ref": "j5xnltexx-user-7.1.1-NMF26X-J510FNXXS3BTI1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/j5xnlte - 1 build \u00b7 latest: j5xnltexx-user 7.1.1 NMF26X J510FNXXS3BTI1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10637,7 +10652,7 @@
   },
   "j5y17lte": {
    "ref": "j5y17ltexx-user-8.1.0-M1AJQ-J530FXXU5BSG1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/j5y17lte - 3 builds \u00b7 latest: Add system for j5y17ltexx-user 8.1.0 M1AJQ J530FXXU5BSE2 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -10666,7 +10681,7 @@
   },
   "j7popeltetmo": {
    "ref": "j7popeltetmo-user-7.0-NRD90M-FA70_J727TUVU3ARA1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/j7popeltetmo - 1 build \u00b7 latest: j7popeltetmo-user 7.0 NRD90M FA70_J727TUVU3ARA1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10727,7 +10742,7 @@
   },
   "jactivelte": {
    "ref": "jactiveltexx-user-5.0.1-LRX22C-I9295XXSDQD6-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/jactivelte - 1 build \u00b7 latest: jactiveltexx-user 5.0.1 LRX22C I9295XXSDQD6 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10736,7 +10751,7 @@
   },
   "jflte": {
    "ref": "jfltexx-user-5.0.1-LRX22C-I9505XXUPQG1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/jflte - 1 build \u00b7 latest: jfltexx-user 5.0.1 LRX22C I9505XXUPQG1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10745,7 +10760,7 @@
   },
   "jfltecan": {
    "ref": "jfltevl-user-5.0.1-LRX22C-I337MVLSGQB1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/jfltecan - 1 build \u00b7 latest: jfltevl-user 5.0.1 LRX22C I337MVLSGQB1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10754,7 +10769,7 @@
   },
   "jfltespr": {
    "ref": "jfltespr-user-5.0.1-LRX22C-L720VPSGPL1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/jfltespr - 1 build \u00b7 latest: jfltespr-user 5.0.1 LRX22C L720VPSGPL1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10763,7 +10778,7 @@
   },
   "jfvelte": {
    "ref": "jfveltexx-user-5.0.1-LRX22C-I9515XXU1BQD2-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/jfvelte - 2 builds \u00b7 latest: jfveltexx-user 5.0.1 LRX22C I9515XXS1BPL2 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -10773,7 +10788,7 @@
   },
   "kellyltechn": {
    "ref": "kellyltezc-user-7.1.1-NMF26X-W2018ZCU1ARH1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/kellyltechn - 1 build \u00b7 latest: kellyltezc-user 7.1.1 NMF26X W2018ZCU1ARH1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10782,7 +10797,7 @@
   },
   "klteattactive": {
    "ref": "klteattactive-user-4.4.2-KOT49H-G870AUCU0AND7-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/samsung/klteattactive - 1 build \u00b7 latest: klteattactive-user 4.4.2 KOT49H G870AUCU0AND7 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10791,7 +10806,7 @@
   },
   "kmini3g": {
    "ref": "kmini3gxx-user-6.0.1-MMB29M-G800HXXS1CRJ2-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/samsung/kmini3g - 1 build \u00b7 latest: kmini3gxx-user 6.0.1 MMB29M G800HXXS1CRJ2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10800,7 +10815,7 @@
   },
   "lt02wifi": {
    "ref": "lt02wifixx-user-4.4.2-KOT49H-T210XXBPJ2-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/samsung/lt02wifi - 1 build \u00b7 latest: lt02wifixx-user 4.4.2 KOT49H T210XXBPJ2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -10809,7 +10824,7 @@
   },
   "m0": {
    "ref": "m0xx-user-4.3-JSS15J-I9300XXUGNJ2-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/samsung/m0 - 1 build \u00b7 latest: Add system for m0xx-user 4.3 JSS15J I9300XXUGNJ2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11023,7 +11038,7 @@
   },
   "noblelte": {
    "ref": "nobleltejv-user-7.0-NRD90M-N920CXXS5CRH2-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/noblelte - 1 build \u00b7 latest: nobleltejv-user 7.0 NRD90M N920CXXS5CRH2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11045,7 +11060,7 @@
   },
   "o5prolte": {
    "ref": "o5proltedd-user-7.1.1-NMF26X-G550FYXXU1CRF1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/o5prolte - 1 build \u00b7 latest: o5proltedd-user 7.1.1 NMF26X G550FYXXU1CRF1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11054,7 +11069,7 @@
   },
   "on5xelte": {
    "ref": "on5xeltejv-user-8.0.0-R16NW-G570FXXS3CTF2-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/on5xelte - 3 builds \u00b7 latest: on5xeltejv-user 6.0.1 MMB29K G570FXXU1AQH6 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -11065,7 +11080,7 @@
   },
   "on7xelte": {
    "ref": "on7xeltedd-user-7.0-NRD90M-G610FDXU1BQK2-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/on7xelte - 2 builds \u00b7 latest: on7xeltedd-user 7.0 NRD90M G610FDXU1BQK2 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -11117,7 +11132,7 @@
   },
   "p4noterf": {
    "ref": "p4noterfxx-user-4.4.2-KOT49H-N8000XXSDQA1-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/samsung/p4noterf - 1 build \u00b7 latest: p4noterfxx-user 4.4.2 KOT49H N8000XXSDQA1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11147,7 +11162,7 @@
   },
   "phoenix": {
    "ref": "S88661AA1-user-8.1.0-OPM1.171019.026-G6200ZCU0ARK1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/phoenix - 1 build \u00b7 latest: Add system for S88661AA1-user 8.1.0 OPM1.171019.026 G6200ZCU0ARK1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11356,7 +11371,7 @@
   },
   "sc-02h": {
    "ref": "hero2qltedcm-user-8.0.0-R16NW-SC02HOMU1CSI1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/samsung/sc-02h - 1 build \u00b7 latest: hero2qltedcm-user 8.0.0 R16NW SC02HOMU1CSI1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11458,7 +11473,7 @@
   },
   "vivaltods5m": {
    "ref": "vivaltods5mjv-user-4.4.2-KOT49H-G313HYXXU0ANK1-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/samsung/vivaltods5m - 1 build \u00b7 latest: vivaltods5mjv-user 4.4.2 KOT49H G313HYXXU0ANK1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11554,7 +11569,7 @@
   },
   "zenlte": {
    "ref": "zenltexx-user-5.1.1-LMY47X-FA51_G928FXXU5ARH1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/zenlte - 1 build \u00b7 latest: Add system for zenltexx-user 5.1.1 LMY47X FA51_G928FXXU5ARH1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11563,7 +11578,7 @@
   },
   "zenlteatt": {
    "ref": "zenlteuc-user-5.1.1-LMY47X-FA51_G928AUCU5ARA1-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/samsung/zenlteatt - 1 build \u00b7 latest: Add system for zenlteuc-user 5.1.1 LMY47X FA51_G928AUCU5ARA1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11572,7 +11587,7 @@
   },
   "zeroflte": {
    "ref": "zerofltexx-user-7.0-NRD90M-G920FXXS6ETI6-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/samsung/zeroflte - 1 build \u00b7 latest: zerofltexx-user 7.0 NRD90M G920FXXS6ETI6 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11632,7 +11647,7 @@
   },
   "hwcun-u6582": {
    "ref": "j8280_n6-user-4.4.2-KOT49H-eng.builder.1498128900-test-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/huawei/hwcun-u6582 - 1 build \u00b7 latest: j8280_n6-user 4.4.2 KOT49H eng.builder.1498128900 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11671,7 +11686,7 @@
   },
   "p30": {
    "ref": "aeon6580_weg_l_l300-user-5.1-LMY47I-1555741941-test-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/huawei/p30 - 1 build \u00b7 latest: Add system for aeon6580_weg_l_l300-user 5.1 LMY47I 1555741941 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -11680,7 +11695,7 @@
   },
   "sturgeon": {
    "ref": "sturgeon-user-7.1.1-NWD1.171016.002-4398992-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/huawei/sturgeon - 1 build \u00b7 latest: Add system for sturgeon-user 7.1.1 NWD1.171016.002 4398992 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12050,7 +12065,7 @@
  "infinix": {
   "infinix-x650": {
    "ref": "full_x650_h8029-user-8.1.0-O11019-1565806766-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/infinix/infinix-x650 - 1 build \u00b7 latest: Add system for full_x650_h8029-user 8.1.0 O11019 1565806766 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12381,7 +12396,7 @@
   },
   "x601": {
    "ref": "full_rlk6753_65_n-user-7.0-NRD90M-1490348724-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/infinix/x601 - 1 build \u00b7 latest: full_rlk6753_65_n-user 7.0 NRD90M 1490348724 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12390,7 +12405,7 @@
   },
   "x604": {
    "ref": "full_X604_H633-user-8.1.0-O11019-1530155744-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/infinix/x604 - 1 build \u00b7 latest: Add full_X604_H633-user 8.1.0 O11019 1530155744 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12401,7 +12416,7 @@
  "itel": {
   "itel-a14": {
    "ref": "sp7731e_1h20_native-user-8.1.0-OPM2.171019.012-06252253-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/itel/itel-a14 - 1 build \u00b7 latest: Add system for sp7731e_1h20_native-user 8.1.0 OPM2.171019.012 06252253 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12419,7 +12434,7 @@
   },
   "itel-a662l": {
    "ref": "A662L-SU370ABCD-12.0-GL-20230312V369",
-   "android": 12,
+   "android": null,
    "title": "dumps/itel/itel-a662l - 1 build \u00b7 latest: A662L-SU370ABCD-12.0-GL-20230312V369",
    "nrefs": 1,
    "all_refs": [
@@ -12509,7 +12524,7 @@
   },
   "itel-w5504": {
    "ref": "W5504-user-8.1.0-OPM2.171019.012-272-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/itel/itel-w5504 - 1 build \u00b7 latest: Add system for W5504-user 8.1.0 OPM2.171019.012 272 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12538,7 +12553,7 @@
  "camfone": {
   "hero_12": {
    "ref": "sn15k_64v8_gofu_osea-user-8.1.0-OPM2.171019.012-43517-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/camfone/hero_12 - 1 build \u00b7 latest: Add system for sn15k_64v8_gofu_osea-user 8.1.0 OPM2.171019.012 43517 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12547,7 +12562,7 @@
   },
   "hero_13": {
    "ref": "Hero_13-user-8.1.0-OPM2.171019.012-37112-release-keys",
-   "android": 13,
+   "android": 8,
    "title": "dumps/camfone/hero_13 - 1 build \u00b7 latest: Add system for Hero_13-user 8.1.0 OPM2.171019.012 37112 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12556,7 +12571,7 @@
   },
   "hero_h5_plus": {
    "ref": "Hero_H5_Plus-user-8.1.0-O21019-1537320351-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/camfone/hero_h5_plus - 1 build \u00b7 latest: Add system for Hero_H5_Plus-user 8.1.0 O21019 1537320351 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12565,7 +12580,7 @@
   },
   "hero_h9": {
    "ref": "sp9832a_2h11_4mvoltesea_tee-user-7.0-NRD90M-1519743583-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/camfone/hero_h9 - 1 build \u00b7 latest: Add system for sp9832a_2h11_4mvoltesea_tee-user 7.0 NRD90M 1519743583 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12574,7 +12589,7 @@
   },
   "hero_se2": {
    "ref": "Hero_SE2-user-8.1.0-OPM2.171019.012-48210-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/camfone/hero_se2 - 1 build \u00b7 latest: Add system for Hero_SE2-user 8.1.0 OPM2.171019.012 48210 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12583,7 +12598,7 @@
   },
   "hero_se3_max": {
    "ref": "full_k80hd_bsp_fwv_512m-user-8.1.0-O11019-1543458028-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/camfone/hero_se3_max - 1 build \u00b7 latest: Add system for full_k80hd_bsp_fwv_512m-user 8.1.0 O11019 1543458028 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12639,7 +12654,7 @@
   },
   "asus_a002": {
    "ref": "WW_Phone-user-7.0-NRD90M-14.1600.1805.51-20180626-release-keys",
-   "android": 14,
+   "android": 7,
    "title": "dumps/asus/asus_a002 - 1 build \u00b7 latest: WW_Phone-user 7.0 NRD90M 14.1600.1805.51-20180626 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12648,7 +12663,7 @@
   },
   "asus_a002_2": {
    "ref": "WW_Phone-user-7.0-NRD90M-14.1610.1802.18-20180321-release-keys",
-   "android": 14,
+   "android": 7,
    "title": "dumps/asus/asus_a002_2 - 1 build \u00b7 latest: WW_Phone-user 7.0 NRD90M 14.1610.1802.18-20180321 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12868,7 +12883,7 @@
   },
   "asus_p00j": {
    "ref": "VZW_ASUS_P00J-user-8.0.0-OPR1.170623.032-VZW_ASUS_P00J-V5.1.5-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/asus/asus_p00j - 1 build \u00b7 latest: VZW_ASUS_P00J-user 8.0.0 OPR1.170623.032 VZW_ASUS_P00J-V5.1.5 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12894,8 +12909,8 @@
    ]
   },
   "asus_x00ld_1": {
-   "ref": "msm8937_64-user-8.1.0-OPM1.171019.011-15.0400.1910.518-0-release-keys",
-   "android": 15,
+   "ref": "msm8937_64-user-9-PKQ1.181203.001-16.0200.1907.19-20190708-release-keys",
+   "android": 9,
    "title": "dumps/asus/asus_x00ld_1 - 2 builds \u00b7 latest: msm8937_64-user 8.1.0 OPM1.171019.011 15.0400.1910.518-0 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -12962,7 +12977,7 @@
   },
   "asus_z00e_2": {
    "ref": "WW_Phone-user-6.0.1-MMB29P-13.1010.1612.53-20170202-release-keys",
-   "android": 13,
+   "android": 6,
    "title": "dumps/asus/asus_z00e_2 - 1 build \u00b7 latest: WW_Phone-user 6.0.1 MMB29P 13.1010.1612.53-20170202 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12971,7 +12986,7 @@
   },
   "asus_z01h_1": {
    "ref": "Z01H-user-8.0.0-OPR1.170623.026-WW_user_80.30.76.74_20190319-release-keys",
-   "android": 11,
+   "android": 8,
    "title": "dumps/asus/asus_z01h_1 - 3 builds \u00b7 latest: Z01H-user 7.1.1 NMF26F WW_user_71.60.139.30_20180306 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -12982,7 +12997,7 @@
   },
   "asus_z01kd_1": {
    "ref": "WW_Phone-user-8.0.0-OPR1.170623.032-15.0610.1909.39-0-release-keys",
-   "android": 15,
+   "android": 8,
    "title": "dumps/asus/asus_z01kd_1 - 1 build \u00b7 latest: WW_Phone-user 8.0.0 OPR1.170623.032 15.0610.1909.39-0 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -12991,7 +13006,7 @@
   },
   "asus_z01m_1": {
    "ref": "Z01M-user-7.1.1-NMF26F-WW_user_71.50.395.99_20190918-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/asus/asus_z01m_1 - 1 build \u00b7 latest: Z01M-user 7.1.1 NMF26F WW_user_71.50.395.99_20190918 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13000,7 +13015,7 @@
   },
   "asus_z01qd_1": {
    "ref": "WW_Phone-user-8.1.0-OPM1.171019.026-15.1630.1903.89-0-release-keys",
-   "android": 15,
+   "android": 8,
    "title": "dumps/asus/asus_z01qd_1 - 3 builds \u00b7 latest: Add CN_Phone-user 8.1.0 OPM1.171019.026 15.1630.1903.90-0 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -13086,7 +13101,7 @@
   },
   "p00c_2": {
    "ref": "JP_P00C-user-7.0-NRD90M-JP_P00C-V5.3.20-20171229-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/asus/p00c_2 - 1 build \u00b7 latest: JP_P00C-user 7.0 NRD90M JP_P00C-V5.3.20-20171229 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13136,8 +13151,8 @@
    ]
   },
   "ww_x00pd": {
-   "ref": "E300L_WW-user-8.0.0-OPR1.170623.032-19-release-keys",
-   "android": 19,
+   "ref": "E300L_WW-user-8.0.0-OPR1.170623.032-90-release-keys",
+   "android": 8,
    "title": "dumps/asus/ww_x00pd - 5 builds \u00b7 latest: E300L_WW-user 8.0.0 OPR1.170623.032 90 release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -13149,8 +13164,8 @@
    ]
   },
   "ww_x00rd": {
-   "ref": "A306-user-8.0.0-OPR1.170623.032-17-release-keys",
-   "android": 17,
+   "ref": "msm8937_64-user-9-PPR1.180610.009-16.07.1907.408-20190726-release-keys",
+   "android": 9,
    "title": "dumps/asus/ww_x00rd - 3 builds \u00b7 latest: A306-user 8.0.0 OPR1.170623.032 17 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -13160,8 +13175,8 @@
    ]
   },
   "x00hd_4": {
-   "ref": "msm8937_64-user-8.1.0-OPM1.171019.011-15.2016.1909.526-1-release-keys",
-   "android": 15,
+   "ref": "msm8937_64-user-9-PKQ1.181203.001-16.0200.1907.18-20190817-release-keys",
+   "android": 9,
    "title": "dumps/asus/x00hd_4 - 3 builds \u00b7 latest: Add system for msm8937_64-user 7.1.1 NMF26F 14.2016.1807.375-20180730 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -13227,7 +13242,7 @@
   },
   "z010": {
    "ref": "WW_Phone-user-6.0.1-MMB29P-13.8.26.110-20180110-release-keys",
-   "android": 13,
+   "android": 6,
    "title": "dumps/asus/z010 - 1 build \u00b7 latest: Add system for WW_Phone-user 6.0.1 MMB29P 13.8.26.110-20180110 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13255,7 +13270,7 @@
   },
   "z01r": {
    "ref": "Z01R-user-8.0.0-OPR1.170623.032-WW_user_80.11.37.49_20180606-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/asus/z01r - 1 build \u00b7 latest: Add Z01R-user 8.0.0 OPR1.170623.032 WW_user_80.11.37.49_20180606 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13274,7 +13289,7 @@
   },
   "za550kl": {
    "ref": "A306-user-8.0.0-OPR1.170623.032-69-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/asus/za550kl - 2 builds \u00b7 latest: Add system for A306-user 8.0.0 OPR1.170623.032 69 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -13297,7 +13312,7 @@
  "meizu": {
   "15": {
    "ref": "meizu_15_CN-user-7.1.1-NGI77B-1569405428-release-keys",
-   "android": 15,
+   "android": 7,
    "title": "dumps/meizu/15 - 5 builds \u00b7 latest: Add system for meizu_15_CN-user 7.1.1 NGI77B 1569405428 release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -13310,7 +13325,7 @@
   },
   "15plus": {
    "ref": "Meizu_15Plus_CN-user-7.0-NRD90M-1523520245-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/meizu/15plus - 1 build \u00b7 latest: Add Meizu_15Plus_CN-user 7.0 NRD90M 1523520245 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13343,7 +13358,7 @@
   },
   "16thplus": {
    "ref": "meizu_16thPlus_CN-user-8.1.0-OPM1.171019.026-1572924246-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/meizu/16thplus - 2 builds \u00b7 latest: Add system for meizu_16thPlus_CN-user 8.1.0 OPM1.171019.026 1572924246 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -13372,7 +13387,7 @@
   },
   "m15": {
    "ref": "Meizu_M15_CN-user-7.1.2-N2G47H-1555439922-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/meizu/m15 - 1 build \u00b7 latest: Add system for Meizu_M15_CN-user 7.1.2 N2G47H 1555439922 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13381,7 +13396,7 @@
   },
   "m1822": {
    "ref": "meizu_M1822_CN-user-8.1.0-OPM1.171019.026-1574132388-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/meizu/m1822 - 1 build \u00b7 latest: Add system for meizu_M1822_CN-user 8.1.0 OPM1.171019.026 1574132388 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13390,7 +13405,7 @@
   },
   "m1852": {
    "ref": "meizu_M1852_CN-user-8.1.0-OPM1.171019.026-1575272080-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/meizu/m1852 - 1 build \u00b7 latest: Add system for meizu_M1852_CN-user 8.1.0 OPM1.171019.026 1575272080 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13399,7 +13414,7 @@
   },
   "m1e": {
    "ref": "meizu_M1E-user-6.0-MRA58K-1482289808-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/meizu/m1e - 1 build \u00b7 latest: meizu_M1E-user 6.0 MRA58K 1482289808 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13408,7 +13423,7 @@
   },
   "m2": {
    "ref": "meizu_m2-user-5.1-LMY47D-1552275154-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/meizu/m2 - 1 build \u00b7 latest: Add system for meizu_m2-user 5.1 LMY47D 1552275154 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13417,7 +13432,7 @@
   },
   "m2481": {
    "ref": "qssi_64-userdebug-14-UKQ1.230917.001-1706070675-test-keys",
-   "android": 14,
+   "android": null,
    "title": "dumps/meizu/m2481 - 1 build \u00b7 latest: qssi_64-userdebug 14 UKQ1.230917.001 1706070675 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13426,7 +13441,7 @@
   },
   "m2note": {
    "ref": "meizu_m2note-user-5.1-LMY47D-1555411023-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/meizu/m2note - 1 build \u00b7 latest: meizu_m2note-user 5.1 LMY47D 1555411023 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13435,7 +13450,7 @@
   },
   "m3max": {
    "ref": "meizu_M3Max-user-6.0-MRA58K-1477625270-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/meizu/m3max - 1 build \u00b7 latest: meizu_M3Max-user 6.0 MRA58K 1477625270 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13444,7 +13459,7 @@
   },
   "m5note": {
    "ref": "M1621-user-6.0-MRA58K-1490176951-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/meizu/m5note - 1 build \u00b7 latest: M1621-user 6.0 MRA58K 1490176951 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13485,8 +13500,15 @@
    ]
   },
   "meizu17": {
-   "error": "no refs",
-   "title": ""
+   "ref": "qssi-user-11-QKQ1.200223.002-1616440705-release-keys",
+   "android": 11,
+   "title": "dumps/meizu/meizu17 - 3 builds \u00b7 latest: qssi-user 10 QKQ1.200223.002 1611672362 release-keys",
+   "nrefs": 3,
+   "all_refs": [
+    "qssi-user-10-QKQ1.200223.002-1605678843-release-keys",
+    "qssi-user-10-QKQ1.200223.002-1611672362-release-keys",
+    "qssi-user-11-QKQ1.200223.002-1616440705-release-keys"
+   ]
   },
   "meizu17pro": {
    "ref": "qssi-user-13-TKQ1.221114.001-1686084544-release-keys",
@@ -13624,7 +13646,7 @@
   },
   "meizu_m5": {
    "ref": "meizu_M5-user-6.0-MRA58K-1494477473-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/meizu/meizu_m5 - 1 build \u00b7 latest: meizu_M5-user 6.0 MRA58K 1494477473 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13633,7 +13655,7 @@
   },
   "meizuc9pro": {
    "ref": "SM1802A03_A-user-8.1.0-OPM2.171019.012-23-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/meizu/meizuc9pro - 1 build \u00b7 latest: Add system for SM1802A03_A-user 8.1.0 OPM2.171019.012 23 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13642,7 +13664,7 @@
   },
   "meizum6t": {
    "ref": "Meizu_M6T-user-7.0-NRD90M-1570608172-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/meizu/meizum6t - 2 builds \u00b7 latest: Add system for Meizu_M6T-user 7.0 NRD90M 1570608172 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -13670,7 +13692,7 @@
   },
   "meizunote8": {
    "ref": "meizu_note8_EEA-user-8.1.0-OPM1.171019.026-1563415055-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/meizu/meizunote8 - 1 build \u00b7 latest: Add meizu_note8_EEA-user 8.1.0 OPM1.171019.026 1563415055 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13697,7 +13719,7 @@
   },
   "mx4": {
    "ref": "meizu_mx4-user-5.1-LMY47I-1514879487-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/meizu/mx4 - 1 build \u00b7 latest: Add system for meizu_mx4-user 5.1 LMY47I 1514879487 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13716,7 +13738,7 @@
   },
   "pro6plus": {
    "ref": "meizu_PRO6Plus-user-7.0.0-NRD90M-m96.Flyme_8.0.1573754082-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/meizu/pro6plus - 2 builds \u00b7 latest: meizu_PRO6Plus-user 7.0.0 NRD90M m96.Flyme_7.0.1533805452 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -13726,7 +13748,7 @@
   },
   "pro7plus": {
    "ref": "meizu_PRO7Plus_CN-user-7.0-NRD90M-1571742948-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/meizu/pro7plus - 1 build \u00b7 latest: Add system for meizu_PRO7Plus_CN-user 7.0 NRD90M 1571742948 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13735,7 +13757,7 @@
   },
   "u10": {
    "ref": "meizu_U10-user-6.0-MRA58K-1474911011-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/meizu/u10 - 1 build \u00b7 latest: meizu_U10-user 6.0 MRA58K 1474911011 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13744,7 +13766,7 @@
   },
   "u20": {
    "ref": "meizu_U20-user-6.0-MRA58K-1473213776-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/meizu/u20 - 1 build \u00b7 latest: meizu_U20-user 6.0 MRA58K 1473213776 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13753,7 +13775,7 @@
   },
   "x8": {
    "ref": "meizu_X8-user-8.1.0-OPM1.171019.026-1556996821-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/meizu/x8 - 1 build \u00b7 latest: Add system for meizu_X8-user 8.1.0 OPM1.171019.026 1556996821 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13773,7 +13795,7 @@
   },
   "angler": {
    "ref": "angler-user-8.1.0-OPM7.181205.001-5080180-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/google/angler - 2 builds \u00b7 latest: Add angler-user 7.0 NPD90G 3051502 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -13783,7 +13805,7 @@
   },
   "arrow": {
    "ref": "arrow-userdebug-16-BGQ1.260715.001-15861848-test-keys",
-   "android": 16,
+   "android": null,
    "title": "dumps/google/arrow - 1 build \u00b7 latest: arrow-userdebug 16 BGQ1.260715.001 15861848 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13815,7 +13837,7 @@
   },
   "baracus": {
    "ref": "baracus-user-7.0-NRT1.240624.004-12020658-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/google/baracus - 1 build \u00b7 latest: baracus-user 7.0 NRT1.240624.004 12020658 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -13940,7 +13962,7 @@
   },
   "bullhead": {
    "ref": "bullhead-user-8.1.0-OPM7.181205.001-5080180-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/google/bullhead - 5 builds \u00b7 latest: bullhead-user 7.1.1 N4F26U 3757780 release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -14052,7 +14074,7 @@
   },
   "deb": {
    "ref": "razorg-user-6.0.1-MOB30X-3036618-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/google/deb - 1 build \u00b7 latest: razorg-user 6.0.1 MOB30X 3036618 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14061,7 +14083,7 @@
   },
   "dragon": {
    "ref": "ryu-user-8.1.0-OPM8.190605.005-5749003-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/google/dragon - 1 build \u00b7 latest: Add ryu-user 8.1.0 OPM8.190605.005 5749003 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14070,7 +14092,7 @@
   },
   "emu64a": {
    "ref": "13-TE1A.240213.009-12342917-dev-keys",
-   "android": 13,
+   "android": null,
    "title": "dumps/google/emu64a - 1 build \u00b7 latest: 13 TE1A.240213.009 12342917 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14079,7 +14101,7 @@
   },
   "emulator64_arm64": {
    "ref": "sdk_gphone64_arm64-userdebug-Sv2-SPP4.211001.003-7816532-dev-keys",
-   "android": 12,
+   "android": null,
    "title": "dumps/google/emulator64_arm64 - 3 builds \u00b7 latest: sdk_gphone64_arm64-userdebug 12 S2B2.211203.006 8015633 dev-keys",
    "nrefs": 3,
    "all_refs": [
@@ -14090,7 +14112,7 @@
   },
   "emulator_arm64": {
    "ref": "sdk_gwear_arm64-userdebug-11-RWD7.220207.002-8175913-dev-keys",
-   "android": 11,
+   "android": null,
    "title": "dumps/google/emulator_arm64 - 1 build \u00b7 latest: sdk_gwear_arm64-userdebug 11 RWD7.220207.002 8175913 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14111,7 +14133,7 @@
   },
   "flo": {
    "ref": "razor-user-6.0.1-MOB30X-3036618-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/google/flo - 3 builds \u00b7 latest: razor-user 6.0.1 MOB30M 2862625 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -14122,7 +14144,7 @@
   },
   "flounder_lte": {
    "ref": "volantisg-user-7.1.1-N4F27P-4333386-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/google/flounder_lte - 1 build \u00b7 latest: volantisg-user 7.1.1 N4F27P 4333386 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14131,7 +14153,7 @@
   },
   "fugu": {
    "ref": "fugu-user-8.0.0-OPR6.170623.021-4312005-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/google/fugu - 4 builds \u00b7 latest: fugu-user 8.0.0 OPR6.170623.021 4312005 release-keys",
    "nrefs": 4,
    "all_refs": [
@@ -14189,7 +14211,7 @@
   },
   "generic_x86_64_arm64": {
    "ref": "sdk_gphone_x86_64_arm64-userdebug-11-RPB1.200504.020-6557529-dev-keys",
-   "android": 11,
+   "android": null,
    "title": "dumps/google/generic_x86_64_arm64 - 2 builds \u00b7 latest: Add the remnants for sdk_gphone_x86_64_arm64-userdebug 11 RPB1.200504.020 6557529 dev-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14199,7 +14221,7 @@
   },
   "glass-1": {
    "ref": "glass_1-user-4.4.2-XRV72-1223935-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/google/glass-1 - 26 builds \u00b7 latest: glass_1-user 4.0.4 XRS68 813833 release-keys",
    "nrefs": 10,
    "all_refs": [
@@ -14217,7 +14239,7 @@
   },
   "glass-2": {
    "ref": "glass_2_oem-user-4.4.4-XRZ82K-5210010-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/google/glass-2 - 2 builds \u00b7 latest: glass_2_oem-user 4.4.4 XRZ82K 5210010 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14227,7 +14249,7 @@
   },
   "glass_v3": {
    "ref": "glass_v3-user-8.1.0-OPM1.221111.001-eng.idzkow.20221111.224234-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/google/glass_v3 - 6 builds \u00b7 latest: glass_v3-user 8.1.0 OPM1.221111.001 eng.idzkow.20221111.224234 release-keys",
    "nrefs": 6,
    "all_refs": [
@@ -14260,7 +14282,7 @@
   },
   "grouper": {
    "ref": "nakasi-user-5.1.1-LMY47V-1836172-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/google/grouper - 1 build \u00b7 latest: nakasi-user 5.1.1 LMY47V 1836172 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14269,7 +14291,7 @@
   },
   "hammerhead": {
    "ref": "hammerhead-user-6.0.1-M4B30Z-3437181-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/google/hammerhead - 2 builds \u00b7 latest: Add hammerhead-user 4.4.4 KTU84Q 1253334 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14287,7 +14309,7 @@
    ]
   },
   "husky": {
-   "ref": "husky-userdebug-15-BP1A.250305.003-12910529-dev-keys",
+   "ref": "husky-user-15-BP1A.250405.005.B1-13151136-release-keys",
    "android": 15,
    "title": "dumps/google/husky - 22 builds \u00b7 latest: generic_system_google-user 16 BP41.250916.010.A1 14281945 release-keys",
    "nrefs": 10,
@@ -14305,7 +14327,7 @@
    ]
   },
   "kirkwood": {
-   "ref": "kirkwood-userdebug-14-UDC-11594576-dev-keys",
+   "ref": "kirkwood-user-14-UTTK.260317.003-15205007-release-keys",
    "android": 14,
    "title": "dumps/google/kirkwood - 6 builds \u00b7 latest: kirkwood-user 14 UTTK.260317.003 15205007 release-keys",
    "nrefs": 6,
@@ -14320,7 +14342,7 @@
   },
   "kiyomi": {
    "ref": "kiyomi-userdebug-15-BD2A.241112.002-12639546-dev-keys",
-   "android": 15,
+   "android": null,
    "title": "dumps/google/kiyomi - 1 build \u00b7 latest: kiyomi-userdebug 15 BD2A.241112.002 12639546 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14385,7 +14407,7 @@
   },
   "mako": {
    "ref": "occam-user-5.1.1-LMY48T-2237560-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/google/mako - 2 builds \u00b7 latest: Add system for occam-user 5.1.1 LMY48M 2167285 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14415,7 +14437,7 @@
   },
   "molly": {
    "ref": "molly-user-5.0.2-LRX22G-1649326-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/google/molly - 2 builds \u00b7 latest: molly-user 5.0.2 LRX22G 1649326 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14472,7 +14494,7 @@
   },
   "phantasm": {
    "ref": "tungsten-user-4.0.4-IAN67K-403218-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/google/phantasm - 1 build \u00b7 latest: tungsten-user 4.0.4 IAN67K 403218 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14614,7 +14636,7 @@
   },
   "seed": {
    "ref": "seed_l8150-user-7.0-NRD90M-3085278-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/google/seed - 1 build \u00b7 latest: Add system for seed_l8150-user 7.0 NRD90M 3085278 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14623,7 +14645,7 @@
   },
   "shamu": {
    "ref": "shamu-userdebug-7.1.1-N6F27C-3853306-dev-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/google/shamu - 4 builds \u00b7 latest: shamu-userdebug 7.1.1 N6F27C 3853306 dev-keys",
    "nrefs": 4,
    "all_refs": [
@@ -14650,7 +14672,7 @@
    ]
   },
   "sunfish": {
-   "ref": "sunfish-userdebug-13-TQ3A.230805.001.S2-12655424-dev-keys",
+   "ref": "sunfish-user-13-TQ3A.230805.001.S2-12655424-release-keys",
    "android": 13,
    "title": "dumps/google/sunfish - 35 builds \u00b7 latest: sunfish-userdebug 13 TQ3A.230805.001.S1 10786265 dev-keys",
    "nrefs": 11,
@@ -14708,7 +14730,7 @@
   },
   "tilapia": {
    "ref": "nakasig-user-5.1.1-LMY47V-1836172-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/google/tilapia - 1 build \u00b7 latest: nakasig-user 5.1.1 LMY47V 1836172 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14765,7 +14787,7 @@
   },
   "yellowstone": {
    "ref": "ardbeg-user-4.4.2-KOT49H-140829D-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/google/yellowstone - 1 build \u00b7 latest: ardbeg-user 4.4.2 KOT49H 140829D release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -14776,7 +14798,7 @@
  "motorola": {
   "addison": {
    "ref": "user-8.0.0-OPNS27.76-12-22-9-10-release-keys",
-   "android": 12,
+   "android": 8,
    "title": "dumps/motorola/addison - 2 builds \u00b7 latest: addison_factory-userdebug 6.0.1 MPN24.90-F1.3 10 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14786,7 +14808,7 @@
   },
   "ahannah": {
    "ref": "user-8.0.0-OPPS27.91-179-4-4-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/ahannah - 2 builds \u00b7 latest: Add user 8.0.0 OPPS27.91-179-4 4 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14817,7 +14839,7 @@
   },
   "albus": {
    "ref": "user-8.0.0-OPSS27.76-12-28-15-13-release-keys",
-   "android": 12,
+   "android": 8,
    "title": "dumps/motorola/albus - 4 builds \u00b7 latest: user 8.0.0 OPSS27.76-12-25-3 4 release-keys",
    "nrefs": 4,
    "all_refs": [
@@ -14828,8 +14850,8 @@
    ]
   },
   "ali": {
-   "ref": "9-PPSS29.118-15-11-2-76e712-release-keys",
-   "android": 15,
+   "ref": "userdebug-9-PPS29.55-37-4-908b8-intcfg,test-keys",
+   "android": 9,
    "title": "dumps/motorola/ali - 8 builds \u00b7 latest: userdebug 9 PPS29.55-37-4 908b8 intcfg,test-keys",
    "nrefs": 8,
    "all_refs": [
@@ -14845,7 +14867,7 @@
   },
   "aljeter": {
    "ref": "user-9-PPPS29.55-35-18-7-6a0d0-release-keys",
-   "android": 18,
+   "android": 9,
    "title": "dumps/motorola/aljeter - 7 builds \u00b7 latest: Add the remnants for user 9 PPPS29.55-35-18-7 6a0d0 release-keys",
    "nrefs": 7,
    "all_refs": [
@@ -14883,7 +14905,7 @@
   },
   "athene": {
    "ref": "user-8.1.0-OPJ28.111-22-1-1ec4b-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/athene - 2 builds \u00b7 latest: Add system for  8 OPJ28.111-22-1 1ec4b release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -14960,8 +14982,8 @@
    ]
   },
   "beckham": {
-   "ref": "9-PPWS29.131-27-1-15-4d8b92-release-keys",
-   "android": 15,
+   "ref": "user-9-PPWS29.183-29-2-3-6f66e-release-keys",
+   "android": 9,
    "title": "dumps/motorola/beckham - 11 builds \u00b7 latest: user 9 PPWS29.131-27-1-27 34b6d release-keys",
    "nrefs": 10,
    "all_refs": [
@@ -15146,8 +15168,8 @@
    ]
   },
   "cedric": {
-   "ref": "user-8.1.0-OPPS28.85-13-6-04442-release-keys",
-   "android": 13,
+   "ref": "userdebug-8.1.0-OPQ28.85-8-afdf-intcfg,test-keys",
+   "android": 8,
    "title": "dumps/motorola/cedric - 5 builds \u00b7 latest: user 7.0 NPPS25.137-93-14 21 release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -15159,12 +15181,26 @@
    ]
   },
   "channel": {
-   "error": "no refs",
-   "title": ""
+   "ref": "user-9-PPYS29.105-57-4-d6c0f-release-keys",
+   "android": 10,
+   "title": "dumps/motorola/channel - 10 builds \u00b7 latest: user 10 QPYS30.52-22-14 d965a release-keys",
+   "nrefs": 10,
+   "all_refs": [
+    "9-PPYS29.105-134-7-fbb95-release-keys",
+    "user-10-QPY30.52-2-5ecf2-",
+    "user-10-QPY30.52-22-355d1-release-keys",
+    "user-10-QPY30.85-18-6d15b-release-keys",
+    "user-10-QPYS30.52-22-14-d965a-release-keys",
+    "user-9-PCY29.148-56-8-71cda-release-keys",
+    "user-9-PCYS29.148-71-9-bd725-release-keys",
+    "user-9-PPY29.148-140-687ae-release-keys",
+    "user-9-PPYS29.105-134-4-36d3c-release-keys",
+    "user-9-PPYS29.105-57-4-d6c0f-release-keys"
+   ]
   },
   "chef": {
    "ref": "userdebug-8.1.0-OCT28.72-eng.liufeng23.180702.135304-intcfg,test-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/chef - 2 builds \u00b7 latest: userdebug 8.1.0 OCT28.72 eng.liufeng23.180702.135304 intcfg,test-keys",
    "nrefs": 2,
    "all_refs": [
@@ -15193,7 +15229,7 @@
   },
   "clark": {
    "ref": "clark_retus-user-7.0-NPHS25.200-23-1-1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/clark - 1 build \u00b7 latest: Add system for clark_retus-user 7.0 NPHS25.200-23-1 1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -15223,7 +15259,7 @@
   },
   "condor_umtsds": {
    "ref": "condor_retbr_ds-user-5.1-LPCS23.13-34.8-3-3-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/motorola/condor_umtsds - 1 build \u00b7 latest: Add system for condor_retbr_ds-user 5.1 LPCS23.13-34.8-3 3 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -15327,12 +15363,17 @@
    ]
   },
   "cyprus64": {
-   "error": "no refs",
-   "title": ""
+   "ref": "ums512_1h10_Natv-user-11-ROQ31.166-5-b221d-release-keys",
+   "android": 11,
+   "title": "dumps/motorola/cyprus64 - 1 build \u00b7 latest: ums512_1h10_Natv-user 11 ROQ31.166-5 b221d release-keys",
+   "nrefs": 1,
+   "all_refs": [
+    "ums512_1h10_Natv-user-11-ROQ31.166-5-b221d-release-keys"
+   ]
   },
   "deen": {
    "ref": "user-8.1.0-OCK28.47-32-d162-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/deen - 2 builds \u00b7 latest: Add system for  8 OCK28.47-32 d162 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -15342,7 +15383,7 @@
   },
   "deen_sprout": {
    "ref": "user-9-PPKS29.68-16-36-14-4b193-release-keys",
-   "android": 16,
+   "android": 10,
    "title": "dumps/motorola/deen_sprout - 28 builds \u00b7 latest: user-10-QPKS30.54-22-16-9ce79-user",
    "nrefs": 11,
    "all_refs": [
@@ -15393,7 +15434,7 @@
   },
   "denver_tmp": {
    "ref": "userdebug-12-SRE32M.18-72a78-intcfg,test-keys",
-   "android": 12,
+   "android": 11,
    "title": "dumps/motorola/denver_tmp - 2 builds \u00b7 latest: userdebug 12 SRE32M.18 72a78 intcfg,test-keys",
    "nrefs": 2,
    "all_refs": [
@@ -15514,8 +15555,8 @@
    ]
   },
   "evert": {
-   "ref": "user-9-PPWS29.116-16-8-b96ac-release-keys",
-   "android": 16,
+   "ref": "user-9-PPWS29.116-20-8-376fc-release-keys",
+   "android": 9,
    "title": "dumps/motorola/evert - 12 builds \u00b7 latest: user 9 PPW29.116-16-30 40d1e release-keys",
    "nrefs": 10,
    "all_refs": [
@@ -15542,7 +15583,7 @@
   },
   "falcon_umts": {
    "ref": "falcon_retla_fe-user-5.1-LPBS23.13-56-2-2-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/motorola/falcon_umts - 2 builds \u00b7 latest: Add system for falcon_iusmx_fe-user 5.1 LPBS23.13-56-2 2 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -15552,7 +15593,7 @@
   },
   "falcon_umtsds": {
    "ref": "falcon_asia_ds-user-5.1-LPBS23.13-56-2-2-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/motorola/falcon_umtsds - 1 build \u00b7 latest: Add system for falcon_asia_ds-user 5.1 LPBS23.13-56-2 2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -15649,7 +15690,7 @@
   },
   "griffin": {
    "ref": "user-8.0.0-OPL27.76-71-2-3-3-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/griffin - 2 builds \u00b7 latest: user 8.0.0 OCL27.76-69-6-3 5 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -15692,8 +15733,8 @@
    ]
   },
   "hannah": {
-   "ref": "user-8.0.0-OCPS27.91-32-15-2-3-release-keys",
-   "android": 15,
+   "ref": "user-8.0.0-OCPS27.91-32-9-10-release-keys",
+   "android": 8,
    "title": "dumps/motorola/hannah - 5 builds \u00b7 latest: Add system for  8 OCPS27.91-150-11-2 3 release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -15722,7 +15763,7 @@
   },
   "harpia": {
    "ref": "user-7.1.1-NPIS26.48-43-2-3-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/harpia - 2 builds \u00b7 latest: Add system for  7 NPIS26.48-43-2 3 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -15801,8 +15842,8 @@
    ]
   },
   "james": {
-   "ref": "8-OPPS27.91-121-17-18-release-keys",
-   "android": 17,
+   "ref": "user-8.0.0-OCPS27.91-157-12-13-release-keys",
+   "android": 8,
    "title": "dumps/motorola/james - 7 builds \u00b7 latest: Add system for  8 OCPS27.91-150-14-2 2 release-keys",
    "nrefs": 7,
    "all_refs": [
@@ -15827,8 +15868,8 @@
    ]
   },
   "jeter": {
-   "ref": "user-9-PPP29.118-17-1-cfed4-release-keys",
-   "android": 17,
+   "ref": "user-9-PPPS29.118-57-2-e466d-release-keys",
+   "android": 9,
    "title": "dumps/motorola/jeter - 10 builds \u00b7 latest: user 8.0.0 OPP27.91-35 39 release-keys",
    "nrefs": 10,
    "all_refs": [
@@ -15846,7 +15887,7 @@
   },
   "kane": {
    "ref": "user-9-PCA29.31-36-7cca5-release-keys",
-   "android": null,
+   "android": 9,
    "title": "dumps/motorola/kane - 2 builds \u00b7 latest: Add system for  9 PCA29.31-36 7cca5 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -15907,7 +15948,7 @@
   },
   "kinzie": {
    "ref": "kinzie_reteu-user-7.0-NPKS25.200-12-9-6-release-keys",
-   "android": 12,
+   "android": 7,
    "title": "dumps/motorola/kinzie - 1 build \u00b7 latest: kinzie_reteu-user 7.0 NPKS25.200-12-9 6 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16019,7 +16060,7 @@
   },
   "lima": {
    "ref": "user-9-PMDS29.70-70-2-df947-release-keys",
-   "android": null,
+   "android": 9,
    "title": "dumps/motorola/lima - 11 builds \u00b7 latest: Add user 9 PMDS29.70-70-2 df947 release-keys",
    "nrefs": 10,
    "all_refs": [
@@ -16055,7 +16096,7 @@
   },
   "lux_uds": {
    "ref": "lux_retail_ds-user-7.1.1-NPD26.48-24-1-1-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/lux_uds - 1 build \u00b7 latest: Add system for lux_retail_ds-user 7.1.1 NPD26.48-24-1 1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16139,7 +16180,7 @@
   },
   "merlin": {
    "ref": "merlin_retasia-user-6.0.1-MPDS24.107-56-1-28-42-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/motorola/merlin - 1 build \u00b7 latest: Add merlin_retasia-user 6.0.1 MPDS24.107-56-1-28 42 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16148,7 +16189,7 @@
   },
   "messi": {
    "ref": "user-9-PDXS29.84-51-11-5-c69ad-release-keys",
-   "android": 11,
+   "android": 9,
    "title": "dumps/motorola/messi - 5 builds \u00b7 latest: user 9 PDXS29.84-51-11-5 c69ad release-keys",
    "nrefs": 5,
    "all_refs": [
@@ -16207,7 +16248,7 @@
   },
   "montana": {
    "ref": "user-8.1.0-OPPS28.65-37-7-6-4cc5a-release-keys",
-   "android": 12,
+   "android": 8,
    "title": "dumps/motorola/montana - 6 builds \u00b7 latest: Add the remnants for user 7.1.1 NPPS26.102-50-8 9 release-keys",
    "nrefs": 6,
    "all_refs": [
@@ -16267,7 +16308,7 @@
   },
   "namath": {
    "ref": "wt98736b32_ba1-user-7.0-NRD90M-1492857300-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/namath - 1 build \u00b7 latest: wt98736b32_ba1-user 7.0 NRD90M 1492857300 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16289,7 +16330,7 @@
   },
   "nash": {
    "ref": "userdebug-9-PPX29.159-19-02844-intcfg,test-keys",
-   "android": 19,
+   "android": 9,
    "title": "dumps/motorola/nash - 3 builds \u00b7 latest: userdebug 9 PPX29.159-19 02844 intcfg,test-keys",
    "nrefs": 3,
    "all_refs": [
@@ -16327,7 +16368,7 @@
   },
   "nora": {
    "ref": "user-8.1.0-OPPS28.44-26-17-14-ddb17-release-keys",
-   "android": 17,
+   "android": 8,
    "title": "dumps/motorola/nora - 1 build \u00b7 latest: user 8.1.0 OPPS28.44-26-17-14 ddb17 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16336,7 +16377,7 @@
   },
   "nora_8917": {
    "ref": "user-8.0.0-OPPS27.91-176-11-16-20-release-keys",
-   "android": 11,
+   "android": 8,
    "title": "dumps/motorola/nora_8917 - 3 builds \u00b7 latest: user 8.0.0 OPPS27.91-176-11-16 20 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -16413,7 +16454,7 @@
   },
   "osprey_ud2": {
    "ref": "osprey_retasia_ds_2gb-user-6.0.1-MPIS24.107-55-2-17-19-release-keys",
-   "android": 17,
+   "android": 6,
    "title": "dumps/motorola/osprey_ud2 - 1 build \u00b7 latest: Add osprey_retasia_ds_2gb-user 6.0.1 MPIS24.107-55-2-17 19 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16422,7 +16463,7 @@
   },
   "owens": {
    "ref": "user-7.1.1-NPRS26.58-45-21-25-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/owens - 1 build \u00b7 latest: Add user 7.1.1 NPRS26.58-45-21 25 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16440,7 +16481,7 @@
   },
   "panell_d": {
    "ref": "panell_21_d-user-7.0-NRD90M.03.045-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/panell_d - 1 build \u00b7 latest: Add system for panell_21_d-user 7.0 NRD90M.03.045  release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16449,7 +16490,7 @@
   },
   "panell_dl": {
    "ref": "panell_23_dl-user-7.0-NRD90M.08.005-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/panell_dl - 1 build \u00b7 latest: Add system for panell_23_dl-user 7.0 NRD90M.08.005  release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16457,8 +16498,8 @@
    ]
   },
   "parker": {
-   "ref": "user-9-PPHS29.59-49-16-41ef9-release-keys",
-   "android": 16,
+   "ref": "user-9-PPHS29.59-49-8-8-49b4a2-release-keys",
+   "android": 10,
    "title": "dumps/motorola/parker - 14 builds \u00b7 latest: user 10 QPHS30.29-Q3-28-13-10-10 4623b release-keys",
    "nrefs": 11,
    "all_refs": [
@@ -16490,7 +16531,7 @@
   },
   "payton": {
    "ref": "user-9-PPWS29.69-40-3-1-3d068-release-keys",
-   "android": null,
+   "android": 9,
    "title": "dumps/motorola/payton - 4 builds \u00b7 latest: user 9 PPW29.69-40-4 4ca2a release-keys",
    "nrefs": 4,
    "all_refs": [
@@ -16502,7 +16543,7 @@
   },
   "payton_sprout": {
    "ref": "user-9-PPWS29.69-39-6-13-badd5-release-keys",
-   "android": 13,
+   "android": 9,
    "title": "dumps/motorola/payton_sprout - 1 build \u00b7 latest: user 9 PPWS29.69-39-6-13 badd5 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16535,7 +16576,7 @@
   },
   "perry": {
    "ref": "user-7.1.1-NPQS26.69-64-17-20-release-keys",
-   "android": 17,
+   "android": 7,
    "title": "dumps/motorola/perry - 1 build \u00b7 latest: Add user 7.1.1 NPQS26.69-64-17 20 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16544,7 +16585,7 @@
   },
   "pettyl": {
    "ref": "user-8.1.0-OPGS28.54-53-8-20-90aa7-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/pettyl - 7 builds \u00b7 latest: user 8.1.0 OPGS28.54-53-8-20 90aa7 release-keys",
    "nrefs": 7,
    "all_refs": [
@@ -16586,7 +16627,7 @@
   },
   "potter": {
    "ref": "user-8.1.0-OPS28.85-17-6-3-c366b-release-keys",
-   "android": 17,
+   "android": 8,
    "title": "dumps/motorola/potter - 2 builds \u00b7 latest: user 8.1.0 OPS28.85-17-6-3 c366b release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -16641,7 +16682,7 @@
   },
   "rhannah": {
    "ref": "user-8.0.0-OPPS27.91-122-4-4-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/rhannah - 2 builds \u00b7 latest: Add system for  8 OPPS27.91-179-8-5 7 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -16701,8 +16742,8 @@
    ]
   },
   "river": {
-   "ref": "9-PPOS29.114-134-14-0cccf-release-keys",
-   "android": 14,
+   "ref": "user-10-QPUS30.52-33-11-df129-release-keys",
+   "android": 10,
    "title": "dumps/motorola/river - 16 builds \u00b7 latest: user 10 QPUS30.52-23-13-4 d00bb5 release-keys",
    "nrefs": 10,
    "all_refs": [
@@ -16720,7 +16761,7 @@
   },
   "rjames": {
    "ref": "user-8.0.0-OPPS27.91-157-9-2-2-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/rjames - 1 build \u00b7 latest: Add user 8.0.0 OPPS27.91-157-9-2 2 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16729,7 +16770,7 @@
   },
   "rjames_go": {
    "ref": "user-8.1.0-OPP28.151-22-5-42293-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/rjames_go - 1 build \u00b7 latest: Add user 8.1.0 OPP28.151-22-5 42293 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16748,7 +16789,7 @@
   },
   "robusta": {
    "ref": "robusta-user-8.1.0-OPM1.171019.019-4.0.374_190123-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/motorola/robusta - 1 build \u00b7 latest: robusta-user 8.1.0 OPM1.171019.019 4.0.374_190123 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16785,8 +16826,8 @@
    ]
   },
   "sanders": {
-   "ref": "8-OPS28.65-36-14-63857-release-keys",
-   "android": 14,
+   "ref": "user-8.1.0-OPSS28.65-36-11-4-b6557-release-keys",
+   "android": 8,
    "title": "dumps/motorola/sanders - 3 builds \u00b7 latest: Add system for  8 OPS28.65-36-14 63857 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -16886,7 +16927,7 @@
   },
   "surfna": {
    "ref": "user-9-PPBS29.73-81-5-14-5-8-4-91a2a-release-keys",
-   "android": 14,
+   "android": 9,
    "title": "dumps/motorola/surfna - 8 builds \u00b7 latest: user 9 PPBS29.73-81-5-14-5-8-4 91a2a release-keys",
    "nrefs": 8,
    "all_refs": [
@@ -16902,7 +16943,7 @@
   },
   "surnia_uds": {
    "ref": "surnia_retbr_ds-user-6.0-MPI24.65-39-4-3-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/motorola/surnia_uds - 1 build \u00b7 latest: Add surnia_retbr_ds-user 6.0 MPI24.65-39-4 3 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -16910,12 +16951,18 @@
    ]
   },
   "sydnyl": {
-   "error": "no refs",
-   "title": ""
+   "ref": "user-16-W3WZS36.54-93-2-2-9d169-release-keys",
+   "android": 16,
+   "title": "dumps/motorola/sydnyl - 2 builds \u00b7 latest: user 16 W3WZS36.54-93-2-2 9d169 release-keys",
+   "nrefs": 2,
+   "all_refs": [
+    "user-16-W3WZ36.39-dd7057-release-keys",
+    "user-16-W3WZS36.54-93-2-2-9d169-release-keys"
+   ]
   },
   "taido_row": {
    "ref": "taido_row-user-6.0-MRA58K-XT1706_S152_190315_ROW-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/motorola/taido_row - 1 build \u00b7 latest: Add taido_row-user 6.0 MRA58K XT1706_S152_190315_ROW release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -17019,8 +17066,15 @@
    ]
   },
   "vantage": {
-   "error": "no refs",
-   "title": ""
+   "ref": "user-17-WWV36HV-16-ST1.1-4548c-release-keys",
+   "android": 17,
+   "title": "dumps/motorola/vantage - 3 builds \u00b7 latest: user 17 WWV36HV-16-ST1.1 4548c release-keys",
+   "nrefs": 3,
+   "all_refs": [
+    "user-16-W2WV36V.55-25-ST2.2-3acde8-release-keys",
+    "user-16-W2WV36V.55-e14a8d-release-keys",
+    "user-17-WWV36HV-16-ST1.1-4548c-release-keys"
+   ]
   },
   "vegas": {
    "ref": "user-16-W1WEOS36.48-22-3-3-f9ed7c-release-keys",
@@ -17045,8 +17099,8 @@
    ]
   },
   "victara": {
-   "ref": "victara_tmo-user-6.0-MPES24.49-18-7-7-release-keys",
-   "android": 18,
+   "ref": "victara_verizon-user-5.1-LPES23.32-25-5-5-3-release-keys",
+   "android": 6,
    "title": "dumps/motorola/victara - 7 builds \u00b7 latest: victara_retgb-user 6.0 MPES24.49-18-7 7 release-keys",
    "nrefs": 7,
    "all_refs": [
@@ -17072,7 +17126,7 @@
   },
   "watson": {
    "ref": "watson_50-eng-7.0-NRD90M.055-1500689584-test-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/motorola/watson - 2 builds \u00b7 latest: watson_50-user 7.0 NRD90M.055 1498721894 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -17209,7 +17263,7 @@
   },
   "blanc_windy": {
    "ref": "blanc_windy-user-8.0.0-OPR1.170623.026-1-dev-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/sony/blanc_windy - 1 build \u00b7 latest: blanc_windy-user 8.0.0 OPR1.170623.026 1 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -17218,7 +17272,7 @@
   },
   "bright_windy": {
    "ref": "bright_windy-user-8.0.0-OPR1.170623.026-1-dev-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/sony/bright_windy - 1 build \u00b7 latest: bright_windy-user 8.0.0 OPR1.170623.026 1 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -17227,7 +17281,7 @@
   },
   "d5503": {
    "ref": "D5503-user-5.1.1-14.6.A.1.236-2031203603-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/sony/d5503 - 1 build \u00b7 latest: Add system for D5503-user 5.1.1 14.6.A.1.236 2031203603 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -17246,7 +17300,7 @@
   },
   "dora": {
    "ref": "dora-user-8.0.0-OPR1.170623.026-1-dev-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/sony/dora - 1 build \u00b7 latest: Add apps for dora-user 8.0.0 OPR1.170623.026 1 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -17255,7 +17309,7 @@
   },
   "dragon": {
    "ref": "dragon-user-8.1.0-2.102.J.6.559_201911011437-1572600275-dev-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/sony/dragon - 2 builds \u00b7 latest: Add system for dragon-user 8.1.0 2.102.J.6.559_201911011437 1572600275 dev-keys",
    "nrefs": 2,
    "all_refs": [
@@ -17428,7 +17482,7 @@
   },
   "nile": {
    "ref": "nile-user-8.0.0-OPR1.170623.027-31-dev-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/sony/nile - 1 build \u00b7 latest: Add nile-user 8.0.0 OPR1.170623.027 31 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -17569,7 +17623,7 @@
   },
   "sumire": {
    "ref": "sumire-user-7.1.1-N-MR1-KITAKAMI-170920-0229-1-dev-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/sony/sumire - 1 build \u00b7 latest: Add system for sumire-user 7.1.1 N-MR1-KITAKAMI-170920-0229 1 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -17763,8 +17817,8 @@
  },
  "fairphone": {
   "fp2": {
-   "ref": "fp2_sibon-userdebug-7.1.2-19.11.2-sibon-24df0be9-release-keys",
-   "android": 19,
+   "ref": "fp2_sibon-userdebug-9-21.12.0-rel.1-sibon-dd018702-release-keys",
+   "android": 10,
    "title": "dumps/fairphone/fp2 - 11 builds \u00b7 latest: fp2_gms-user 10 23.02.0-rel.0 gms-9bba2609 release-keys",
    "nrefs": 11,
    "all_refs": [
@@ -17931,7 +17985,7 @@
   },
   "pearlyn": {
    "ref": "pearlyn-user-6.0.1-M-MMB29M-rzs-us-sf-bld2-19HP-08.02.AM-144-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/razer/pearlyn - 2 builds \u00b7 latest: Add system for pearlyn-user 5.1.1 L-LMY47V-rzs-us-sf-bld2-07FO-01.12.PM 52 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -18010,7 +18064,7 @@
   },
   "cf": {
    "ref": "cf_global_com-user-5.1.1-LMY47V-1811516474155-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lge/cf - 2 builds \u00b7 latest: cf_global_com-user 5.1.1 LMY47V 160701349ee0b release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -18020,7 +18074,7 @@
   },
   "cf2": {
    "ref": "cf2_skt_kr-user-7.1.2-N2G47H-1926716323e6f-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lge/cf2 - 1 build \u00b7 latest: cf2_skt_kr-user 7.1.2 N2G47H 1926716323e6f release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18058,7 +18112,7 @@
   },
   "g2": {
    "ref": "g2_tmo_us-user-5.0.2-LRX22G-1507914346dda-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lge/g2 - 1 build \u00b7 latest: g2_tmo_us-user 5.0.2 LRX22G 1507914346dda release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18067,7 +18121,7 @@
   },
   "g2m": {
    "ref": "g2m_global_com-user-5.0.2-LRX22G-181351250309c-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lge/g2m - 2 builds \u00b7 latest: g2m_global_com-user 4.4.2 KOT49I.A1405488334 1405488334 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -18076,12 +18130,17 @@
    ]
   },
   "gf2": {
-   "error": "no refs",
-   "title": ""
+   "ref": "gf2_kt_kr-user-6.0.1-MXB48T-183021107ac22-release-keys",
+   "android": 6,
+   "title": "dumps/lge/gf2 - 1 build \u00b7 latest: gf2_kt_kr-user 6.0.1 MXB48T 183021107ac22 release-keys",
+   "nrefs": 1,
+   "all_refs": [
+    "gf2_kt_kr-user-6.0.1-MXB48T-183021107ac22-release-keys"
+   ]
   },
   "h1": {
    "ref": "h1_tmo_us-user-8.0.0-OPR1.170623.032-182251913485f-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lge/h1 - 1 build \u00b7 latest: h1_tmo_us-user 8.0.0 OPR1.170623.032 182251913485f release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18090,7 +18149,7 @@
   },
   "jagnm": {
    "ref": "jagnm_global_com-user-5.0.2-LRX22G-153150245bb96-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lge/jagnm - 1 build \u00b7 latest: jagnm_global_com-user 5.0.2 LRX22G 153150245bb96 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18187,7 +18246,7 @@
   },
   "mfh505glm": {
    "ref": "full_mfh505glm-userdebug-11-RP1A.200720.011-45-test-keys",
-   "android": 11,
+   "android": null,
    "title": "dumps/lge/mfh505glm - 1 build \u00b7 latest: full_mfh505glm-userdebug 11 RP1A.200720.011 45 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18216,7 +18275,7 @@
   },
   "mlv5": {
    "ref": "mlv5_global_com-user-8.1.0-O11019-182250859ccd6-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lge/mlv5 - 1 build \u00b7 latest: mlv5_global_com-user 8.1.0 O11019 182250859ccd6 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18248,7 +18307,7 @@
   },
   "t8lte": {
    "ref": "t8lte_usc_refresh-user-6.0-MRA58K-170881244472a-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lge/t8lte - 1 build \u00b7 latest: t8lte_usc_refresh-user 6.0 MRA58K 170881244472a release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18275,7 +18334,7 @@
   },
   "w3voip": {
    "ref": "w3voip_lgu_kr-user-4.4.2-KOT49I.FL40L10c-FL40L10c.1414377377-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/lge/w3voip - 1 build \u00b7 latest: w3voip_lgu_kr-user 4.4.2 KOT49I.FL40L10c FL40L10c.1414377377 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18284,7 +18343,7 @@
   },
   "w5c": {
    "ref": "w5c_vzw-user-4.4.2-KOT49I.VS450PP2-VS450PP2.1441345142-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/lge/w5c - 3 builds \u00b7 latest: w5c_vzw-user 4.4.2 KOT49I.VS450PP2 VS450PP2.1441345142 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -18295,7 +18354,7 @@
   },
   "w7": {
    "ref": "w7_tmo_us-user-5.0.2-LRX22G-1701013346e3b-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lge/w7 - 1 build \u00b7 latest: w7_tmo_us-user 5.0.2 LRX22G 1701013346e3b release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18304,7 +18363,7 @@
   },
   "w7ds": {
    "ref": "w7ds_global_com-user-5.0.2-LRX22G.A1442475207-152601633537e-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lge/w7ds - 1 build \u00b7 latest: w7ds_global_com-user 5.0.2 LRX22G.A1442475207 152601633537e release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18324,7 +18383,7 @@
   },
   "x10": {
    "ref": "x10_pp_vzw-user-5.1.1-LMY47V-2024814082dff-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lge/x10 - 3 builds \u00b7 latest: x10_vzw-user 5.1.1 LMY47V 2024018333bd0 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -18335,7 +18394,7 @@
   },
   "x5": {
    "ref": "x5_vzw-user-4.4.2-KOT49I.VS87612A-VS87612A.1441783694-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/lge/x5 - 1 build \u00b7 latest: x5_vzw-user 4.4.2 KOT49I.VS87612A VS87612A.1441783694 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18346,7 +18405,7 @@
  "lenovo": {
   "701lv": {
    "ref": "hq_msm8953_64-user-7.1.1-NMF26F-551-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lenovo/701lv - 1 build \u00b7 latest: Add system for hq_msm8953_64-user 7.1.1 NMF26F 551 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18355,7 +18414,7 @@
   },
   "702lv": {
    "ref": "hq_msm8953_64-user-7.1.1-NMF26F-552-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lenovo/702lv - 1 build \u00b7 latest: Add hq_msm8953_64-user 7.1.1 NMF26F 552 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18401,7 +18460,7 @@
   },
   "a10-70f": {
    "ref": "full_hq8752_tb_b2b_m-user-6.0-MRA58K-1496287162-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/a10-70f - 1 build \u00b7 latest: full_hq8752_tb_b2b_m-user 6.0 MRA58K 1496287162 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18410,7 +18469,7 @@
   },
   "a10-70l": {
    "ref": "full_hq8752_tb_b2b_m-user-6.0-MRA58K-1496930824-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/a10-70l - 1 build \u00b7 latest: full_hq8752_tb_b2b_m-user 6.0 MRA58K 1496930824 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18419,7 +18478,7 @@
   },
   "a1010a20": {
    "ref": "hq6580_we_1la_l-user-5.1-LMY47I-1507723498-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lenovo/a1010a20 - 3 builds \u00b7 latest: Add system for hq6580_we_1la_l-user 5.1 LMY47I 1507723498 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -18430,7 +18489,7 @@
   },
   "a101lv": {
    "ref": "qssi-userdebug-11-RKQ1.201217.002-M10_5G_S200_20210518-test-keys",
-   "android": 11,
+   "android": null,
    "title": "dumps/lenovo/a101lv - 1 build \u00b7 latest: qssi-userdebug 11 RKQ1.201217.002 M10_5G_S200_20210518 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18439,7 +18498,7 @@
   },
   "a369i": {
    "ref": "lcsh72_we_jb3-user-4.2.2-JDQ39-174-release-keys",
-   "android": null,
+   "android": 4,
    "title": "dumps/lenovo/a369i - 1 build \u00b7 latest: Add system for lcsh72_we_jb3-user 4.2.2 JDQ39 174 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18448,7 +18507,7 @@
   },
   "a6600a40": {
    "ref": "full_lcsh6735m_35u_m-user-6.0-MRA58K-1483955365-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/a6600a40 - 1 build \u00b7 latest: Add full_lcsh6735m_35u_m-user 6.0 MRA58K 1483955365 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18504,7 +18563,7 @@
   },
   "amar_prc_wifi_com": {
    "ref": "full_amar_prc_wifi_com-userdebug-10-QP1A.190711.020-TB-X306F_S2028_200926-test-keys",
-   "android": 10,
+   "android": null,
    "title": "dumps/lenovo/amar_prc_wifi_com - 1 build \u00b7 latest: full_amar_prc_wifi_com-userdebug 10 QP1A.190711.020 TB-X306F_S2028_200926 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18513,7 +18572,7 @@
   },
   "amar_row_lte": {
    "ref": "full_amar_row_lte-userdebug-10-QP1A.190711.020-TB-X306X_S2032_210303-test-keys",
-   "android": 10,
+   "android": null,
    "title": "dumps/lenovo/amar_row_lte - 1 build \u00b7 latest: full_amar_row_lte-userdebug 10 QP1A.190711.020 TB-X306X_S2032_210303 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18522,7 +18581,7 @@
   },
   "amar_row_wifi": {
    "ref": "full_amar_row_wifi-userdebug-10-QP1A.190711.020-TB-X306F_S2032_210303-test-keys",
-   "android": 10,
+   "android": null,
    "title": "dumps/lenovo/amar_row_wifi - 1 build \u00b7 latest: full_amar_row_wifi-userdebug 10 QP1A.190711.020 TB-X306F_S2032_210303 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18549,7 +18608,7 @@
   },
   "brady": {
    "ref": "user-7.1.1-NMC26.51-41-41-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lenovo/brady - 1 build \u00b7 latest: user 7.1.1 NMC26.51-41 41 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18558,7 +18617,7 @@
   },
   "cd-18781y": {
    "ref": "CD-18781Y-user-8.1.0-OPM1.171019.026-LenovoCD-18781Y-ZR-202106021417-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/cd-18781y - 2 builds \u00b7 latest: CD-18781Y-userdebug 8.1.0 OPM1.171019.026 eng.penghu.20191011.150050 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -18586,7 +18645,7 @@
   },
   "elf-8605l": {
    "ref": "qssi-userdebug-10-QKQ1.200301.002-338-test-keys",
-   "android": 10,
+   "android": null,
    "title": "dumps/lenovo/elf-8605l - 1 build \u00b7 latest: qssi-userdebug 10 QKQ1.200301.002 338 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18701,7 +18760,7 @@
   },
   "k10a40": {
    "ref": "full_lcsh6735m_35u_m-user-6.0-MRA58K-1495015561-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/k10a40 - 3 builds \u00b7 latest: full_lcsh6735m_35u_m-user 6.0 MRA58K 1493969583 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -18712,7 +18771,7 @@
   },
   "k10e70": {
    "ref": "K10e70-user-6.0.1-MMB29M-K10e70_S201_170109-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/k10e70 - 1 build \u00b7 latest: K10e70-user 6.0.1 MMB29M K10e70_S201_170109 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18721,7 +18780,7 @@
   },
   "k5": {
    "ref": "k5-user-8.0.0-OPR1.170623.032-3.7.033_180413-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/k5 - 1 build \u00b7 latest: Add system for k5-user 8.0.0 OPR1.170623.032 3.7.033_180413 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18730,7 +18789,7 @@
   },
   "k50a40": {
    "ref": "aio_5m-user-6.0-MRA58K-K50a40_S433_160909_ROW-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/k50a40 - 1 build \u00b7 latest: Add system for aio_5m-user 6.0 MRA58K K50a40_S433_160909_ROW release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18748,7 +18807,7 @@
   },
   "k9": {
    "ref": "full_lava6762_l01-user-8.1.0-O11019-1575368252-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/k9 - 3 builds \u00b7 latest: Add system for full_lava6762_l01-user 8.1.0 O11019 1575368252 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -18768,7 +18827,7 @@
   },
   "kraft-a6000": {
    "ref": "Kraft-A6000-user-5.0.2-LRX22G-A6000_S016_150815_8G_BG-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lenovo/kraft-a6000 - 1 build \u00b7 latest: Add system for Kraft-A6000-user 5.0.2 LRX22G A6000_S016_150815_8G_BG release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18777,7 +18836,7 @@
   },
   "kunlun": {
    "ref": "kunlun-user-8.1.0-OPM1.171019.019-5.0.117_181225-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/kunlun - 1 build \u00b7 latest: Add kunlun-user 8.1.0 OPM1.171019.019 5.0.117_181225 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18832,7 +18891,7 @@
   },
   "p2a42": {
    "ref": "kuntao_row-user-7.0-NRD90N-P2a42_S251_171107_ROW-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lenovo/p2a42 - 1 build \u00b7 latest: Add system for kuntao_row-user 7.0 NRD90N P2a42_S251_171107_ROW release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18859,7 +18918,7 @@
   },
   "pb1-750m": {
    "ref": "msm8916_32-user-6.0.1-MMB29M-eng.wangfan.20170915.115233-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/pb1-750m - 1 build \u00b7 latest: Add msm8916_32-user 6.0.1 MMB29M eng.wangfan.20170915.115233 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18868,7 +18927,7 @@
   },
   "pb2": {
    "ref": "full_wt98998_lterow-user-6.0-MRA58K-1541066922-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/pb2 - 2 builds \u00b7 latest: Add system for full_wt98998_lteag-user 6.0 MRA58K 1541066730 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -18878,7 +18937,7 @@
   },
   "pb2-670m": {
    "ref": "full_lcsh8783_ttb_m-user-6.0-MRA58K-1508142122-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/pb2-670m - 1 build \u00b7 latest: Add system for full_lcsh8783_ttb_m-user 6.0 MRA58K 1508142122 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18887,7 +18946,7 @@
   },
   "pb2-670m1": {
    "ref": "full_lcsh8783_ttb_m-user-6.0-MRA58K-1523215574-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/pb2-670m1 - 1 build \u00b7 latest: Add system for full_lcsh8783_ttb_m-user 6.0 MRA58K 1523215574 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18916,7 +18975,7 @@
   },
   "s1la40": {
    "ref": "hq6753_65u_b1o_l1-user-5.1-LMY47D-1457515990-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/lenovo/s1la40 - 1 build \u00b7 latest: Add hq6753_65u_b1o_l1-user 5.1 LMY47D 1457515990 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18955,7 +19014,7 @@
   },
   "tb-7504f": {
    "ref": "wt98997_wifirow-user-7.0-NRD90M-1534993220-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lenovo/tb-7504f - 2 builds \u00b7 latest: Add system for wt98997_wifirowCDP-userdebug 7.0 NRD90M 1530081198 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -18965,7 +19024,7 @@
   },
   "tb-8704v": {
    "ref": "msm8953_64-user-7.1.1-NMF26F-680-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lenovo/tb-8704v - 1 build \u00b7 latest: Add system for msm8953_64-user 7.1.1 NMF26F 680 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -18974,7 +19033,7 @@
   },
   "tb-8704x": {
    "ref": "msm8953_64-user-8.1.0-OPM1.171019.019-1029-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/tb-8704x - 2 builds \u00b7 latest: Add system for msm8953_64-user 8.1.0 OPM1.171019.019 1029 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -19038,7 +19097,7 @@
   },
   "tb2-x30l": {
    "ref": "msm8909-user-6.0.1-LenovoTB2-X30L-TB2-X30L_S000103_170524_IN-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/tb2-x30l - 1 build \u00b7 latest: Add system for msm8909-user 6.0.1 LenovoTB2-X30L TB2-X30L_S000103_170524_IN release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19047,7 +19106,7 @@
   },
   "tb3-730x": {
    "ref": "full_wt98999_lterowea2-user-6.0-MRA58K-1467636839-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/tb3-730x - 1 build \u00b7 latest: Add system for full_wt98999_lterowea2-user 6.0 MRA58K 1467636839 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19056,7 +19115,7 @@
   },
   "tb3-850f": {
    "ref": "full_lcsh8735m_6_co-user-6.0-MRA58K-1507635241-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/tb3-850f - 1 build \u00b7 latest: Add system for full_lcsh8735m_6_co-user 6.0 MRA58K 1507635241 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19065,7 +19124,7 @@
   },
   "tb3-850m": {
    "ref": "full_lcsh8735m_6_co-user-6.0-MRA58K-1482733536-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/tb3-850m - 1 build \u00b7 latest: Add system for full_lcsh8735m_6_co-user 6.0 MRA58K 1482733536 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19074,7 +19133,7 @@
   },
   "tb3-x70f": {
    "ref": "full_hq8735_6ttb_b2b_m-user-6.0-MRA58K-1522054922-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/tb3-x70f - 2 builds \u00b7 latest: Add system for full_hq8735_6ttb_b2b_m-user 6.0 MRA58K 1515397968 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -19084,7 +19143,7 @@
   },
   "tb3-x70l": {
    "ref": "full_hq8735_6t_b2b-user-6.0-MRA58K-1522046782-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/lenovo/tb3-x70l - 2 builds \u00b7 latest: Add system for full_hq8735_6t_b2b-user 6.0 MRA58K 1516085765 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -19174,7 +19233,7 @@
   },
   "tb330xc": {
    "ref": "sys_mssi_t_64_cn-userdebug-13-TQ1A.230105.002-132-test-keys",
-   "android": 13,
+   "android": null,
    "title": "dumps/lenovo/tb330xc - 1 build \u00b7 latest: sys_mssi_t_64_cn-userdebug 13 TQ1A.230105.002 132 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19257,7 +19316,7 @@
   },
   "x104f": {
    "ref": "hq_msm8909-user-8.1.0-OPM1.171019.026-1609-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/x104f - 1 build \u00b7 latest: Add system for hq_msm8909-user 8.1.0 OPM1.171019.026 1609 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19266,7 +19325,7 @@
   },
   "x104l": {
    "ref": "hq_msm8909-user-8.1.0-OPM1.171019.026-1684-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/x104l - 2 builds \u00b7 latest: Add system for hq_msm8909-user 8.1.0 OPM1.171019.026 1666 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -19276,7 +19335,7 @@
   },
   "x104x": {
    "ref": "hq_msm8909-user-8.1.0-OPM1.171019.026-1795-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lenovo/x104x - 1 build \u00b7 latest: Add hq_msm8909-user 8.1.0 OPM1.171019.026 1795 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19350,7 +19409,7 @@
   },
   "yeti": {
    "ref": "yeti_10_row_lte-user-7.1.1-NMF26X-YB1-X90L_USR_S110085-release-keys",
-   "android": 10,
+   "android": 7,
    "title": "dumps/lenovo/yeti - 1 build \u00b7 latest: Add system for yeti_10_row_lte-user 7.1.1 NMF26X YB1-X90L_USR_S110085 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19359,7 +19418,7 @@
   },
   "yt-x703x": {
    "ref": "msm8952_64-user-7.1.1-NMF26F-eng.maojia.20180610.124234-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/lenovo/yt-x703x - 1 build \u00b7 latest: Add system for msm8952_64-user 7.1.1 NMF26F eng.maojia.20180610.124234 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19397,7 +19456,7 @@
   },
   "yt3": {
    "ref": "YT3_10_row_lte_oth-user-6.0.1-MMB29M-YT3-X90X_USR_S200303_1706140050_WW17_BP_-release-keys",
-   "android": 10,
+   "android": 6,
    "title": "dumps/lenovo/yt3 - 1 build \u00b7 latest: Add system for YT3_10_row_lte_oth-user 6.0.1 MMB29M YT3-X90X_USR_S200303_1706140050_WW17_BP_ release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19456,7 +19515,7 @@
  "nubia": {
   "nx595j": {
    "ref": "NX595J-user-7.1.1-NMF26X-eng.nubia.20180612.130129-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/nubia/nx595j - 1 build \u00b7 latest: Add NX595J-user 7.1.1 NMF26X eng.nubia.20180612.130129 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19465,7 +19524,7 @@
   },
   "nx606j": {
    "ref": "NX606-user-8.1.0-OPM1.171019.026-eng.nubia.20180829.195647-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/nubia/nx606j - 1 build \u00b7 latest: Add NX606-user 8.1.0 OPM1.171019.026 eng.nubia.20180829.195647 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19487,7 +19546,7 @@
   },
   "nx611j": {
    "ref": "NX611J-user-8.1.0-OPM1.171019.011-eng.nubia.20191107.160205-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/nubia/nx611j - 3 builds \u00b7 latest: Add modem for NX611J-user 8.1.0 OPM1.171019.011 eng.nubia.20191107.160205 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -19508,7 +19567,7 @@
   },
   "nx617j": {
    "ref": "NX617-user-7.1.2-N2G47H-eng.nubia.20180403.113852-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/nubia/nx617j - 1 build \u00b7 latest: Add NX617-user 7.1.2 N2G47H eng.nubia.20180403.113852 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19707,8 +19766,13 @@
    ]
   },
   "nx679j": {
-   "error": "no refs",
-   "title": ""
+   "ref": "qssi-user-12-SKQ1.211019.001-eng.nubia.20220203.173909-release-keys",
+   "android": 12,
+   "title": "dumps/nubia/nx679j - 1 build \u00b7 latest: qssi-user 12 SKQ1.211019.001 eng.nubia.20220203.173909 release-keys",
+   "nrefs": 1,
+   "all_refs": [
+    "qssi-user-12-SKQ1.211019.001-eng.nubia.20220203.173909-release-keys"
+   ]
   },
   "nx679s": {
    "ref": "qssi-user-12-SKQ1.220502.001-eng.nubia.20220904.224257-release-keys",
@@ -19787,7 +19851,7 @@
   },
   "nx907j": {
    "ref": "NX907J-user-7.1.1-NMF26F-eng.nubia.20170918.181106-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/nubia/nx907j - 1 build \u00b7 latest: Add system for NX907J-user 7.1.1 NMF26F eng.nubia.20170918.181106 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19886,7 +19950,7 @@
  "zte": {
   "ailsa_ii": {
    "ref": "P996A01_O-user-8.0.0-OPR1.170623.032-28-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/zte/ailsa_ii - 1 build \u00b7 latest: Add P996A01_O-user 8.0.0 OPR1.170623.032 28 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19895,7 +19959,7 @@
   },
   "fujisan": {
    "ref": "Z999-user-7.1.2-N2G47H-20170727.205944-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/zte/fujisan - 1 build \u00b7 latest: Z999-user 7.1.2 N2G47H 20170727.205944 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19904,7 +19968,7 @@
   },
   "jerry": {
    "ref": "Z988-user-6.0.1-MMB29M-20160918.091427-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/zte/jerry - 1 build \u00b7 latest: Add system for Z988-user 6.0.1 MMB29M 20160918.091427 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19922,7 +19986,7 @@
   },
   "lol": {
    "ref": "Z958-user-5.1-LMY47O-20150612.162917-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/zte/lol - 1 build \u00b7 latest: Z958-user 5.1 LMY47O 20150612.162917 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -19931,7 +19995,7 @@
   },
   "msm8909w": {
    "ref": "ZW20-user-8.1.0-OPM1.171019.011-148-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/zte/msm8909w - 1 build \u00b7 latest: Add system for ZW20-user 8.1.0 OPM1.171019.011 148 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20021,8 +20085,14 @@
    ]
   },
   "p855a02": {
-   "error": "no refs",
-   "title": ""
+   "ref": "msmnile-user-9-PKQ1.190328.001-213-release-keys",
+   "android": 10,
+   "title": "dumps/zte/p855a02 - 2 builds \u00b7 latest: Add system for msmnile-user 10 QKQ1.191014.001 20200103.065735 release-keys",
+   "nrefs": 2,
+   "all_refs": [
+    "msmnile-user-10-QKQ1.191014.001-20200103.065735-release-keys",
+    "msmnile-user-9-PKQ1.190328.001-213-release-keys"
+   ]
   },
   "p855a03_na": {
    "ref": "msmnile-user-9-PKQ1.190519.001-158-release-keys",
@@ -20132,7 +20202,7 @@
   },
   "z5151": {
    "ref": "Z5151V-user-8.1.0-OPM1.171019.026-322-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/zte/z5151 - 1 build \u00b7 latest: Add Z5151V-user 8.1.0 OPM1.171019.026 322 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20160,7 +20230,7 @@
   },
   "zte_blade_v0820": {
    "ref": "full_zte6750_35g_n-user-7.0-NRD90M-1506315374-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/zte/zte_blade_v0820 - 1 build \u00b7 latest: full_zte6750_35g_n-user 7.0 NRD90M 1506315374 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20171,7 +20241,7 @@
  "tcl": {
   "a3a_8_4g": {
    "ref": "9027X-user-8.1.0-O11019-vB43-0-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/tcl/a3a_8_4g - 2 builds \u00b7 latest: 9027X-user 8.1.0 O11019 vB43-0 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -20208,7 +20278,7 @@
   },
   "curie": {
    "ref": "5003D-user-8.1.0-OPM2.171019.012-5003D_ALWE_V1.1-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/tcl/curie - 1 build \u00b7 latest: Add system for 5003D-user 8.1.0 OPM2.171019.012 5003D_ALWE_V1.1 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20226,7 +20296,7 @@
   },
   "feijao": {
    "ref": "Mirage-user-6.0.1-MHC19Q-ZNH2KAS2CJ-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/tcl/feijao - 1 build \u00b7 latest: Add Mirage-user 6.0.1 MHC19Q ZNH2KAS2CJ release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20255,7 +20325,7 @@
   },
   "u3a_10_wifi": {
    "ref": "full_U3A_10_WIFI-eng-8.1.0-O11019-GUB-release-keys",
-   "android": 10,
+   "android": null,
    "title": "dumps/tcl/u3a_10_wifi - 1 build \u00b7 latest: full_U3A_10_WIFI-eng 8.1.0 O11019 GUB release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20314,7 +20384,7 @@
   },
   "shk": {
    "ref": "qssi-userdebug-14-UKQ1.231025.001-eng.jenkin.20240305.081352-release-keys",
-   "android": 14,
+   "android": null,
    "title": "dumps/hmd/shk - 1 build \u00b7 latest: qssi-userdebug 14 UKQ1.231025.001 eng.jenkin.20240305.081352 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20358,8 +20428,8 @@
    ]
   },
   "agta": {
-   "ref": "Agent_user_13_TP1A.220624.014_00WW_2_420_release-keys,release-keys",
-   "android": 13,
+   "ref": "P19616AA1-user-12-SP1A.210812.016-00WW_1_320-release-keys",
+   "android": 12,
    "title": "dumps/nokia/agta - 2 builds \u00b7 latest: Agent_user_13_TP1A.220624.014_00WW_2_420_release-keys,release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -20432,7 +20502,7 @@
   },
   "b2n": {
    "ref": "unknown_00CN-user-8.0.0-OPR1.170623.026-00CN_1_110-dev-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/nokia/b2n - 1 build \u00b7 latest: Add unknown_00CN-user 8.0.0 OPR1.170623.026 00CN_1_110 dev-keys (prototype firmware from @Hikari_Calyx on Twitter)",
    "nrefs": 1,
    "all_refs": [
@@ -20481,7 +20551,7 @@
   },
   "c1n": {
    "ref": "TA-1041_00CN-user-7.1.1-NMF26F-00CN_0_430-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/nokia/c1n - 1 build \u00b7 latest: TA-1041_00CN-user 7.1.1 NMF26F 00CN_0_430 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20665,7 +20735,7 @@
   },
   "dynamo": {
    "ref": "Dynamo_00WW-user-8.1.0-OPR1.170623.026-00WW_1_16K-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/nokia/dynamo - 1 build \u00b7 latest: Add system for Dynamo_00WW-user 8.1.0 OPR1.170623.026 00WW_1_16K release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20713,7 +20783,7 @@
   },
   "evw": {
    "ref": "Dynamo2_VZW-user-8.1.0-OPM1.171019.026-00WW_0_440-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/nokia/evw - 1 build \u00b7 latest: Add system for Dynamo2_VZW-user 8.1.0 OPM1.171019.026 00WW_0_440 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20778,7 +20848,7 @@
   },
   "ipa": {
    "ref": "IPA-user-8.1.0-OPM2.171019.012-0.1934.10.02-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/nokia/ipa - 1 build \u00b7 latest: IPA-user 8.1.0 OPM2.171019.012 0.1934.10.02 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -20865,7 +20935,7 @@
   },
   "nokia": {
    "ref": "Nokia-8110-4G-user-6.0.1-MMB29M-16.00.17.00-dev-keys",
-   "android": 16,
+   "android": 6,
    "title": "dumps/nokia/nokia - 2 builds \u00b7 latest: Add system for Nokia 8110 4G-user 6.0.1 MMB29M 13.00.17.01 dev-keys",
    "nrefs": 2,
    "all_refs": [
@@ -20893,7 +20963,7 @@
   },
   "nokia_800_tough": {
    "ref": "Nokia-800-Tough-user-6.0.1-MMB29M-20.01.17.01-dev-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/nokia/nokia_800_tough - 1 build \u00b7 latest: Nokia 800 Tough-user 6.0.1 MMB29M 20.01.17.01 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21010,7 +21080,7 @@
   },
   "ple": {
    "ref": "TA-1025_00WW-user-8.0.0-OPR1.170623.026-00WW_5_220-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/nokia/ple - 1 build \u00b7 latest: TA-1025_00WW-user 8.0.0 OPR1.170623.026 00WW_5_220 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21068,7 +21138,7 @@
   },
   "rdd": {
    "ref": "Riddler_user_13_TP1A.220624.014_00WW_3_220_release-keys",
-   "android": 13,
+   "android": null,
    "title": "dumps/nokia/rdd - 3 builds \u00b7 latest: Riddler_user_13_TP1A.220624.014_00WW_3_220_release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -21343,7 +21413,7 @@
   },
   "hd1": {
    "ref": "FS8024_00CN-user-8.0.0-OPR1.170623.027-00CN_0_060-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/sharp/hd1 - 1 build \u00b7 latest: Add system for FS8024_00CN-user 8.0.0 OPR1.170623.027 00CN_0_060 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21367,7 +21437,7 @@
   },
   "sat": {
    "ref": "master",
-   "android": null,
+   "android": 7,
    "title": "dumps/sharp/sat - 3 builds \u00b7 latest: FS8016_00WW-user 7.1.1 NMF26X 00WW_1_35F release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -21378,7 +21448,7 @@
   },
   "sd1": {
    "ref": "FS8015_00WW-user-8.0.0-OPR1.170623.027-00WW_1_380-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/sharp/sd1 - 1 build \u00b7 latest: Add FS8015_00WW-user 8.0.0 OPR1.170623.027 00WW_1_380 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21464,7 +21534,7 @@
  "coolpad": {
   "c558": {
    "ref": "full_k39tv1_bsp_512-user-8.1.0-O11019-1544695559-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/coolpad/c558 - 1 build \u00b7 latest: Add full_k39tv1_bsp_512-user 8.1.0 O11019 1544695559 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21473,7 +21543,7 @@
   },
   "coolpad": {
    "ref": "full_bird6739tv1_bsp_512-user-8.1.0-O11019-1539144115-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/coolpad/coolpad - 1 build \u00b7 latest: Add full_bird6739tv1_bsp_512-user 8.1.0 O11019 1539144115 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21482,7 +21552,7 @@
   },
   "coolpad_1803": {
    "ref": "sp9850ka_1h10_gofOsea-user-8.1.0-OPM2.171019.012-49420-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/coolpad/coolpad_1803 - 1 build \u00b7 latest: Add system for sp9850ka_1h10_gofOsea-user 8.1.0 OPM2.171019.012 49420 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21491,7 +21561,7 @@
   },
   "le_ares": {
    "ref": "le_ares-user-6.0.1-VDXCNCM5810105230S-eng.buildfarm.20170523.204421-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/coolpad/le_ares - 1 build \u00b7 latest: le_ares-user 6.0.1 VDXCNCM5810105230S eng.buildfarm.20170523.204421 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21500,7 +21570,7 @@
   },
   "n3_mini": {
    "ref": "full_t939w_v4_k_zxt_za76ew_go-user-8.1.0-O11019-1538015370-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/coolpad/n3_mini - 1 build \u00b7 latest: Add full_t939w_v4_k_zxt_za76ew_go-user 8.1.0 O11019 1538015370 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21509,7 +21579,7 @@
   },
   "roadie": {
    "ref": "msm8909_512go-user-8.1.0-OPM1.171019.026-eng.builde.20180623.215200-test-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/coolpad/roadie - 1 build \u00b7 latest: Add msm8909_512go-user 8.1.0 OPM1.171019.026 eng.builde.20180623.215200 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21538,7 +21608,7 @@
   },
   "gionee_bj17g06": {
    "ref": "msm8937_64-user-7.1.1-NMF26F-2194-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/gionee/gionee_bj17g06 - 1 build \u00b7 latest: Add msm8937_64-user 7.1.1 NMF26F 2194 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21547,7 +21617,7 @@
   },
   "gionee_sw17g12": {
    "ref": "full_gnsz6758_66_n-user-7.1.1-N6F26Q-1509594663-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/gionee/gionee_sw17g12 - 1 build \u00b7 latest: Add full_gnsz6758_66_n-user 7.1.1 N6F26Q 1509594663 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21556,7 +21626,7 @@
   },
   "gionee_wbw5617": {
    "ref": "user-5.1-LMY47I-1453173610-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/gionee/gionee_wbw5617 - 1 build \u00b7 latest: user 5.1 LMY47I 1453173610 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21614,7 +21684,7 @@
   },
   "p681": {
    "ref": "full_rlk8321_tb_rc_m-user-6.0-MRA58K-1473494062-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/micromax/p681 - 1 build \u00b7 latest: full_rlk8321_tb_rc_m-user 6.0 MRA58K 1473494062 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21623,7 +21693,7 @@
   },
   "q4002": {
    "ref": "Q4002-user-8.1.0-OPM2.171019.012-134-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/micromax/q4002 - 1 build \u00b7 latest: Add system for Q4002-user 8.1.0 OPM2.171019.012 134 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21632,7 +21702,7 @@
   },
   "q409a": {
    "ref": "Q409A-user-8.1.0-OPM2.171019.012-23-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/micromax/q409a - 1 build \u00b7 latest: Add system for Q409A-user 8.1.0 OPM2.171019.012 23 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21643,7 +21713,7 @@
  "lava": {
   "iris51": {
    "ref": "cm05_64v8_native-user-8.1.0-OPM2.171019.012-44418-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lava/iris51 - 1 build \u00b7 latest: Add system for cm05_64v8_native-user 8.1.0 OPM2.171019.012 44418 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21652,7 +21722,7 @@
   },
   "le9810": {
    "ref": "full_lava6739_32_op68-user-8.1.0-O11019-1542802547-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lava/le9810 - 1 build \u00b7 latest: Add system for full_lava6739_32_op68-user 8.1.0 O11019 1542802547 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21661,7 +21731,7 @@
   },
   "le9820": {
    "ref": "full_lava6762_op70-user-8.1.0-O11019-1543294913-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lava/le9820 - 1 build \u00b7 latest: Add system for full_lava6762_op70-user 8.1.0 O11019 1543294913 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21763,7 +21833,7 @@
   },
   "z51": {
    "ref": "sp9832e_op54_gofu_osea-user-8.1.0-OPM2.171019.012-448-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/lava/z51 - 1 build \u00b7 latest: Add system for sp9832e_op54_gofu_osea-user 8.1.0 OPM2.171019.012 448 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21783,7 +21853,7 @@
  "karbonn": {
   "k9_smart_plus": {
    "ref": "sn15k_64v8_gofu_osea-user-8.1.0-OPM2.171019.012-36218-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/karbonn/k9_smart_plus - 1 build \u00b7 latest: Add system for sn15k_64v8_gofu_osea-user 8.1.0 OPM2.171019.012 36218 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21801,7 +21871,7 @@
   },
   "platinum_p9_pro": {
    "ref": "sp9832e_1h10_oversea-user-8.1.0-OPM2.171019.012-37515-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/karbonn/platinum_p9_pro - 1 build \u00b7 latest: Add system for sp9832e_1h10_oversea-user 8.1.0 OPM2.171019.012 37515 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21812,7 +21882,7 @@
  "bq": {
   "bardock": {
    "ref": "bardock_bq-user-8.1.0-OPM1.171019.026-2168-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/bardock - 1 build \u00b7 latest: Add bardock_bq-user 8.1.0 OPM1.171019.026 2168 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21821,7 +21891,7 @@
   },
   "bardock-pro": {
    "ref": "bardockpro_bq-user-8.1.0-OPM1.171019.026-2395-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/bardock-pro - 2 builds \u00b7 latest: bardockpro_bq-user 8.1.0 OPM1.171019.026 2395 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -21831,7 +21901,7 @@
   },
   "bardockpro": {
    "ref": "bardockpro_bq-user-8.1.0-OPM1.171019.026-717-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/bardockpro - 2 builds \u00b7 latest: Add bardockpro_bq-user 8.1.0 OPM1.171019.026 717 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -21841,7 +21911,7 @@
   },
   "jeice": {
    "ref": "jeice_bq-user-8.1.0-OPM1.171019.026-2409-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/jeice - 7 builds \u00b7 latest: Add jeice_bq-user 8.1.0 OPM1.171019.026 2409 release-keys",
    "nrefs": 7,
    "all_refs": [
@@ -21856,7 +21926,7 @@
   },
   "nappa_s": {
    "ref": "nappa_s_bq-user-8.1.0-OPM1.171019.026-1696-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/nappa_s - 1 build \u00b7 latest: Add nappa_s_bq-user 8.1.0 OPM1.171019.026 1696 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21865,7 +21935,7 @@
   },
   "raditz": {
    "ref": "raditz_bq-user-8.1.0-OPM1.171019.026-1695-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/raditz - 1 build \u00b7 latest: Add system for raditz_bq-user 8.1.0 OPM1.171019.026 1695 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21874,7 +21944,7 @@
   },
   "raditz_s": {
    "ref": "raditz_s_bq-user-8.1.0-OPM1.171019.026-1694-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/raditz_s - 1 build \u00b7 latest: Add raditz_s_bq-user 8.1.0 OPM1.171019.026 1694 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21883,7 +21953,7 @@
   },
   "yamcha": {
    "ref": "yamcha_bq-user-8.1.0-OPM1.171019.026-2011-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/yamcha - 3 builds \u00b7 latest: Add yamcha-user 7.1.2 N2G47H 1743 release-keys",
    "nrefs": 3,
    "all_refs": [
@@ -21909,7 +21979,7 @@
   },
   "zangyapro": {
    "ref": "zangyapro_bq-user-8.1.0-OPM1.171019.019-485-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/bq/zangyapro - 1 build \u00b7 latest: Add zangyapro_bq-user 8.1.0 OPM1.171019.019 485 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21948,7 +22018,7 @@
   },
   "v12bnlite": {
    "ref": "v12bnlite-user-7.1.2-N2G47H-eng.android.1535682088-release-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/wiko/v12bnlite - 1 build \u00b7 latest: v12bnlite-user 7.1.2 N2G47H eng.android.1535682088 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21957,7 +22027,7 @@
   },
   "v2806": {
    "ref": "v2806-user-6.0-MRA58K-151-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/wiko/v2806 - 1 build \u00b7 latest: v2806-user 6.0 MRA58K 151 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21966,7 +22036,7 @@
   },
   "w-k200": {
    "ref": "full_k200_1g-user-8.1.0-O11019-1535015911-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/wiko/w-k200 - 1 build \u00b7 latest: Add system for full_k200_1g-user 8.1.0 O11019 1535015911 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -21985,7 +22055,7 @@
   },
   "w_k400": {
    "ref": "full_k400-user-8.1.0-O11019-1533186647-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/wiko/w_k400 - 1 build \u00b7 latest: Add system for full_k400-user 8.1.0 O11019 1533186647 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22127,7 +22197,7 @@
   },
   "one_max": {
    "ref": "One_Max_EEA-user-8.1.0-PPR1.180610.011-eng.root.20190124.132022-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/umidigi/one_max - 1 build \u00b7 latest: Add system for One_Max_EEA-user 8.1.0 PPR1.180610.011 eng.root.20190124.132022 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22154,7 +22224,7 @@
   },
   "z2": {
    "ref": "full_g36v63c2k_kw-user-8.1.0-O11019-1529639592-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/umidigi/z2 - 1 build \u00b7 latest: Add full_g36v63c2k_kw-user 8.1.0 O11019 1529639592 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22174,7 +22244,7 @@
  "oukitel": {
   "c12": {
    "ref": "C12_EEA-user-8.1.0-O11019-1554082491-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/oukitel/c12 - 1 build \u00b7 latest: Add system for C12_EEA-user 8.1.0 O11019 1554082491 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22239,7 +22309,7 @@
   },
   "s80": {
    "ref": "full_k63v2_64_bsp-user-8.1.0-O11019-1536869854-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/doogee/s80 - 1 build \u00b7 latest: Add system for full_k63v2_64_bsp-user 8.1.0 O11019 1536869854 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22257,7 +22327,7 @@
   },
   "x90": {
    "ref": "full_k80hd_bsp_fwv_512m-user-8.1.0-O11019-1558923087-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/doogee/x90 - 1 build \u00b7 latest: Add system for full_k80hd_bsp_fwv_512m-user 8.1.0 O11019 1558923087 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22275,7 +22345,7 @@
   },
   "y7": {
    "ref": "s9863a1h10_Natv-user-8.1.0-OPM2.171019.012-20190321-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/doogee/y7 - 1 build \u00b7 latest: Add system for s9863a1h10_Natv-user 8.1.0 OPM2.171019.012 20190321 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22445,7 +22515,7 @@
  "cubot": {
   "cubot_j3": {
    "ref": "CUBOT_J3-user-8.1.0-O11019-1592896975-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/cubot/cubot_j3 - 1 build \u00b7 latest: CUBOT_J3-user 8.1.0 O11019 1592896975 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22538,7 +22608,7 @@
  "android": {
   "aosp_arm64": {
    "ref": "aosp_arm64-userdebug-10-QP1A.191005.007-5962411-test-keys",
-   "android": 10,
+   "android": null,
    "title": "dumps/android/aosp_arm64 - 1 build \u00b7 latest: Add system for aosp_arm64-userdebug 10 QP1A.191005.007 5962411 test-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22617,7 +22687,7 @@
   },
   "glass_v3": {
    "ref": "glass_v3-user-8.1.0-OPM1.200313.001-eng.jbolin.20200314.035609-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/android/glass_v3 - 2 builds \u00b7 latest: glass_v3-user 8.1.0 OPM1.200313.001 eng.jbolin.20200314.035609 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -22627,7 +22697,7 @@
   },
   "hs8916qc": {
    "ref": "T88QM-user-5.1.1-LMY47V-2.01.01-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/android/hs8916qc - 1 build \u00b7 latest: T88QM-user 5.1.1 LMY47V 2.01.01 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22636,7 +22706,7 @@
   },
   "maestro7872": {
    "ref": "M15-user-7.0-NRD90M-eng.FiiO.20200326.164050-test-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/android/maestro7872 - 4 builds \u00b7 latest: M11-user 7.0 NRD90M eng.FiiO.20200326.191849 test-keys",
    "nrefs": 4,
    "all_refs": [
@@ -22707,7 +22777,7 @@
   },
   "smdk7270": {
    "ref": "m9-user-7.0-NRD90M-eng.FiiO.20200519.180418-test-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/android/smdk7270 - 3 builds \u00b7 latest: m6-user 7.0 NRD90M eng.FiiO.20200519.165027 test-keys",
    "nrefs": 3,
    "all_refs": [
@@ -22798,7 +22868,7 @@
   },
   "ocean": {
    "ref": "ocean-user-8.1.0-OPM1.171019.026-1-dev-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/smartisan/ocean - 1 build \u00b7 latest: Add system for ocean-user 8.1.0 OPM1.171019.026 1 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22807,7 +22877,7 @@
   },
   "oxford": {
    "ref": "oxford-user-7.1.1-NGI77B-1-dev-keys",
-   "android": null,
+   "android": 7,
    "title": "dumps/smartisan/oxford - 1 build \u00b7 latest: Add oxford-user 7.1.1 NGI77B 1 dev-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22816,7 +22886,7 @@
   },
   "trident": {
    "ref": "trident-user-8.1.0-OPM1.171019.026-58-dev-keys",
-   "android": 11,
+   "android": 8,
    "title": "dumps/smartisan/trident - 3 builds \u00b7 latest: Add system for trident-user 8.1.0 OPM1.171019.026 58 dev-keys",
    "nrefs": 3,
    "all_refs": [
@@ -22829,7 +22899,7 @@
  "jio": {
   "f491h": {
    "ref": "MAD-user-6.0-MRA58K-Jio-F491H-F001-04-13-310823-release-keys",
-   "android": 13,
+   "android": 6,
    "title": "dumps/jio/f491h - 1 build \u00b7 latest: MAD-user 6.0 MRA58K Jio-F491H-F001-04-13-310823 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22868,7 +22938,7 @@
  "reliance": {
   "rc501l": {
    "ref": "full_aeon6735_65u_s_l1-user-5.1-LMY47D-1452005901-release-keys",
-   "android": null,
+   "android": 5,
    "title": "dumps/reliance/rc501l - 1 build \u00b7 latest: Add system for full_aeon6735_65u_s_l1-user 5.1 LMY47D 1452005901 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -22879,7 +22949,7 @@
  "multilaser": {
   "ml-ti-ms40g": {
    "ref": "MS40G-user-8.1.0-V4_20180717-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/multilaser/ml-ti-ms40g - 2 builds \u00b7 latest: Add system for MS40G-user 8.1.0 V15_20191014 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -22891,7 +22961,7 @@
  "allcall": {
   "allcall_s1_x": {
    "ref": "full_a600w_v1_a_hxgj_ac18e_all_o-user-8.1.0-O11019-1541588879-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/allcall/allcall_s1_x - 1 build \u00b7 latest: Add system for full_a600w_v1_a_hxgj_ac18e_all_o-user 8.1.0 O11019 1541588879 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -23009,7 +23079,7 @@
   },
   "v220a": {
    "ref": "V220A_open-user-8.1.0-O11019-V220A_OPEN_U_M5_20200206-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/vsmart/v220a - 2 builds \u00b7 latest: V220A_open-user 8.1.0 O11019 V220A_OPEN_U_M10_20210222 release-keys",
    "nrefs": 2,
    "all_refs": [
@@ -23060,7 +23130,7 @@
  "cat": {
   "cats60": {
    "ref": "msm8952_64-user-6.0.1-MMB29M-2654-release-keys",
-   "android": null,
+   "android": 6,
    "title": "dumps/cat/cats60 - 1 build \u00b7 latest: Add system for msm8952_64-user 6.0.1 MMB29M 2654 release-keys",
    "nrefs": 1,
    "all_refs": [
@@ -23069,7 +23139,7 @@
   },
   "cats61": {
    "ref": "CatS61-user-8.1.0-OPM1.171019.011-LTE_D0201121.0_S61_0.053.02-release-keys",
-   "android": null,
+   "android": 8,
    "title": "dumps/cat/cats61 - 1 build \u00b7 latest: CatS61-user 8.1.0 OPM1.171019.011 LTE_D0201121.0_S61_0.053.02 release-keys",
    "nrefs": 1,
    "all_refs": [

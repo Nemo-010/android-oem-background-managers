@@ -164,6 +164,161 @@
     "repo": "op5e8bl1",
     "tier": "",
     "old": false
+   },
+   {
+    "ref": "sys_mssi_64_cn_armv82-user-15-AP3A.240617.008-1747207623321-release-keys--IN",
+    "android": 15,
+    "title": "dumps/realme/re58b6l1 - 9 builds \u00b7 latest: sys_mssi_64_cn_armv82-user 15 AP3A.240617.008 1747207623321 release-keys",
+    "nrefs": 9,
+    "all_refs": [
+     "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1687096740770-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1694223451477-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1703208405687-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1706265261923-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1709725231079-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1722249470570-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-14-UP1A.230620.001-1700830599066-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-15-AP3A.240617.008-1742658079927-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-15-AP3A.240617.008-1747207623321-release-keys--IN"
+    ],
+    "market": "RMX3741",
+    "model": "",
+    "release": "15",
+    "sdk": "35",
+    "brand": "realme",
+    "device": "ossi",
+    "vendor": "realme",
+    "repo": "re58b6l1",
+    "tier": "low"
+   },
+   {
+    "ref": "qssi-user-15-AP3A.240617.008-1736872484407-release-keys--IN",
+    "android": 15,
+    "title": "dumps/realme/re5c82l1 - 9 builds \u00b7 latest: qssi-user 15 AP3A.240617.008 1736872484407 release-keys",
+    "nrefs": 9,
+    "all_refs": [
+     "qssi-user-14-UKQ1.230924.001-1704561006729-release-keys--IN",
+     "qssi-user-14-UKQ1.230924.001-1708602833257-release-keys--EUEX",
+     "qssi-user-14-UKQ1.230924.001-1708602833257-release-keys--IN",
+     "qssi-user-14-UKQ1.230924.001-1712506347505-release-keys--IN",
+     "qssi-user-14-UKQ1.230924.001-1715270474741-release-keys--IN",
+     "qssi-user-14-UKQ1.230924.001-1724560850401-release-keys--IN",
+     "qssi-user-14-UKQ1.230924.001-1727604102488-release-keys--IN",
+     "qssi-user-15-AP3A.240617.008-1736872484407-release-keys--IN",
+     "qssi-user-VanillaIceCream-AP31.240322.016-1714903818523-release-keys--IN"
+    ],
+    "market": "RMX3840",
+    "model": "RE5C82L1",
+    "release": "15",
+    "sdk": "35",
+    "brand": "realme",
+    "device": "ossi",
+    "vendor": "realme",
+    "repo": "re5c82l1",
+    "tier": "low"
+   },
+   {
+    "ref": "qssi-user-15-AP3A.240617.008-1739450522127-release-keys--IN",
+    "android": 15,
+    "title": "dumps/oppo/op56d3l1 - 2 builds \u00b7 latest: qssi-user 15 AP3A.240617.008 1739450522127 release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "qssi-user-15-AP3A.240617.008-1736352935402-release-keys--IN",
+     "qssi-user-15-AP3A.240617.008-1739450522127-release-keys--IN"
+    ],
+    "market": "CPH2521",
+    "model": "",
+    "release": "15",
+    "sdk": "35",
+    "brand": "OPPO",
+    "device": "ossi",
+    "vendor": "oppo",
+    "repo": "op56d3l1",
+    "tier": "mid"
+   },
+   {
+    "ref": "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1717487520328-release-keys--IN",
+    "android": 14,
+    "title": "dumps/oneplus/op557al1 - 24 builds \u00b7 latest: sys_mssi_64_cn_armv82-user 14 UKQ1.230924.001 1717487520328 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "sys_mssi_64_cn_armv82-user-12-SP1A.210812.016-1652845868608-release-keys--EUEX",
+     "sys_mssi_64_cn_armv82-user-12-SP1A.210812.016-1670066867654-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-12-SP1A.210812.016-1675396489619-release-keys--EUEX",
+     "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1672712153623-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1675994309885-release-keys--EUEX",
+     "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1675994309885-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-13-TP1A.220905.001-1698849034812-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1701942806382-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1704373773876-release-keys--EUEX",
+     "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1713175990472-release-keys--IN",
+     "sys_mssi_64_cn_armv82-user-14-UKQ1.230924.001-1717487520328-release-keys--IN"
+    ],
+    "market": "OnePlus Nord 2T 5G",
+    "model": "",
+    "release": "14",
+    "sdk": "34",
+    "brand": "oplus",
+    "device": "ossi",
+    "vendor": "oneplus",
+    "repo": "op557al1",
+    "tier": "mid"
+   },
+   {
+    "ref": "qssi-user-15-AP3A.240617.008-1731935079698-release-keys--ALLNET",
+    "android": 15,
+    "title": "dumps/oneplus/op591bl1 - 12 builds \u00b7 latest: qssi-user 15 AP3A.240617.008 1731935079698 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-13-TP1A.220905.001-1671788551669-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1673544484332-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1675425548883-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1677080064253-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1678874511558-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1681737994550-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1683522454482-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1689154741653-release-keys--ALLNET",
+     "qssi-user-13-TP1A.220905.001-1690201378447-release-keys--ALLNET",
+     "qssi-user-14-UKQ1.230924.001-1699668029178-release-keys--ALLNET",
+     "qssi-user-15-AP3A.240617.008-1731935079698-release-keys--ALLNET"
+    ],
+    "market": "PHB110",
+    "model": "",
+    "release": "15",
+    "sdk": "35",
+    "brand": "OnePlus",
+    "device": "ossi",
+    "vendor": "oneplus",
+    "repo": "op591bl1",
+    "tier": "high"
+   },
+   {
+    "ref": "qssi-user-15-AP3A.240617.008-1733999889743-release-keys--EUEX",
+    "android": 15,
+    "title": "dumps/oneplus/op5d35l1 - 16 builds \u00b7 latest: qssi-user 15 AP3A.240617.008 1733999889743 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-14-UKQ1.230924.001-1706195496616-release-keys--IN",
+     "qssi-user-14-UKQ1.230924.001-1709010100624-release-keys--US",
+     "qssi-user-14-UKQ1.230924.001-1711451557248-release-keys--IN",
+     "qssi-user-14-UKQ1.231108.001-1718951488312-release-keys--IN",
+     "qssi-user-14-UKQ1.231108.001-1721276155290-release-keys--IN",
+     "qssi-user-14-UKQ1.231108.001-1723606107678-release-keys--IN",
+     "qssi-user-14-UP1A.231005.007-1713892623933-release-keys--IN",
+     "qssi-user-14-UP1A.231005.007-1716308270625-release-keys--IN",
+     "qssi-user-15-AP3A.240617.008-1729800593233-release-keys--IN",
+     "qssi-user-15-AP3A.240617.008-1731904150371-release-keys--IN",
+     "qssi-user-15-AP3A.240617.008-1733999889743-release-keys--EUEX"
+    ],
+    "market": "OnePlus 12R",
+    "model": "",
+    "release": "15",
+    "sdk": "35",
+    "brand": "OnePlus",
+    "device": "ossi",
+    "vendor": "oneplus",
+    "repo": "op5d35l1",
+    "tier": "high"
    }
   ]
  },
@@ -323,6 +478,123 @@
     "repo": "blue",
     "tier": "",
     "old": false
+   },
+   {
+    "ref": "missi_phone_global-user-14-UKQ1.240116.001-V816.0.4.0.UNUINXM-release-keys",
+    "android": 14,
+    "title": "dumps/redmi/breeze - 2 builds \u00b7 latest: missi_phone_global-user 14 UKQ1.240116.001 V816.0.4.0.UNUINXM release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "missi_phone_cn-user-14-UKQ1.240116.001-V816.0.3.0.UNUCNXM-release-keys",
+     "missi_phone_global-user-14-UKQ1.240116.001-V816.0.4.0.UNUINXM-release-keys"
+    ],
+    "market": "",
+    "model": "2406ERN9CC",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Redmi",
+    "device": "breeze",
+    "vendor": "redmi",
+    "repo": "breeze",
+    "tier": "low"
+   },
+   {
+    "ref": "missi_phoneext4_global-user-13-TP1A.220624.014-V14.0.6.0.TKUMIXM-release-keys",
+    "android": 13,
+    "title": "dumps/poco/eos - 4 builds \u00b7 latest: missi_phoneext4_global-user 13 TP1A.220624.014 V14.0.6.0.TKUMIXM release-keys",
+    "nrefs": 4,
+    "all_refs": [
+     "missi_phoneext4_global-user-13-TP1A.220624.014-V14.0.6.0.TKUMIXM-release-keys",
+     "selene-user-11-RP1A.200720.011-V12.5.20.0.RKUMIXM-release-keys",
+     "selene-user-11-RP1A.200720.011-V12.5.4.0.RKUMIXM-release-keys",
+     "selene-user-12-SP1A.210812.016-V13.0.1.0.SKUMIXM-release-keys"
+    ],
+    "market": "",
+    "model": "21061119AG",
+    "release": "13",
+    "sdk": "33",
+    "brand": "Redmi",
+    "device": "selene",
+    "vendor": "poco",
+    "repo": "eos",
+    "tier": "low"
+   },
+   {
+    "ref": "missi_phone_cn-user-14-UP1A.231005.007-V816.0.4.0.ULHCNXM-release-keys",
+    "android": 14,
+    "title": "dumps/redmi/pearl - 4 builds \u00b7 latest: missi-user 15 AP3A.240905.015.A2 OS2.0.1.0.VLHCNXM release-keys",
+    "nrefs": 4,
+    "all_refs": [
+     "missi-user-15-AP3A.240905.015.A2-OS2.0.1.0.VLHCNXM-release-keys",
+     "missi_phone_cn-user-13-TP1A.220624.014-V14.0.2.0.TLHCNXM-release-keys",
+     "missi_phone_cn-user-14-UP1A.231005.007-V816.0.3.0.ULHCNXM-release-keys",
+     "missi_phone_cn-user-14-UP1A.231005.007-V816.0.4.0.ULHCNXM-release-keys"
+    ],
+    "market": "Redmi Note 12T Pro",
+    "model": "23054RA19C",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Redmi",
+    "device": "pearl",
+    "vendor": "redmi",
+    "repo": "pearl",
+    "tier": "mid"
+   },
+   {
+    "ref": "missi_pad_global-user-14-UP1A.231005.007-V816.0.5.0.UHYMIXM-release-keys",
+    "android": 14,
+    "title": "dumps/redmi/spark - 3 builds \u00b7 latest: missi-user 15 AP3A.240905.015.A2 OS2.0.1.0.VHYMIXM release-keys",
+    "nrefs": 3,
+    "all_refs": [
+     "missi-user-15-AP3A.240905.015.A2-OS2.0.1.0.VHYMIXM-release-keys",
+     "missi_pad_global-user-14-UP1A.231005.007-V816.0.1.0.UHYINXM-release-keys",
+     "missi_pad_global-user-14-UP1A.231005.007-V816.0.5.0.UHYMIXM-release-keys"
+    ],
+    "market": "Redmi Pad SE 8.7 4G",
+    "model": "24076RP19G",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Redmi",
+    "device": "spark",
+    "vendor": "redmi",
+    "repo": "spark",
+    "tier": "mid"
+   },
+   {
+    "ref": "missi-user-15-AP3A.240905.015.A2-OS2.0.207.0.VOEEUXM-release-keys",
+    "android": 15,
+    "title": "dumps/xiaomi/goya - 1 build \u00b7 latest: missi-user 15 AP3A.240905.015.A2 OS2.0.207.0.VOEEUXM release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "missi-user-15-AP3A.240905.015.A2-OS2.0.207.0.VOEEUXM-release-keys"
+    ],
+    "market": "Xiaomi 15T",
+    "model": "25069PTEBG",
+    "release": "15",
+    "sdk": "35",
+    "brand": "Xiaomi",
+    "device": "goya",
+    "vendor": "xiaomi",
+    "repo": "goya",
+    "tier": "high"
+   },
+   {
+    "ref": "missi-user-15-AP3A.240905.015.A2-OS2.0.201.0.VOSJPXM-release-keys",
+    "android": 15,
+    "title": "dumps/xiaomi/klimt - 1 build \u00b7 latest: missi-user 15 AP3A.240905.015.A2 OS2.0.201.0.VOSJPXM release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "missi-user-15-AP3A.240905.015.A2-OS2.0.201.0.VOSJPXM-release-keys"
+    ],
+    "market": "Xiaomi 15T Pro",
+    "model": "2506BPN68G",
+    "release": "15",
+    "sdk": "35",
+    "brand": "Xiaomi",
+    "device": "klimt",
+    "vendor": "xiaomi",
+    "repo": "klimt",
+    "tier": "high"
    }
   ]
  },
@@ -441,6 +713,122 @@
     "device": "m3q",
     "vendor": "samsung",
     "repo": "m3q",
+    "tier": "high"
+   },
+   {
+    "ref": "a05snsdxx-user-14-UP1A.231005.007-A057FXXS5CXH9-release-keys",
+    "android": 14,
+    "title": "dumps/samsung/a05s - 3 builds \u00b7 latest: a05snsdxx-user 14 UP1A.231005.007 A057FXXS5CXH9 release-keys",
+    "nrefs": 3,
+    "all_refs": [
+     "a05sins-user-13-TP1A.220624.014-E145FXXU1AWIC-release-keys",
+     "a05snsdxx-user-13-TP1A.220624.014-A057FXXU1AWIE-release-keys",
+     "a05snsdxx-user-14-UP1A.231005.007-A057FXXS5CXH9-release-keys"
+    ],
+    "market": "",
+    "model": "SM-A057F",
+    "release": "14",
+    "sdk": "34",
+    "brand": "samsung",
+    "device": "a05s",
+    "vendor": "samsung",
+    "repo": "a05s",
+    "tier": "low"
+   },
+   {
+    "ref": "a13xnsxx-user-14-UP1A.231005.007-A136BXXU7DXE2-release-keys",
+    "android": 14,
+    "title": "dumps/samsung/a13x - 3 builds \u00b7 latest: a13xnsxx-user 14 UP1A.231005.007 A136BXXS5DXA3 release-keys",
+    "nrefs": 3,
+    "all_refs": [
+     "a13xins-user-14-UP1A.231005.007-M136BXXS6DWL1-release-keys",
+     "a13xnsxx-user-14-UP1A.231005.007-A136BXXS5DXA3-release-keys",
+     "a13xnsxx-user-14-UP1A.231005.007-A136BXXU7DXE2-release-keys"
+    ],
+    "market": "",
+    "model": "SM-A136B",
+    "release": "14",
+    "sdk": "34",
+    "brand": "samsung",
+    "device": "a13x",
+    "vendor": "samsung",
+    "repo": "a13x",
+    "tier": "low"
+   },
+   {
+    "ref": "m56xddxx-user-15-AP3A.240905.015.A2-E566BXXU2AYE4-release-keys",
+    "android": 15,
+    "title": "dumps/samsung/m56x - 1 build \u00b7 latest: m56xddxx-user 15 AP3A.240905.015.A2 E566BXXU2AYE4 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "m56xddxx-user-15-AP3A.240905.015.A2-E566BXXU2AYE4-release-keys"
+    ],
+    "market": "",
+    "model": "SM-E566B",
+    "release": "15",
+    "sdk": "35",
+    "brand": "samsung",
+    "device": "m56x",
+    "vendor": "samsung",
+    "repo": "m56x",
+    "tier": "mid"
+   },
+   {
+    "ref": "a52qnsxx-user-14-UP1A.231005.007-A525FXXSAFXJ2-release-keys",
+    "android": 14,
+    "title": "dumps/samsung/a52q - 2 builds \u00b7 latest: a52qnsxx-user 14 UP1A.231005.007 A525FXXSAFXJ2 release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "a52qnsxx-user-13-TP1A.220624.014-A525FXXS6DWK2-release-keys",
+     "a52qnsxx-user-14-UP1A.231005.007-A525FXXSAFXJ2-release-keys"
+    ],
+    "market": "",
+    "model": "SM-A525F",
+    "release": "14",
+    "sdk": "34",
+    "brand": "samsung",
+    "device": "a52q",
+    "vendor": "samsung",
+    "repo": "a52q",
+    "tier": "mid"
+   },
+   {
+    "ref": "pa1qxxx-user-16-BP4A.251205.006-S931BXXU9CZDP-release-keys",
+    "android": 16,
+    "title": "dumps/samsung/pa1q - 3 builds \u00b7 latest: pa1qxxx-user 16 BP4A.251205.006 S931BXXU9CZDP release-keys",
+    "nrefs": 3,
+    "all_refs": [
+     "pa1qxxx-user-15-AP3A.240905.015.A2-S931BXXU1AYA1-release-keys",
+     "pa1qxxx-user-15-AP3A.240905.015.A2-S931BXXU1AYB4-release-keys",
+     "pa1qxxx-user-16-BP4A.251205.006-S931BXXU9CZDP-release-keys"
+    ],
+    "market": "",
+    "model": "SM-S931B",
+    "release": "16",
+    "sdk": "36",
+    "brand": "samsung",
+    "device": "pa1q",
+    "vendor": "samsung",
+    "repo": "pa1q",
+    "tier": "high"
+   },
+   {
+    "ref": "pa2qxxx-user-16-BP4A.251205.006-S936BXXU9CZDP-release-keys",
+    "android": 16,
+    "title": "dumps/samsung/pa2q - 2 builds \u00b7 latest: pa2qxxx-user 16 BP4A.251205.006 S936BXXU9CZDP release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "pa2qsqw-user-15-AP3A.240905.015.A2-S936USQU1AYA1-release-keys",
+     "pa2qxxx-user-16-BP4A.251205.006-S936BXXU9CZDP-release-keys"
+    ],
+    "market": "",
+    "model": "SM-S936B",
+    "release": "16",
+    "sdk": "36",
+    "brand": "samsung",
+    "device": "pa2q",
+    "vendor": "samsung",
+    "repo": "pa2q",
     "tier": "high"
    }
   ]
@@ -638,23 +1026,19 @@
     "old": false
    },
    {
-    "ref": "Hero_13-user-8.1.0-OPM2.171019.012-37112-release-keys",
-    "android": 13,
-    "title": "dumps/camfone/hero_13 - 1 build \u00b7 latest: Add system for Hero_13-user 8.1.0 OPM2.171019.012 37112 release-keys",
+    "ref": "sn15k_64v8_gofu_osea-user-8.1.0-OPM2.171019.012-43517-release-keys",
+    "android": 8,
+    "title": "dumps/camfone/hero_12 - 1 build \u00b7 latest: Add system for sn15k_64v8_gofu_osea-user 8.1.0 OPM2.171019.012 43517 release-keys",
     "nrefs": 1,
     "all_refs": [
-     "Hero_13-user-8.1.0-OPM2.171019.012-37112-release-keys"
+     "sn15k_64v8_gofu_osea-user-8.1.0-OPM2.171019.012-43517-release-keys"
     ],
-    "market": "",
-    "model": "hero_13",
-    "release": "13",
-    "sdk": "",
-    "brand": "",
-    "device": "",
     "vendor": "camfone",
-    "repo": "hero_13",
+    "repo": "hero_12",
+    "market": "",
+    "model": "hero_12",
     "tier": "low",
-    "old": false
+    "old": true
    }
   ]
  },
@@ -790,6 +1174,90 @@
     "vendor": "asus",
     "repo": "asus_ai2203",
     "tier": "high"
+   },
+   {
+    "ref": "qssi-user-13-TKQ1.220807.001-33.0210.0210.296-release-keys",
+    "android": 13,
+    "title": "dumps/asus/asus_i006d - 19 builds \u00b7 latest: qssi-user 13 TKQ1.220807.001 33.0210.0210.296 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-11-RKQ1.201022.002-30.11.51.112-release-keys",
+     "qssi-user-12-SKQ1.210821.001-31.1010.0410.43-release-keys",
+     "qssi-user-12-SKQ1.210821.001-31.1010.0410.61-release-keys",
+     "qssi-user-12-SKQ1.210821.001-31.1010.0410.72-release-keys",
+     "qssi-user-12-SKQ1.210821.001-31.1010.0411.113-release-keys",
+     "qssi-user-12-SKQ1.210821.001-31.1010.0411.122-release-keys",
+     "qssi-user-12-SKQ1.210821.001-31.1010.0411.132-release-keys",
+     "qssi-user-12-SKQ1.210821.001-31.1010.0411.89-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0210.0210.210-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0210.0210.296-release-keys",
+     "qssi-userdebug-11-RKQ1.200903.002-30.02.46.97-test-keys"
+    ],
+    "market": "",
+    "model": "ASUS_I006D",
+    "release": "13",
+    "sdk": "33",
+    "brand": "asus",
+    "device": "ASUS_I006D",
+    "vendor": "asus",
+    "repo": "asus_i006d",
+    "tier": "low"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.230924.001-34.0210.0210.241-0-release-keys",
+    "android": 14,
+    "title": "dumps/asus/asus_ai2201 - 13 builds \u00b7 latest: qssi-user 14 UKQ1.230924.001 34.0210.0210.241-0 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-12-SKQ1.220406.001-32.2810.2205.63-0-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2810.2207.134-0-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2810.2208.160-0-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2810.2209.195-0-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2810.2210.216-0-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2810.2210.220-0-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2810.2212.241-0-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0610.2810.104-0-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0610.2810.157-0-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0610.2810.72-0-release-keys",
+     "qssi-user-14-UKQ1.230924.001-34.0210.0210.241-0-release-keys"
+    ],
+    "market": "",
+    "model": "ASUS_AI2201",
+    "release": "14",
+    "sdk": "34",
+    "brand": "asus",
+    "device": "ASUS_AI2201",
+    "vendor": "asus",
+    "repo": "asus_ai2201",
+    "tier": "mid"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.230924.001-34.0304.2004.87-release-keys",
+    "android": 14,
+    "title": "dumps/asus/asus_ai2202 - 13 builds \u00b7 latest: qssi-user 14 UKQ1.230924.001 34.0304.2004.145 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-12-SKQ1.220406.001-32.2004.2004.84-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2050.2050.29-release-keys",
+     "qssi-user-12-SKQ1.220406.001-32.2050.2050.43-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0804.2060.113-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0804.2060.142-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0804.2060.65-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0804.2060.73-release-keys",
+     "qssi-user-13-TKQ1.220807.001-33.0804.2060.88-release-keys",
+     "qssi-user-14-UKQ1.230924.001-34.0304.2004.108-release-keys",
+     "qssi-user-14-UKQ1.230924.001-34.0304.2004.145-release-keys",
+     "qssi-user-14-UKQ1.230924.001-34.0304.2004.87-release-keys"
+    ],
+    "market": "",
+    "model": "ASUS_AI2202",
+    "release": "14",
+    "sdk": "34",
+    "brand": "asus",
+    "device": "ASUS_AI2202",
+    "vendor": "asus",
+    "repo": "asus_ai2202",
+    "tier": "mid"
    }
   ]
  },
@@ -872,6 +1340,63 @@
     "vendor": "meizu",
     "repo": "meizu20inf",
     "tier": "high"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.240523.001-1721478536-release-keys",
+    "android": 14,
+    "title": "dumps/meizu/meizuvenus - 1 build \u00b7 latest: qssi-user 14 UKQ1.240523.001 1721478536 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "qssi-user-14-UKQ1.240523.001-1721478536-release-keys"
+    ],
+    "market": "",
+    "model": "MEIZU Lucky 08",
+    "release": "14",
+    "sdk": "34",
+    "brand": "meizu",
+    "device": "MeizuVenus",
+    "vendor": "meizu",
+    "repo": "meizuvenus",
+    "tier": "low"
+   },
+   {
+    "ref": "qssi_64-user-14-UKQ1.230917.001-1724151849-release-keys",
+    "android": 14,
+    "title": "dumps/meizu/meizu21 - 4 builds \u00b7 latest: qssi_64-user 14 UKQ1.230917.001 1724151849 release-keys",
+    "nrefs": 4,
+    "all_refs": [
+     "qssi_64-user-14-UKQ1.230917.001-1697429828-release-keys",
+     "qssi_64-user-14-UKQ1.230917.001-1712365125-release-keys",
+     "qssi_64-user-14-UKQ1.230917.001-1714244615-release-keys",
+     "qssi_64-user-14-UKQ1.230917.001-1724151849-release-keys"
+    ],
+    "market": "",
+    "model": "MEIZU 21",
+    "release": "14",
+    "sdk": "34",
+    "brand": "meizu",
+    "device": "meizu21",
+    "vendor": "meizu",
+    "repo": "meizu21",
+    "tier": "high"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.230917.001-1711913844-release-keys",
+    "android": 14,
+    "title": "dumps/meizu/meizu21note - 1 build \u00b7 latest: qssi-user 14 UKQ1.230917.001 1711913844 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "qssi-user-14-UKQ1.230917.001-1711913844-release-keys"
+    ],
+    "market": "",
+    "model": "MEIZU 21 Note",
+    "release": "14",
+    "sdk": "34",
+    "brand": "meizu",
+    "device": "Meizu21Note",
+    "vendor": "meizu",
+    "repo": "meizu21note",
+    "tier": "high"
    }
   ]
  },
@@ -881,54 +1406,39 @@
   "skin": "My UX",
   "devices": [
    {
-    "ref": "user-9-PPPS29.55-35-18-7-6a0d0-release-keys",
-    "android": 18,
-    "title": "dumps/motorola/aljeter - 7 builds \u00b7 latest: Add the remnants for user 9 PPPS29.55-35-18-7 6a0d0 release-keys",
-    "nrefs": 7,
+    "ref": "lagos_g-user-15-VVOB35.78-71-9-ecbb89-release-keys",
+    "android": 15,
+    "title": "dumps/motorola/lagos - 1 build \u00b7 latest: lagos_g-user 15 VVOB35.78-71-9 ecbb89 release-keys",
+    "nrefs": 1,
     "all_refs": [
-     "9-PPP29.55-35-12-664d3-release-keys",
-     "9-PPP29.55-35-18-f7946-release-keys",
-     "9-PPPS29.55-35-12-3-a0b9b-release-keys",
-     "9-PPPS29.55-35-12-5-90fd4e-release-keys",
-     "user-9-PPP29.55-35-12-664d3-release-keys",
-     "user-9-PPPS29.55-25-4-da341-release-keys",
-     "user-9-PPPS29.55-35-18-7-6a0d0-release-keys"
+     "lagos_g-user-15-VVOB35.78-71-9-ecbb89-release-keys"
     ],
     "market": "",
-    "model": "moto g(6) play",
-    "release": "18",
-    "sdk": "",
+    "model": "moto g06",
+    "release": "15",
+    "sdk": "35",
     "brand": "motorola",
-    "device": "aljeter",
+    "device": "lagos",
     "vendor": "motorola",
-    "repo": "aljeter",
+    "repo": "lagos",
     "tier": "low"
    },
    {
-    "ref": "user-9-PPWS29.116-16-8-b96ac-release-keys",
-    "android": 16,
-    "title": "dumps/motorola/evert - 12 builds \u00b7 latest: user 9 PPW29.116-16-30 40d1e release-keys",
-    "nrefs": 10,
+    "ref": "lamu_g-user-15-VVTA35.51-137-7eabca-release-keys",
+    "android": 15,
+    "title": "dumps/motorola/lamu - 1 build \u00b7 latest: lamu_g-user 15 VVTA35.51-137 7eabca release-keys",
+    "nrefs": 1,
     "all_refs": [
-     "9-PPWS29.116-11-20-de2af-release-keys",
-     "9-PPWS29.116-16-11-5a67c-release-keys",
-     "9-PPWS29.116-16-15-8deca-release-keys",
-     "9-PPWS29.116-16-18-7f66b-release-keys",
-     "9-PPWS29.116-20-11-c93a-release-keys",
-     "9-PPWS29.116-20-13-83de62-release-keys",
-     "user-9-PPW29.116-11-28-2e774-release-keys",
-     "user-9-PPW29.116-16-30-40d1e-release-keys",
-     "user-9-PPWS29.116-16-8-b96ac-release-keys",
-     "user-9-PPWS29.116-20-8-376fc-release-keys"
+     "lamu_g-user-15-VVTA35.51-137-7eabca-release-keys"
     ],
     "market": "",
-    "model": "moto g(6) plus",
-    "release": "9",
-    "sdk": "28",
+    "model": "moto g15",
+    "release": "15",
+    "sdk": "35",
     "brand": "motorola",
-    "device": "evert",
+    "device": "lamu",
     "vendor": "motorola",
-    "repo": "evert",
+    "repo": "lamu",
     "tier": "low"
    },
    {
@@ -953,52 +1463,26 @@
     "tier": "mid"
    },
    {
-    "ref": "user-9-PPKS29.68-16-36-14-4b193-release-keys",
+    "ref": "user-16-UUO3S4HV-W1-ST31-6c8be1-release-keys",
     "android": 16,
-    "title": "dumps/motorola/deen_sprout - 28 builds \u00b7 latest: user-10-QPKS30.54-22-16-9ce79-user",
-    "nrefs": 11,
+    "title": "dumps/motorola/malmo - 5 builds \u00b7 latest: user 16 UUO3S4HV-W1-ST31 6c8be1 release-keys",
+    "nrefs": 5,
     "all_refs": [
-     "10-QPK30.51-bffa2-release-keys",
-     "user-10-QPK30.54-22-13-3fe9d-release-keys",
-     "user-10-QPKS30.54-22-11-b036b-release-keys",
-     "user-10-QPKS30.54-22-12-d32cc-release-keys",
-     "user-10-QPKS30.54-22-13-2-4f760-release-keys",
-     "user-10-QPKS30.54-22-14-fb7c8-release-keys",
-     "user-10-QPKS30.54-22-16-9ce79-release-keys",
-     "user-10-QPKS30.54-22-16-9ce79-user",
-     "user-10-QPKS30.54-22-27-92b8a-user",
-     "user-9-PPK29.68-16-8-536e6-release-keys",
-     "user-9-PPKS29.68-16-36-14-4b193-release-keys"
+     "user-14-U3UO34.49-40-5783d6-release-keys",
+     "user-14-U3UOC34.49-58-1-ea449-release-keys",
+     "user-14-U3UOS34.49-40-2-72faeb-release-keys",
+     "user-15-UUO34HV-V1-ST11.1-00c9c-release-keys",
+     "user-16-UUO3S4HV-W1-ST31-6c8be1-release-keys"
     ],
     "market": "",
-    "model": "motorola one",
-    "release": "9",
-    "sdk": "28",
+    "model": "moto g85 5G",
+    "release": "16",
+    "sdk": "36",
     "brand": "motorola",
-    "device": "deen_sprout",
+    "device": "malmo",
     "vendor": "motorola",
-    "repo": "deen_sprout",
+    "repo": "malmo",
     "tier": "mid"
-   },
-   {
-    "ref": "userdebug-9-PPX29.159-19-02844-intcfg,test-keys",
-    "android": 19,
-    "title": "dumps/motorola/nash - 3 builds \u00b7 latest: userdebug 9 PPX29.159-19 02844 intcfg,test-keys",
-    "nrefs": 3,
-    "all_refs": [
-     "user-8.0.0-OCXS27.109-51-14-7-12-release-keys",
-     "user-9-PPX29.159-24-e78f1-release-keys",
-     "userdebug-9-PPX29.159-19-02844-intcfg,test-keys"
-    ],
-    "market": "",
-    "model": "Moto Z (2)",
-    "release": "9",
-    "sdk": "28",
-    "brand": "motorola",
-    "device": "nash",
-    "vendor": "motorola",
-    "repo": "nash",
-    "tier": "high"
    },
    {
     "ref": "user-17-UUV34HV-A171-ST8-e4f654-release-keys",
@@ -1025,6 +1509,132 @@
     "device": "ctwo",
     "vendor": "motorola",
     "repo": "ctwo",
+    "tier": "high"
+   },
+   {
+    "ref": "user-16-SUANS32HV-W1-ST33-2f80b-release-keys",
+    "android": 16,
+    "title": "dumps/motorola/avatrn - 2 builds \u00b7 latest: user 16 SUANS32HV-W1-ST33 2f80b release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "user-14-U2UAN34.72-43-2-f0f51-release-keys",
+     "user-16-SUANS32HV-W1-ST33-2f80b-release-keys"
+    ],
+    "market": "",
+    "model": "motorola edge 2024",
+    "release": "16",
+    "sdk": "36",
+    "brand": "motorola",
+    "device": "avatrn",
+    "vendor": "motorola",
+    "repo": "avatrn",
+    "tier": "high"
+   },
+   {
+    "ref": "lamuc_g-user-15-VVTBS35.41-47-1-33151f-release-keys",
+    "android": 15,
+    "title": "dumps/motorola/lamuc - 1 build \u00b7 latest: lamuc_g-user 15 VVTBS35.41-47-1 33151f release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "lamuc_g-user-15-VVTBS35.41-47-1-33151f-release-keys"
+    ],
+    "market": "",
+    "model": "moto g17",
+    "release": "15",
+    "sdk": "35",
+    "brand": "motorola",
+    "device": "lamuc",
+    "vendor": "motorola",
+    "repo": "lamuc",
+    "tier": "low"
+   },
+   {
+    "ref": "user-15-V1TD35H.83-20-5-c7172e-release-keys",
+    "android": 15,
+    "title": "dumps/motorola/cancunf - 6 builds \u00b7 latest: user 15 V1TD35H.83-20-5 c7172e release-keys",
+    "nrefs": 6,
+    "all_refs": [
+     "user-13-SQ1A.220105.002-1449d9-release-keys",
+     "user-13-SQ1A.220105.002-3b77e-release-keys",
+     "user-13-T3TDC33.16-15-8446be-release-keys",
+     "user-13-T3TDC33.16-27-3-16b7f-release-keys",
+     "user-14-U1TDJ34.100-9ea96d-release-keys",
+     "user-15-V1TD35H.83-20-5-c7172e-release-keys"
+    ],
+    "market": "",
+    "model": "moto g73 5G",
+    "release": "15",
+    "sdk": "35",
+    "brand": "motorola",
+    "device": "cancunf",
+    "vendor": "motorola",
+    "repo": "cancunf",
+    "tier": "mid"
+   },
+   {
+    "ref": "user-15-V1UG35H.75-14-a4cca-release-keys",
+    "android": 15,
+    "title": "dumps/motorola/fogos - 6 builds \u00b7 latest: user 15 V1UG35H.75-14 a4cca release-keys",
+    "nrefs": 6,
+    "all_refs": [
+     "user-14-U1UG34.23-12-2-7a245-release-keys",
+     "user-14-U1UG34.23-23-3-8dc27-release-keys",
+     "user-14-U1UG34.23-28-2-8dca85-release-keys",
+     "user-14-U1UGS34.23-110-2-1-ac445f-release-keys",
+     "user-14-U1UGS34.23-82-2-2-f80660-release-keys",
+     "user-15-V1UG35H.75-14-a4cca-release-keys"
+    ],
+    "market": "",
+    "model": "moto g34 5G",
+    "release": "15",
+    "sdk": "35",
+    "brand": "motorola",
+    "device": "fogos",
+    "vendor": "motorola",
+    "repo": "fogos",
+    "tier": "mid"
+   },
+   {
+    "ref": "user-16-TUM3S3HV-W1-ST8.2-3ae30-release-keys",
+    "android": 16,
+    "title": "dumps/motorola/eqe - 6 builds \u00b7 latest: user 16 TUM3S3HV-W1-ST8.2 3ae30 release-keys",
+    "nrefs": 6,
+    "all_refs": [
+     "user-14-U2UM34.27-35-410ad-release-keys",
+     "user-14-U2UM34.27-38-1-656f7-release-keys",
+     "user-14-U2UM34.27-38-5-f759b8-release-keys",
+     "user-15-V1UMS35H.10-67-7-2-477217-release-keys",
+     "user-16-TUM3S3HV-W1-ST5.1-f44519-release-keys",
+     "user-16-TUM3S3HV-W1-ST8.2-3ae30-release-keys"
+    ],
+    "market": "",
+    "model": "motorola edge 50 pro",
+    "release": "16",
+    "sdk": "36",
+    "brand": "motorola",
+    "device": "eqe",
+    "vendor": "motorola",
+    "repo": "eqe",
+    "tier": "high"
+   },
+   {
+    "ref": "user-15-UUX34V.47-6e5905-release-keys",
+    "android": 15,
+    "title": "dumps/motorola/arcfox - 3 builds \u00b7 latest: user 15 UUX34V.47 6e5905 release-keys",
+    "nrefs": 3,
+    "all_refs": [
+     "user-14-U3UXS34.56-124-1-1-37063f-release-keys",
+     "user-15-UUX34V.47-3-ST1.1-e99c58-release-keys",
+     "user-15-UUX34V.47-6e5905-release-keys"
+    ],
+    "market": "",
+    "model": "motorola razr 50 ultra",
+    "release": "15",
+    "sdk": "35",
+    "brand": "motorola",
+    "device": "arcfox",
+    "vendor": "motorola",
+    "repo": "arcfox",
     "tier": "high"
    }
   ]
@@ -1152,6 +1762,97 @@
     "vendor": "lenovo",
     "repo": "q706f",
     "tier": "high"
+   },
+   {
+    "ref": "sys_mssi_tc423_64-user-13-TP1A.220624.014-08300053-release-keys",
+    "android": 13,
+    "title": "dumps/lenovo/tb301xu - 1 build \u00b7 latest: sys_mssi_tc423_64-user 13 TP1A.220624.014 08300053 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "sys_mssi_tc423_64-user-13-TP1A.220624.014-08300053-release-keys"
+    ],
+    "market": "",
+    "model": "TB301XU",
+    "release": "13",
+    "sdk": "33",
+    "brand": "Lenovo",
+    "device": "TB301XU",
+    "vendor": "lenovo",
+    "repo": "tb301xu",
+    "tier": "low"
+   },
+   {
+    "ref": "TB310FU-user-13-TP1A.220624.014-TB310FU_USR_S000880_2405061557_mp1V969_ROW-release-keys",
+    "android": 13,
+    "title": "dumps/lenovo/tb310fu - 2 builds \u00b7 latest: TB310FU-user 13 TP1A.220624.014 TB310FU_USR_S000880_2405061557_mp1V969_ROW release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "TB310FU-user-12-SP1A.210812.016-TB310FU_USR_S000510_2212082122_mp1V1457_ROW-release-keys",
+     "TB310FU-user-13-TP1A.220624.014-TB310FU_USR_S000880_2405061557_mp1V969_ROW-release-keys"
+    ],
+    "market": "",
+    "model": "TB310FU",
+    "release": "13",
+    "sdk": "33",
+    "brand": "Lenovo",
+    "device": "TB310FU",
+    "vendor": "lenovo",
+    "repo": "tb310fu",
+    "tier": "low"
+   },
+   {
+    "ref": "TB323FU-user-17-CQ2A.260712.001-165-release-keys",
+    "android": 17,
+    "title": "dumps/lenovo/tb323fu - 1 build \u00b7 latest: TB323FU-user 17 CQ2A.260712.001 165 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "TB323FU-user-17-CQ2A.260712.001-165-release-keys"
+    ],
+    "market": "",
+    "model": "TB323FU",
+    "release": "17",
+    "sdk": "37",
+    "brand": "Lenovo",
+    "device": "TB323FU",
+    "vendor": "lenovo",
+    "repo": "tb323fu",
+    "tier": "mid"
+   },
+   {
+    "ref": "TB324ZC-user-17-CQ2A.260712.001-eng.builds-release-keys",
+    "android": 17,
+    "title": "dumps/lenovo/tb324zc - 1 build \u00b7 latest: TB324ZC-user 17 CQ2A.260712.001 eng.builds release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "TB324ZC-user-17-CQ2A.260712.001-eng.builds-release-keys"
+    ],
+    "market": "",
+    "model": "TB324ZC",
+    "release": "17",
+    "sdk": "37",
+    "brand": "Lenovo",
+    "device": "TB324ZC",
+    "vendor": "lenovo",
+    "repo": "tb324zc",
+    "tier": "mid"
+   },
+   {
+    "ref": "qssi-user-13-TKQ1.221013.002-TB-Q706Z_USR_S530105_2311161556_Q00050_ROW-release-keys",
+    "android": 13,
+    "title": "dumps/lenovo/q706z - 1 build \u00b7 latest: qssi-user 13 TKQ1.221013.002 TB-Q706Z_USR_S530105_2311161556_Q00050_ROW release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "qssi-user-13-TKQ1.221013.002-TB-Q706Z_USR_S530105_2311161556_Q00050_ROW-release-keys"
+    ],
+    "market": "",
+    "model": "Lenovo TB-Q706Z",
+    "release": "13",
+    "sdk": "33",
+    "brand": "Lenovo",
+    "device": "Q706Z",
+    "vendor": "lenovo",
+    "repo": "q706z",
+    "tier": "high"
    }
   ]
  },
@@ -1240,6 +1941,42 @@
     "device": "NX789J",
     "vendor": "nubia",
     "repo": "nx789j",
+    "tier": "high"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.230917.001-20250301.212456-release-keys",
+    "android": 14,
+    "title": "dumps/nubia/nx729j-un - 1 build \u00b7 latest: qssi-user 14 UKQ1.230917.001 20250301.212456 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "qssi-user-14-UKQ1.230917.001-20250301.212456-release-keys"
+    ],
+    "market": "",
+    "model": "NX729J",
+    "release": "14",
+    "sdk": "34",
+    "brand": "nubia",
+    "device": "NX729J-UN",
+    "vendor": "nubia",
+    "repo": "nx729j-un",
+    "tier": "high"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.230917.001-20240810.182152-release-keys",
+    "android": 14,
+    "title": "dumps/nubia/pq82a04 - 1 build \u00b7 latest: qssi-user 14 UKQ1.230917.001 20240810.182152 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "qssi-user-14-UKQ1.230917.001-20240810.182152-release-keys"
+    ],
+    "market": "",
+    "model": "NX725J",
+    "release": "14",
+    "sdk": "34",
+    "brand": "nubia",
+    "device": "PQ82A04",
+    "vendor": "nubia",
+    "repo": "pq82a04",
     "tier": "high"
    }
   ]
@@ -1403,6 +2140,86 @@
     "vendor": "nokia",
     "repo": "sdw",
     "tier": "mid"
+   },
+   {
+    "ref": "ussi_arm64_go-user-14-UP1A.231005.007-00WW_1_140-release-keys",
+    "android": 14,
+    "title": "dumps/hmd/nyx - 1 build \u00b7 latest: ussi_arm64_go-user 14 UP1A.231005.007 00WW_1_140 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "ussi_arm64_go-user-14-UP1A.231005.007-00WW_1_140-release-keys"
+    ],
+    "market": "",
+    "model": "HMD ARC",
+    "release": "14",
+    "sdk": "34",
+    "brand": "HMD",
+    "device": "NYX",
+    "vendor": "hmd",
+    "repo": "nyx",
+    "tier": "low"
+   },
+   {
+    "ref": "ussi_agent_full-user-14-UP1A.231005.007-eng.jenkin.20250516.073053-release-keys",
+    "android": 14,
+    "title": "dumps/nokia/agt - 3 builds \u00b7 latest: ussi_agent_full-user 14 UP1A.231005.007 eng.jenkin.20250516.073053 release-keys",
+    "nrefs": 3,
+    "all_refs": [
+     "ussi_agent_full-user-14-UP1A.231005.007-eng.jenkin.20240813.175018-release-keys",
+     "ussi_agent_full-user-14-UP1A.231005.007-eng.jenkin.20241112.045413-release-keys",
+     "ussi_agent_full-user-14-UP1A.231005.007-eng.jenkin.20250516.073053-release-keys"
+    ],
+    "market": "",
+    "model": "Nokia T21",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Nokia",
+    "device": "AGT",
+    "vendor": "nokia",
+    "repo": "agt",
+    "tier": "low"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.231121.002-eng.jenkin.20241030.153138-release-keys",
+    "android": 14,
+    "title": "dumps/hmd/nhk - 2 builds \u00b7 latest: qssi-user 14 UKQ1.231121.002 eng.jenkin.20241030.153138 release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "qssi-user-14-UKQ1.231121.002-eng.jenkin.20240925.134105-release-keys",
+     "qssi-user-14-UKQ1.231121.002-eng.jenkin.20241030.153138-release-keys"
+    ],
+    "market": "",
+    "model": "HMD Fusion",
+    "release": "14",
+    "sdk": "34",
+    "brand": "HMD",
+    "device": "NHK",
+    "vendor": "hmd",
+    "repo": "nhk",
+    "tier": "mid"
+   },
+   {
+    "ref": "qssi-user-14-UKQ1.231003.002-00WW_3_230-release-keys",
+    "android": 14,
+    "title": "dumps/nokia/apo_sprout - 6 builds \u00b7 latest: qssi-user 14 UKQ1.231003.002 00WW_3_230 release-keys",
+    "nrefs": 6,
+    "all_refs": [
+     "qssi-user-12-SKQ1.220201.001-00WW_1_100-release-keys",
+     "qssi-user-12-SKQ1.220201.001-00WW_1_190-release-keys",
+     "qssi-user-12-SKQ1.220201.001-00WW_1_280-release-keys",
+     "qssi-user-13-TKQ1.220807.001-00WW_2_260-release-keys",
+     "qssi-user-14-UKQ1.231003.002-00WW_3_230-release-keys",
+     "qssi-userdebug-12-SKQ1.220201.001-eng.jenkin.20220823.112233-release-keys"
+    ],
+    "market": "",
+    "model": "Nokia G60 5G",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Nokia",
+    "device": "APO_sprout",
+    "vendor": "nokia",
+    "repo": "apo_sprout",
+    "tier": "mid"
    }
   ]
  },
@@ -1520,6 +2337,79 @@
     "vendor": "sony",
     "repo": "pdx245",
     "tier": "high"
+   },
+   {
+    "ref": "qssi-user-13-61.2.F.0.256-1-release-keys",
+    "android": 13,
+    "title": "dumps/sony/pdx217 - 1 build \u00b7 latest: qssi-user 13 61.2.F.0.256 1 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "qssi-user-13-61.2.F.0.256-1-release-keys"
+    ],
+    "market": "",
+    "model": "Pdx217",
+    "release": "13",
+    "sdk": "33",
+    "brand": "Sony",
+    "device": "pdx217",
+    "vendor": "sony",
+    "repo": "pdx217",
+    "tier": "low"
+   },
+   {
+    "ref": "sssi-user-14-67.1.A.2.112-1-release-keys",
+    "android": 14,
+    "title": "dumps/sony/pdx234 - 2 builds \u00b7 latest: sssi-user 14 67.1.A.2.112 1 release-keys",
+    "nrefs": 2,
+    "all_refs": [
+     "sssi-user-13-67.0.A.1.127-1-release-keys",
+     "sssi-user-14-67.1.A.2.112-1-release-keys"
+    ],
+    "market": "",
+    "model": "Pdx234",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Sony",
+    "device": "pdx234",
+    "vendor": "sony",
+    "repo": "pdx234",
+    "tier": "mid"
+   },
+   {
+    "ref": "sssi-user-14-67.1.A.2.229-1-release-keys",
+    "android": 14,
+    "title": "dumps/sony/pdx237 - 1 build \u00b7 latest: sssi-user 14 67.1.A.2.229 1 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "sssi-user-14-67.1.A.2.229-1-release-keys"
+    ],
+    "market": "",
+    "model": "Pdx237",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Sony",
+    "device": "pdx237",
+    "vendor": "sony",
+    "repo": "pdx237",
+    "tier": "mid"
+   },
+   {
+    "ref": "sssi-user-14-70.0.A.3.169-1-release-keys",
+    "android": 14,
+    "title": "dumps/sony/pdx246 - 1 build \u00b7 latest: sssi-user 14 70.0.A.3.169 1 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "sssi-user-14-70.0.A.3.169-1-release-keys"
+    ],
+    "market": "",
+    "model": "Pdx246",
+    "release": "14",
+    "sdk": "34",
+    "brand": "Sony",
+    "device": "pdx246",
+    "vendor": "sony",
+    "repo": "pdx246",
+    "tier": "high"
    }
   ]
  },
@@ -1630,6 +2520,106 @@
     "vendor": "nothing",
     "repo": "frogger",
     "tier": "high"
+   },
+   {
+    "ref": "qssi_64-user-16-BQ2A.260210.001-BP2A.250705.008-2607031843-release-keys",
+    "android": 16,
+    "title": "dumps/nothing/supercontra - 1 build \u00b7 latest: qssi_64-user 16 BQ2A.260210.001-BP2A.250705.008 2607031843 release-keys",
+    "nrefs": 1,
+    "all_refs": [
+     "qssi_64-user-16-BQ2A.260210.001-BP2A.250705.008-2607031843-release-keys"
+    ],
+    "market": "",
+    "model": "A009P",
+    "release": "16",
+    "sdk": "36",
+    "brand": "Nothing",
+    "device": "SuperContra",
+    "vendor": "nothing",
+    "repo": "supercontra",
+    "tier": "mid"
+   },
+   {
+    "ref": "sys_mssi_64_ww_armv82-user-15-AP3A.240617.008-2409232135-release-keys",
+    "android": 15,
+    "title": "dumps/nothing/pacman - 9 builds \u00b7 latest: sys_mssi_64_ww_armv82-user 15 AP3A.240617.008 2409232135 release-keys",
+    "nrefs": 9,
+    "all_refs": [
+     "sys_mssi_64_ww_armv82-user-14-UP1A.231005.007-2312070042-release-keys",
+     "sys_mssi_64_ww_armv82-user-14-UP1A.231005.007-2403012206-release-keys",
+     "sys_mssi_64_ww_armv82-user-14-UP1A.231005.007-2403221016-release-keys",
+     "sys_mssi_64_ww_armv82-user-14-UP1A.231005.007-2404081040-release-keys",
+     "sys_mssi_64_ww_armv82-user-14-UP1A.231005.007-2404101238-release-keys",
+     "sys_mssi_64_ww_armv82-user-14-UP1A.231005.007-2407012308-release-keys",
+     "sys_mssi_64_ww_armv82-user-14-UP1A.231005.007-2408281906-release-keys",
+     "sys_mssi_64_ww_armv82-user-15-AP31.240426.022-2406251240-release-keys",
+     "sys_mssi_64_ww_armv82-user-15-AP3A.240617.008-2409232135-release-keys"
+    ],
+    "market": "",
+    "model": "A142",
+    "release": "15",
+    "sdk": "35",
+    "brand": "Nothing",
+    "device": "Pacman",
+    "vendor": "nothing",
+    "repo": "pacman",
+    "tier": "mid"
+   },
+   {
+    "ref": "qssi-user-16-BQ2A.250721.001-BP2A.250605.031.A3-2606181026-release-keys",
+    "android": 16,
+    "title": "dumps/nothing/pong - 35 builds \u00b7 latest: qssi-user 16 BQ2A.250721.001-BP2A.250605.031.A3 2606181026 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-13-TKQ1.221220.001-2304281056-release-keys",
+     "qssi-user-14-UP1A.231005.007-2312111536-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2412070124-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2412262001-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2501131723-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2503041717-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2505061805-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2507082227-release-keys",
+     "qssi-user-16-BQ2A.250721.001-BP2A.250605.031.A3-2511191654-release-keys",
+     "qssi-user-16-BQ2A.250721.001-BP2A.250605.031.A3-2604141749-release-keys",
+     "qssi-user-16-BQ2A.250721.001-BP2A.250605.031.A3-2606181026-release-keys"
+    ],
+    "market": "",
+    "model": "A065",
+    "release": "16",
+    "sdk": "36",
+    "brand": "Nothing",
+    "device": "Pong",
+    "vendor": "nothing",
+    "repo": "pong",
+    "tier": "high"
+   },
+   {
+    "ref": "qssi-user-15-AQ3A.240929.001-2509261631-release-keys",
+    "android": 15,
+    "title": "dumps/nothing/spacewar - 39 builds \u00b7 latest: qssi-user 15 AQ3A.240929.001 2509261631 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-12-SKQ1.211230.001-1657023912-release-keys",
+     "qssi-user-14-UP1A.231005.007-2404191617-release-keys",
+     "qssi-user-14-UP1A.231005.007-2406122149-release-keys",
+     "qssi-user-14-UP1A.231005.007-2407051617-release-keys",
+     "qssi-user-14-UP1A.231005.007-2409041634-release-keys",
+     "qssi-user-14-UP1A.231005.007-2410311818-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2412110926-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2501081938-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2503031817-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2504092129-release-keys",
+     "qssi-user-15-AQ3A.240929.001-2509261631-release-keys"
+    ],
+    "market": "",
+    "model": "A063",
+    "release": "15",
+    "sdk": "35",
+    "brand": "Nothing",
+    "device": "Spacewar",
+    "vendor": "nothing",
+    "repo": "spacewar",
+    "tier": "high"
    }
   ]
  },
@@ -1730,6 +2720,111 @@
     "device": "cheetah",
     "vendor": "google",
     "repo": "cheetah",
+    "tier": "high"
+   },
+   {
+    "ref": "bluejay-user-15-BP1A.250405.005-13150826-release-keys",
+    "android": 15,
+    "title": "dumps/google/bluejay - 10 builds \u00b7 latest: bluejay-user 15 BP1A.250405.005 13150826 release-keys",
+    "nrefs": 10,
+    "all_refs": [
+     "bluejay-user-13-T1B3.221003.008-9245559-release-keys",
+     "bluejay-user-13-TP1A.220905.004.A2-9014697-release-keys",
+     "bluejay-user-13-TP1A.221005.003-9018821-release-keys",
+     "bluejay-user-13-TP1A.221105.002-9080065-release-keys",
+     "bluejay-user-13-TQ1A.221205.011-9244662-release-keys",
+     "bluejay-user-13-TQ1A.230105.001.A2-9325585-release-keys",
+     "bluejay-user-13-TQ3A.230901.001-10750268-dev-keys",
+     "bluejay-user-14-UP1A.231005.007-10754064-release-keys",
+     "bluejay-user-15-AP3A.241005.015-12366759-release-keys",
+     "bluejay-user-15-BP1A.250405.005-13150826-release-keys"
+    ],
+    "market": "",
+    "model": "Pixel 6a",
+    "release": "15",
+    "sdk": "35",
+    "brand": "google",
+    "device": "bluejay",
+    "vendor": "google",
+    "repo": "bluejay",
+    "tier": "mid"
+   },
+   {
+    "ref": "lynx_beta-user-15-AP31.240517.022-11948202-release-keys",
+    "android": 15,
+    "title": "dumps/google/lynx - 14 builds \u00b7 latest: lynx-user 15 BP1A.250405.005.B1 13151136 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "lynx-user-13-TD4A.221205.042-9650322-release-keys",
+     "lynx-user-13-TQ3A.230901.001.C3-10753802-release-keys",
+     "lynx-user-14-AP1A.240305.019.A1-11445699-release-keys",
+     "lynx-user-14-AP1A.240405.002-11480754-release-keys",
+     "lynx-user-14-AP1A.240405.002.B1-11677284-release-keys",
+     "lynx-user-14-AP2A.240905.003-12231197-release-keys",
+     "lynx-user-14-UQ1A.231205.015-11084887-release-keys",
+     "lynx-user-14-UQ1A.240105.004-11206848-release-keys",
+     "lynx-user-14-UQ1A.240205.002-11224170-release-keys",
+     "lynx-user-15-BP1A.250405.005.B1-13151136-release-keys",
+     "lynx_beta-user-15-AP31.240517.022-11948202-release-keys"
+    ],
+    "market": "",
+    "model": "Pixel 7a",
+    "release": "15",
+    "sdk": "35",
+    "brand": "google",
+    "device": "lynx",
+    "vendor": "google",
+    "repo": "lynx",
+    "tier": "mid"
+   },
+   {
+    "ref": "generic_system_google-user-17-DP11.261016.004-16730940-release-keys",
+    "android": 17,
+    "title": "dumps/google/grizzly - 11 builds \u00b7 latest: generic_system_google-user 17 CP4A.261105.040.D1 16731845 release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "generic_system_google-user-17-CD1A.260512.003.B2-15478384-release-keys",
+     "generic_system_google-user-17-CD1A.260618.001.A7-15768489-release-keys",
+     "generic_system_google-user-17-CD1A.260905.001.B1-16238327-release-keys",
+     "generic_system_google-user-17-CD1A.261005.003.B1-16433324-release-keys",
+     "generic_system_google-user-17-CP41.260814.003.C2-16189032-release-keys",
+     "generic_system_google-user-17-CP41.260828.004.A8-16319058-release-keys",
+     "generic_system_google-user-17-CP41.260831.016-16521119-release-keys",
+     "generic_system_google-user-17-CP41.260831.019-16596456-release-keys",
+     "generic_system_google-user-17-CP4A.261105.040.D1-16731845-release-keys",
+     "generic_system_google-user-17-DP11.260918.005-16443917-release-keys",
+     "generic_system_google-user-17-DP11.261016.004-16730940-release-keys"
+    ],
+    "market": "",
+    "model": "Pixel 11 Pro",
+    "release": "17",
+    "sdk": "37",
+    "brand": "google",
+    "device": "grizzly",
+    "vendor": "google",
+    "repo": "grizzly",
+    "tier": "high"
+   },
+   {
+    "ref": "generic_system_google-user-16-BP4A.251205.006.E1-14586962-release-keys",
+    "android": 16,
+    "title": "dumps/google/caiman - 5 builds \u00b7 latest: generic_system_google-user 16 BP4A.251205.006 14401865 release-keys",
+    "nrefs": 5,
+    "all_refs": [
+     "caiman-user-14-AD1A.240530.047-12143574-release-keys",
+     "caiman-user-14-AD1A.240530.047.U1-12150698-release-keys",
+     "caiman-user-15-BP1A.250405.005.A1-13151424-release-keys",
+     "generic_system_google-user-16-BP4A.251205.006-14401865-release-keys",
+     "generic_system_google-user-16-BP4A.251205.006.E1-14586962-release-keys"
+    ],
+    "market": "",
+    "model": "Pixel 9 Pro",
+    "release": "16",
+    "sdk": "36",
+    "brand": "google",
+    "device": "caiman",
+    "vendor": "google",
+    "repo": "caiman",
     "tier": "high"
    }
   ]
@@ -1871,6 +2966,34 @@
     "device": "FP5",
     "vendor": "fairphone",
     "repo": "fp5",
+    "tier": "mid"
+   },
+   {
+    "ref": "qssi-user-13-TKQ1.230127.002-TP2L-release-keys",
+    "android": 13,
+    "title": "dumps/fairphone/fp4 - 13 builds \u00b7 latest: qssi-user 13 TKQ1.230127.002 TP2L release-keys",
+    "nrefs": 11,
+    "all_refs": [
+     "qssi-user-11-RKQ1.210503.001-FP3I-release-keys",
+     "qssi-user-11-RKQ1.210503.001-FP3T-release-keys",
+     "qssi-user-11-RKQ1.210503.001-FP3W-release-keys",
+     "qssi-user-11-RKQ1.210503.001-FP4D-release-keys",
+     "qssi-user-12-SKQ1.220201.001-SP25-release-keys",
+     "qssi-user-12-SKQ1.220201.001-SP29-release-keys",
+     "qssi-user-13-TKQ1.230127.002-TP1V-release-keys",
+     "qssi-user-13-TKQ1.230127.002-TP29-release-keys",
+     "qssi-user-13-TKQ1.230127.002-TP2D-release-keys",
+     "qssi-user-13-TKQ1.230127.002-TP2I-release-keys",
+     "qssi-user-13-TKQ1.230127.002-TP2L-release-keys"
+    ],
+    "market": "",
+    "model": "FP4",
+    "release": "13",
+    "sdk": "33",
+    "brand": "Fairphone",
+    "device": "FP4",
+    "vendor": "fairphone",
+    "repo": "fp4",
     "tier": "mid"
    }
   ]
@@ -2163,7 +3286,7 @@
    },
    {
     "ref": "full_k39tv1_bsp_512-user-8.1.0-O11019-1544695559-release-keys",
-    "android": null,
+    "android": 8,
     "title": "dumps/coolpad/c558 - 1 build \u00b7 latest: Add full_k39tv1_bsp_512-user 8.1.0 O11019 1544695559 release-keys",
     "nrefs": 1,
     "all_refs": [
@@ -2208,7 +3331,7 @@
    },
    {
     "ref": "sn15k_64v8_gofu_osea-user-8.1.0-OPM2.171019.012-36218-release-keys",
-    "android": null,
+    "android": 8,
     "title": "dumps/karbonn/k9_smart_plus - 1 build \u00b7 latest: Add system for sn15k_64v8_gofu_osea-user 8.1.0 OPM2.171019.012 36218 release-keys",
     "nrefs": 1,
     "all_refs": [
@@ -2223,7 +3346,7 @@
    },
    {
     "ref": "MS40G-user-8.1.0-V4_20180717-release-keys",
-    "android": null,
+    "android": 8,
     "title": "dumps/multilaser/ml-ti-ms40g - 2 builds \u00b7 latest: Add system for MS40G-user 8.1.0 V15_20191014 release-keys",
     "nrefs": 2,
     "all_refs": [
@@ -2239,7 +3362,7 @@
    },
    {
     "ref": "full_a600w_v1_a_hxgj_ac18e_all_o-user-8.1.0-O11019-1541588879-release-keys",
-    "android": null,
+    "android": 8,
     "title": "dumps/allcall/allcall_s1_x - 1 build \u00b7 latest: Add system for full_a600w_v1_a_hxgj_ac18e_all_o-user 8.1.0 O11019 1541588879 release-keys",
     "nrefs": 1,
     "all_refs": [
@@ -2321,27 +3444,24 @@
     "old": true
    },
    {
-    "ref": "MAD-user-6.0-MRA58K-Jio-F491H-F001-04-13-310823-release-keys",
-    "android": 13,
-    "title": "dumps/jio/f491h - 1 build \u00b7 latest: MAD-user 6.0 MRA58K Jio-F491H-F001-04-13-310823 release-keys",
-    "nrefs": 1,
+    "ref": "msm8937_32go-userdebug-11-RKQ1.210617.001-DF.200.01.25-release-keys",
+    "android": 11,
+    "title": "dumps/jio/jioospro - 2 builds \u00b7 latest: jioospro-user 11 JIO_GO-R.11.00.023.00 2300 release-keys",
+    "nrefs": 2,
     "all_refs": [
-     "MAD-user-6.0-MRA58K-Jio-F491H-F001-04-13-310823-release-keys"
+     "jioospro-user-11-JIO_GO-R.11.00.023.00-2300-release-keys",
+     "msm8937_32go-userdebug-11-RKQ1.210617.001-DF.200.01.25-release-keys"
     ],
-    "market": "",
-    "model": "f491h",
-    "release": "13",
-    "sdk": "",
-    "brand": "",
-    "device": "",
     "vendor": "jio",
-    "repo": "f491h",
+    "repo": "jioospro",
+    "market": "",
+    "model": "jioospro",
     "tier": "",
-    "old": false
+    "old": true
    },
    {
     "ref": "full_aeon6735_65u_s_l1-user-5.1-LMY47D-1452005901-release-keys",
-    "android": null,
+    "android": 5,
     "title": "dumps/reliance/rc501l - 1 build \u00b7 latest: Add system for full_aeon6735_65u_s_l1-user 5.1 LMY47D 1452005901 release-keys",
     "nrefs": 1,
     "all_refs": [

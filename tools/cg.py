@@ -70,11 +70,17 @@ def latest_ref(refs):
 
 
 def android_of(ref):
-    m = re.search(r"-user-(\d+)-", ref or "") or re.search(r"user (\d+)", ref or "")
-    if m:
-        return int(m.group(1))
-    m = re.search(r"(?:^|[-_])(1[0-9])(?:\.\d+)*[-_]", ref or "")
-    return int(m.group(1)) if m else None
+    """Android version from a cgit branch name, e.g. `qssi-user-13-TP1A...`.
+
+    Only the `user-N-` and `user N ` forms are trusted: other numbers in a build
+    string are build IDs, and reading them as an Android version invents 18s.
+    """
+    m = (re.search(r"(?:^|[-_/])user[- ](\d+)(?=[-. _]|$)", ref or "")
+         or re.search(r"\buser (\d+)\b", ref or ""))
+    if not m:
+        return None
+    v = int(m.group(1))
+    return v if 4 <= v <= 20 else None
 
 
 def tree(vendor, repo, path, ref):
