@@ -29,8 +29,10 @@ and which of its listings were cut.
 
 ## How the devices were picked
 
-Two phones per tier — low-end, midrange, flagship — per OEM, Android 13 or newer
-where the archive has such a dump. 119 dumps in total.
+Two phones per tier — low-end, midrange, flagship — per OEM, four per tier where
+the archive has that many (ColorOS, HyperOS, One UI, Motorola, Lenovo, ASUS,
+Meizu, Sony, Nothing, Pixel, HMD/Nokia). Android 13 or newer where such a dump
+exists, newest available otherwise. 172 dumps in total.
 
 Tier and model come from the dump itself: `odm/build.prop` carries
 `ro.vendor.oplus.market.name` ("OPPO Reno7 5G"), `vendor/build.prop` carries
@@ -142,7 +144,7 @@ builds) and the freeze side as `hans`.
 
 ## Re-running
 
-```
+```sh
 python3 tools/harvest_repos.py       # every repo under every OEM group
 python3 tools/harvest_builds.py      # newest Android 13+ build ref per repo
 python3 tools/harvest_identity.py    # model / market name / Android version
@@ -157,9 +159,10 @@ python3 tools/verify.py 30           # re-check rows against the archive
 python3 tools/find_component.py PowerGenie honor huawei   # is it in any dump?
 ```
 
-Everything is cached under `cache/`, so re-runs cost nothing unless the archive
-changes. Adding a vendor's component names is a `tools/catalog.py` edit: a
-component label, a package, and a regex over folder or file names.
+Every request is cached under `cache/` (not committed), so a re-run over the same
+dumps costs nothing; the first run against the archive takes a few hours because
+the host is slow. Adding a vendor's component names is a `tools/catalog.py` edit:
+a component label, a package, and a regex over folder or file names.
 
 ## Attribution
 
