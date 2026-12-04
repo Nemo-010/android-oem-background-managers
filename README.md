@@ -143,13 +143,18 @@ builds) and the freeze side as `hans`.
 ## Re-running
 
 ```
-python3 tools/harvest_repos.py     # every repo under every OEM group
-python3 tools/harvest_builds.py    # newest Android 13+ build ref per repo
-python3 tools/harvest_identity.py  # model / market name / Android version
-python3 tools/select.py            # 2 per tier per OEM
-python3 tools/run_crawl.py         # walk the dumps, write data/findings.jsonl
-python3 tools/make_csv.py          # csv/ + coverage
-python3 tools/coverage.py          # coverage.csv (run before make README)
+python3 tools/harvest_repos.py       # every repo under every OEM group
+python3 tools/harvest_builds.py      # newest Android 13+ build ref per repo
+python3 tools/harvest_identity.py    # model / market name / Android version
+python3 tools/select.py              # two per tier per OEM
+python3 tools/expand.py --per-tier 4 # optionally four per tier
+python3 tools/run_crawl.py [family]  # walk the dumps -> data/findings.jsonl
+python3 tools/make_csv.py            # csv/*.csv + coverage
+python3 tools/coverage.py            # coverage.csv
+python3 tools/make_readme.py         # README tables
+python3 tools/make_readme_components.py
+python3 tools/verify.py 30           # re-check rows against the archive
+python3 tools/find_component.py PowerGenie honor huawei   # is it in any dump?
 ```
 
 Everything is cached under `cache/`, so re-runs cost nothing unless the archive
