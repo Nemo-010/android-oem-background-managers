@@ -17,6 +17,9 @@ FAMILY = {
         ("Battery (per-app background settings)", "com.oplus.battery",
          r"^battery$|oplus.*battery"),
         ("GuardElf thermal / power policy", "", r"guardelf"),
+        ("Thermal daemon shipped by the vendor", "", r"^thermald$"),
+        ("Qsguard (Oplus power/charge guard)", "", r"^qsguard$"),
+        ("Power logging helper", "", r"^powerlog_manager\.sh$"),
         ("Oplus power / background guards", "com.oplus.*", r"oplus.*(power|guard|freez|clean)"),
     ],
     "hyperos": [

@@ -6,7 +6,7 @@ logic — the freezer in `system_server`, the vendor app that restricts autostar
 the thermal/power daemon — with a link to the dump each one was read from on
 [the Android Dumps archive](https://dumps.tadiphone.dev/).
 
-614 files across 172 dumps, 140 of them Android 13 or newer, covering 23 OEM families.
+636 files across 172 dumps, 140 of them Android 13 or newer, covering 23 OEM families.
 
 ## What is in each CSV
 
@@ -73,7 +73,7 @@ Consequences, which shape the data here:
 
 | OEM | skin | dumps | files | tiers | Android |
 | --- | --- | --- | --- | --- | --- |
-| [OPPO / OnePlus / Realme](csv/coloros.csv) | ColorOS / OxygenOS / Realme UI | 13 | 74 | high:4, low:4, mid:4, untiered:1 | 14, 15, 16, 17 |
+| [OPPO / OnePlus / Realme](csv/coloros.csv) | ColorOS / OxygenOS / Realme UI | 13 | 96 | high:4, low:4, mid:4, untiered:1 | 14, 15, 16, 17 |
 | [Xiaomi / Redmi / POCO](csv/hyperos.csv) | MIUI / HyperOS | 14 | 104 | high:4, low:4, mid:4, untiered:2 | 13, 14, 15, 17 |
 | [Samsung](csv/oneui.csv) | One UI | 12 | 45 | high:4, low:4, mid:4 | 14, 15, 16 |
 | [Honor](csv/magicos.csv) | MagicOS | 2 | 6 | mid:2 | 16 |
@@ -102,6 +102,43 @@ out thin: their background management *is* AOSP's `CachedAppOptimizer`, App
 Standby and Doze inside `services.jar`, so that is what the row says. The vendor
 extras that do exist (HMD's `DeviceCare`, Sony's power save) are picked up where
 the dumps ship them.
+
+## The components named in the brief, and what the archive actually has
+
+| component | dumps with it | files | what the archive shows |
+| --- | --- | --- | --- |
+| Hans freezer (OplusHansManager) | 7 | 7 | `system_server` carrier `oplus-services.jar`, plus a `hans` binary in `system_ext/bin` |
+| OplusProxyWakeLock | 7 | 7 | same carrier: `oplus-services.jar` |
+| Athena process cleaner | 12 | 12 | `system_ext/app/Athena/Athena.apk` |
+| GuardElf | 0 | 0 | **not shipped under that name** — no `guardelf*` file in any crawled ColorOS dump; the thermal side is `system_ext/bin/thermald` |
+| Thermal daemon (vendor) | 4 | 4 | `system_ext/bin/thermald` on ColorOS |
+| Qsguard | 7 | 7 | `system_ext/bin/qsguard` on ColorOS |
+| Battery (per-app background) | 12 | 12 | `system_ext/app/Battery/Battery.apk` |
+| PowerKeeper | 15 | 15 | `system_ext/app/PowerKeeper` or `system/app/PowerKeeper` |
+| Greeze / Millet freezer | 12 | 12 | `system_server` inside `system_ext/framework/miui-services.jar` |
+| MIUI Security Center | 15 | 33 | `MIUI{Security}Center*.apk` + `MIUISecurityAdd` |
+| FreecessController | 8 | 8 | `system_server` inside `system/system/framework/services.jar` |
+| Device Care (lool) | 8 | 9 | `SmartManager_v6_DeviceSecurity.apk` where the dump ships it; some One UI dumps carry only the DeviceSecurity module |
+| Device Health Manager (sdhms) | 12 | 19 | `SamsungDeviceHealthManagerService.apk` + `com.sec.android.sdhmssdk.framework-v1.jar` |
+| PowerGenie | 0 | 0 | **absent**: 0 of 26 Huawei/Honor dumps contain a `PowerGenie` folder — Honor ships `HnSystemManager` + `HnIAware`, Huawei `HwSystemManager` + `HwIAware` |
+| iAware | 4 | 5 | `HwIAware.apk` on Huawei, `HnIAware.apk` on Honor |
+| Phone Manager | 2 | 6 | `HwSystemManager.apk` (+ its plugins) on Huawei, `HnSystemManager.apk` on Honor |
+| ABE power manager | 0 | 0 | **absent as a folder**: 0 of 23 vivo/iQOO Android 13+ dumps have one; the dumps ship `IManager`, `IqooSecure`, `IqooPowerSaving`, `PowerEffectManager`, `SuperPowerSave`, `CleanSpeed` |
+| Phone Master | 4 | 4 | `PhoneMaster*.apk` on Tecno/Infinix/itel |
+| Mobile Manager / PowerMaster | 9 | 17 | `*MobileManager*.apk` on ASUS |
+| Meizu security / power | 7 | 13 | `MzSecurity.apk` + `PowerSaveModeHome` |
+| AOSP freezer | 123 | 123 | `CachedAppOptimizer`, App Standby and Doze inside `framework/services.jar` |
+
+The two absences are worth stating plainly, because both are named in most
+write-ups: **PowerGenie** is not shipped as its own package in any Huawei or
+Honor dump here (searched 26 dumps by folder name, 0 hits), and **ABE** is not
+shipped as its own package in any vivo/iQOO Android 13+ dump (23 dumps, 0 hits).
+Their behaviour is in the dumps under other names — `HnIAware`/`HwIAware` plus
+the respective SystemManager, and vivo's `IManager`/`PowerEffectManager` —
+so do not go looking for a `com.huawei.powergenie` directory that isn't there.
+`GuardElf` likewise has no file of that name in the ColorOS dumps: the thermal
+side shows up as `system_ext/bin/thermald` (plus `qsguard` on OnePlus/OPPO
+builds) and the freeze side as `hans`.
 
 ## Re-running
 

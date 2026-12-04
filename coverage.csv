@@ -1,5 +1,5 @@
 family,oem,skin,devices,files,tiers,android
-coloros,OPPO / OnePlus / Realme,ColorOS / OxygenOS / Realme UI,13,74,"high:4, low:4, mid:4, untiered:1","14, 15, 16, 17"
+coloros,OPPO / OnePlus / Realme,ColorOS / OxygenOS / Realme UI,13,96,"high:4, low:4, mid:4, untiered:1","14, 15, 16, 17"
 hyperos,Xiaomi / Redmi / POCO,MIUI / HyperOS,14,104,"high:4, low:4, mid:4, untiered:2","13, 14, 15, 17"
 oneui,Samsung,One UI,12,45,"high:4, low:4, mid:4","14, 15, 16"
 magicos,Honor,MagicOS,2,6,mid:2,16
