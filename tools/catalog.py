@@ -50,10 +50,14 @@ FAMILY = {
     ],
     "funtouch": [
         ("ABE power manager", "com.vivo.abe", r"\babe\b|vivo.*abe|powerabe"),
-        ("i Manager (background / autostart)", "com.iqoo.secure", r"iqoo.*secure|pmsecure"),
+        ("i Manager (background / autostart)", "com.iqoo.secure",
+         r"^imanager$|iqoo.*secure|pmsecure"),
         ("Permission manager (background start)", "com.vivo.permissionmanager",
          r"permissionmanager|permission.*manager"),
-        ("vivo power / freeze management", "", r"vivo.*(power|freez|guard|battery)|powerkeeper"),
+        ("vivo power manager / power insight", "",
+         r"^(powereffectmanager|powerinsightengine|powerkeeper|vivo.*power)$"),
+        ("Super power save", "", r"^superpowersave$"),
+        ("vivo cleaner / background guard", "", r"^(cleanspeed|vivo.*clean|clean.*vivo)$"),
     ],
     "hios": [
         ("Phone Master (cleaner, freezer)", "com.transsion.phonemaster", r"phonemaster"),

@@ -10,7 +10,9 @@ OUT = os.path.join(HERE, "..", "data", "findings.jsonl")
 
 def main():
     sel = json.load(open(SEL))
-    jobs = [(d, f["id"]) for f in sel for d in f["devices"]]
+    only = sys.argv[1:] or None
+    jobs = [(d, f["id"]) for f in sel for d in f["devices"]
+            if not only or f["id"] in only]
     done = set()
     if os.path.exists(OUT):
         for line in open(OUT):

@@ -4,7 +4,7 @@ hyperos,Xiaomi / Redmi / POCO,MIUI / HyperOS,8,55,"high:2, low:2, mid:2, untiere
 oneui,Samsung,One UI,6,22,"high:2, low:2, mid:2","15, 16"
 magicos,Honor,MagicOS,2,6,mid:2,16
 emui,Huawei,EMUI / HarmonyOS,2,10,untiered:2,12
-funtouch,vivo / iQOO,Funtouch OS / OriginOS,3,6,high:3,"14, 16"
+funtouch,vivo / iQOO,Funtouch OS / OriginOS,3,17,high:3,"14, 16"
 hios,Tecno / Infinix / itel,HiOS / XOS / itel OS,5,16,low:5,"13, 14"
 zenui,ASUS,ZenUI / ROG UI,6,30,"high:2, low:2, mid:2","13, 14, 15, 16"
 flyme,Meizu,Flyme,4,23,"high:2, low:2","14, 15"

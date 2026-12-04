@@ -6,7 +6,7 @@ logic — the freezer in `system_server`, the vendor app that restricts autostar
 the thermal/power daemon — with a link to the dump each one was read from on
 [the Android Dumps archive](https://dumps.tadiphone.dev/).
 
-389 files across 119 dumps, 86 of them Android 13 or newer, covering 23 OEM families.
+400 files across 119 dumps, 86 of them Android 13 or newer, covering 23 OEM families.
 
 ## What is in each CSV
 
@@ -78,7 +78,7 @@ Consequences, which shape the data here:
 | [Samsung](csv/oneui.csv) | One UI | 6 | 22 | high:2, low:2, mid:2 | 15, 16 |
 | [Honor](csv/magicos.csv) | MagicOS | 2 | 6 | mid:2 | 16 |
 | [Huawei](csv/emui.csv) | EMUI / HarmonyOS | 2 | 10 | untiered:2 | 12 |
-| [vivo / iQOO](csv/funtouch.csv) | Funtouch OS / OriginOS | 3 | 6 | high:3 | 14, 16 |
+| [vivo / iQOO](csv/funtouch.csv) | Funtouch OS / OriginOS | 3 | 17 | high:3 | 14, 16 |
 | [Tecno / Infinix / itel](csv/hios.csv) | HiOS / XOS / itel OS | 5 | 16 | low:5 | 13, 14 |
 | [ASUS](csv/zenui.csv) | ZenUI / ROG UI | 6 | 30 | high:2, low:2, mid:2 | 13, 14, 15, 16 |
 | [Meizu](csv/flyme.csv) | Flyme | 4 | 23 | high:2, low:2 | 14, 15 |
