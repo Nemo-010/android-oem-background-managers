@@ -1,0 +1,495 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The source code provided herein is for optimizing power and performance of gaming software
+and certain applications (e.g. Sina Weibo, QQ) only and should not be used and/or included in
+any software that is unrelated to enhancing end-user experience. -->
+<WHITELIST>
+    <Package name="com.miHoYo.Yuanshen">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_EXP" param1="0"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_TIMES" param1="29"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="30">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FBT_GROUP_BY_LR_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ" param1="1600000"></data>
+                    <data cmd="PERF_RES_FPS_FBT_LIMIT_CFREQ_M" param1="1600000"></data>
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="18400000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="14400000"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FBT_GROUP_BY_LR_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SET_VVIP_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_M_BY_PID" param1="90"></data>
+                    <data cmd="PERF_RES_DRAM_CM_PASSIVE" param1="65699"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.miHoYo.GenshinImpact">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_EXP" param1="0"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_TIMES" param1="29"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FBT_GROUP_BY_LR_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SET_VVIP_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_M_BY_PID" param1="90"></data>
+                    <data cmd="PERF_RES_DRAM_CM_PASSIVE" param1="65699"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.miHoYo.yuanshencb">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FBT_GROUP_BY_LR_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SET_VVIP_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_M_BY_PID" param1="90"></data>
+                    <data cmd="PERF_RES_DRAM_CM_PASSIVE" param1="65699"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.miHoYo.enterprise.HK4E">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.miHoYo.hkrpg">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_PTIME" param1="5"></data>
+                    <data cmd="PERF_RES_FRS_OT_PTIME" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_DRAM_CM_PASSIVE" param1="1024"></data>
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_MEM_RENAMING_OPTIMIZATION" param1="0"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FPSGO_POWERRL_ENABLE_BY_PID" param1="0"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_DRAM_OPP_FLOOR" param1="6"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_M_BY_PID" param1="80"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.HoYoverse.hkrpgoversea">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_PTIME" param1="5"></data>
+                    <data cmd="PERF_RES_FRS_OT_PTIME" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FPSGO_POWERRL_ENABLE_BY_PID" param1="0"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.tencent.tmgp.pubgmhd">
+        <Activity name="Common">
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_OTHER_BY_PID" param1="50"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="90">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_GAME_ENGINE_COOLER_ENABLE" param1="1"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_GAME_ENGINE_COOLER_ENABLE" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_M_BY_PID" param1="85"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="144">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_GAME_ENGINE_COOLER_ENABLE" param1="1"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.tencent.tmgp.projectg">
+        <Activity name="Common">
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_OTHER_BY_PID" param1="50"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="90">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_GAME_ENGINE_COOLER_ENABLE" param1="1"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_GAME_ENGINE_COOLER_ENABLE" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_M_BY_PID" param1="85"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="144">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_GAME_ENGINE_COOLER_ENABLE" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_QUOTA_DIFF_CLAMP_MIN_BY_PID" param1="-50"></data>
+                    <data cmd="PERF_RES_FPS_FBT_EXPECTED_FPS_MARGIN_BY_PID" param1="-5"></data>
+                    <data cmd="PERF_RES_FPS_FBT_RESCUE_F" param1="0"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.vng.pubgmobile">
+        <Activity name="Common">
+            <FPS value="90">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.rekoo.pubgm">
+        <Activity name="Common">
+            <FPS value="90">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.pubg.imobile">
+        <Activity name="Common">
+            <FPS value="90">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.pubg.krmobile">
+        <Activity name="Common">
+            <FPS value="90">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.tencent.ig">
+        <Activity name="Common">
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_OTHER_BY_PID" param1="50"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="90">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.tencent.tmgp.sgame">
+        <Activity name="Common">
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SET_VVIP_BY_PID" param1="1"></data>
+                </WINDOW>
+                <WINDOW mode="Multi">
+                    <data cmd="PERF_RES_FPS_FBT_BOOST_AFFINITY_BY_PID" param1="6"></data>
+                    <data cmd="PERF_RES_FPS_FBT_CPUMASK_HEAVY_BY_PID" param1="240"></data>
+                    <data cmd="PERF_RES_FPS_FBT_CPUMASK_SECOND_BY_PID" param1="127"></data>
+                    <data cmd="PERF_RES_FPS_FBT_CPUMASK_OTHERS_BY_PID" param1="127"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.tencent.tmgp.sgamece">
+        <Activity name="Common">
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.levelinfinite.sgameGlobal">
+        <Activity name="Common">
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.levelinfinite.sgameGlobal.midaspay">
+        <Activity name="Common">
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.miHoYo.Nap">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SET_L3_CACHE_CT_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_EXP" param1="0"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_TIMES" param1="29"></data>
+                    <data cmd="PERF_RES_DRAM_CM_MGR_PERF_THD" param1="2000"></data>
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEPARATE_PCT_M_BY_PID" param1="90"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SET_VVIP_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_DRAM_CM_PASSIVE" param1="65699"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.kurogame.mingchao">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_FBT_BOOST_AFFINITY_BY_PID" param1="4"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SECOND_NUM_BY_PID" param1="2"></data>
+                    <data cmd="PERF_RES_FPS_FBT_GROUP_BY_LR_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEP_LOADING_CTRL_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_LOAD_CTRL_TH_BY_PID" param1="50"></data>
+                    <data cmd="PERF_RES_FPS_FBT_QUOTA_DIFF_CLAMP_MIN_BY_PID" param1="-70"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.kurogame.wutheringwaves.global">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_FPS_FBT_BOOST_AFFINITY_BY_PID" param1="4"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SECOND_NUM_BY_PID" param1="2"></data>
+                    <data cmd="PERF_RES_FPS_FBT_GROUP_BY_LR_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SEP_LOADING_CTRL_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_LOAD_CTRL_TH_BY_PID" param1="50"></data>
+                    <data cmd="PERF_RES_FPS_FBT_QUOTA_DIFF_CLAMP_MIN_BY_PID" param1="-70"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.tencent.jkchess">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+            <FPS value="120">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.netease.nshm">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="43900"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="3"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.papegames.infinitynikki">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FRS_TARGET_TEMP" param1="45500"></data>
+                    <data cmd="PERF_RES_THERMAL_POLICY" param1="1"></data>
+                    <data cmd="PERF_RES_FRS_TZ_INDEX" param1="55"></data>
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="20400000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="12400000"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.rovio.BadPiggies">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FBT_TUNEPOINT_ML_TH_BY_PID" param1="5"></data>
+                </WINDOW>
+            </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.epicgames.fortnite">
+        <Activity name="Common">
+            <FPS value="Common">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_FPS_FBT_SET_VVIP_BY_PID" param1="1"></data>
+                    <data cmd="PERF_RES_FPS_FBT_SECOND_NUM_BY_PID" param1="2"></data>
+                </WINDOW>
+           </FPS>
+        </Activity>
+    </Package>
+    <Package name="com.mtk.gamesample01">
+        <Activity name="Common">
+            <FPS value="60">
+                <WINDOW mode="Common">
+                    <data cmd="PERF_RES_DISP_SF_DUR_60" param1="16600000"></data>
+                    <data cmd="PERF_RES_DISP_APP_DUR_60" param1="16600000"></data>
+                </WINDOW>
+           </FPS>
+        </Activity>
+    </Package>
+</WHITELIST>

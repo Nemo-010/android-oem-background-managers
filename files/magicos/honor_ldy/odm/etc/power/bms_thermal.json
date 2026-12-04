@@ -1,0 +1,102 @@
+{
+    "version": "1.0.0",
+    "delay" : 10,
+    "schedule_time" : 10,
+    "sensor" : {
+        "name": "ap_ntc",
+        "accuracy": 1
+    },
+    "temp_level" : {
+        "comments" : "low_threshold, high_threshold, hysteresis_value, unit is millicentigrade",
+        "table" : [
+            [23000, 29000, 2000],
+            [29000, 31000, 1000],
+            [31000, 33000, 1000],
+            [33000, 35000, 1000],
+            [35000, 37000, 1000],
+            [37000, 39000, 1000],
+            [39000, 41000, 1000],
+            [41000, 43000, 2000],
+            [43000, 46000, 2000],
+	        [48000, 99000, 2000]
+        ]
+    },
+    "current_limit" : {
+        "comments" : "scale1, scale2, scale3, scale4, scale5",
+        "wcurrent_5v" : {
+            "channel" : 0,
+            "prefix" : "dcp 0#",
+            "limit" : [2000, 2000, 2000, 2000, 2000, 2000, 1600, 1200, 800, 500]
+        },
+        "wcurrent_9v" : {
+            "channel" : 0,
+            "prefix" : "dcp 1#",
+            "limit" : [1600, 1600, 1600, 1600, 1600, 1400, 1400, 1000, 700, 500]
+        },
+        "direct_charger" : {
+            "channel" : 1,
+            "prefix" : "lvc ",
+            "limit" : [5200, 4400, 3900, 3400, 2800, 2200, 2200, 2200, 2200, 1200]
+        },
+        "direct_charger_sc" : {
+            "channel" : 0,
+            "prefix" : "sc 0#",
+            "limit" : [14500, 7200, 6500, 6000, 5000, 4700, 4500, 4000, 2000, 2000]
+        },
+        "direct_charger_duo_sc" : {
+            "channel" : 0,
+            "prefix" : "sc 1#",
+            "limit" : [14500, 7200, 6500, 6000, 5000, 4700, 4500, 4000, 2000, 2000]
+        },
+        "direct_charger_hsc" : {
+            "channel" : 0,
+            "prefix" : "hsc 0#",
+            "limit" : [14500, 7200, 6500, 6000, 5000, 4700, 4500, 4000, 2000, 2000]
+        },
+        "direct_charger_duo_hsc" : {
+            "channel" : 0,
+            "prefix" : "hsc 1#",
+            "limit" : [14500, 7200, 6500, 6000, 5000, 4700, 4500, 4000, 2000, 2000]
+        },
+        "wlcurrent_5v" : {
+            "channel" : 0,
+            "prefix" : "dcp 2#",
+            "limit" : [1600, 1600, 1600, 1600, 1600, 1400, 1400, 1000, 700, 500]
+        },
+        "wlcurrent_9v" : {
+            "channel" : 0,
+            "prefix" : "dcp 3#",
+            "limit" : [1600, 1600, 1600, 1600, 1600, 1400, 1400, 1000, 700, 500]
+        },
+        "wlcurrent_sc" : {
+            "channel" : 0,
+            "prefix" : "wl_sc 0#",
+            "limit" : [1600, 1600, 1600, 1600, 1600, 1400, 1400, 1000, 700, 500]
+        }
+    },
+    "su_version": "1.0.0",
+    "su_delay" : 1,
+    "su_current_limit" : {
+        "comments" : "hota, normal",
+        "wcurrent_5v" : {
+            "channel" : 0,
+            "prefix" : "dcp 0#",
+            "limit" : [900, 1300]
+        },
+        "wcurrent_9v" : {
+            "channel" : 0,
+            "prefix" : "dcp 1#",
+            "limit": [900, 1300]
+        },
+        "direct_charger" : {
+            "channel" : 1,
+            "prefix" : "lvc ",
+            "limit": [1500, 1500]
+        },
+        "direct_charger_sc" : {
+            "channel" : 0,
+            "prefix" : "sc 0#",
+            "limit": [1500, 1500]
+        }
+    }
+}

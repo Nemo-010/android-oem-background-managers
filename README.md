@@ -142,6 +142,84 @@ so do not go looking for a `com.huawei.powergenie` directory that isn't there.
 side shows up as `system_ext/bin/thermald` (plus `qsguard` on OnePlus/OPPO
 builds) and the freeze side as `hans`.
 
+## Extracted files
+
+`files/` holds 119 real files (1,010,508 bytes) pulled out of the dumps —
+not paths, actual bytes. Each one is verified against the git blob SHA-1 the
+archive reports in its `ETag`, so a truncated transfer cannot pass as a complete
+file; `files/manifest.jsonl` carries the SHA-1, size, source URL and the dumps
+each file was seen on, and `files/INDEX.md` lists them with links.
+
+| family | extracted | what it is |
+| --- | --- | --- |
+| coloros | 8 | `ftm_power_config.sh`, `powerlog_manager.sh`, `subsys-power-plugin.jar`, `thermald`, `vendor.oplus.hardware.thermalmntcfg-V1.0-java.jar` |
+| emui | 6 | `bms_thermal.json`, `cgroups.json`, `power_formula_ddr5.txt`, `task_profiles.json` |
+| flyme | 6 | `poweronlog.sh`, `thermal.sh`, `unisoc_overlay_display_doze.apk`, `unisoc_overlay_power_cpuT750.apk`, `unisoc_overlay_power_cpuT765.apk`, `unisoc_overlay_power_qogirn6l.apk` |
+| funtouch | 3 | `cgroups.json`, `task_profiles.json` |
+| hios | 4 | `batterytempwarnforcamera.jar`, `lowbatterynotify.jar`, `screenfreezedetect.jar`, `tranaipowerlabservice.jar` |
+| hmdnokia | 5 | `unisoc_overlay_display_doze.apk`, `unisoc_overlay_power_cpuT606.apk`, `unisoc_overlay_power_cpuT616.apk`, `unisoc_overlay_power_qogirl6.apk`, `unisoc_res_overlay_power_qogirl6.apk` |
+| hyperos | 4 | `MiuiPowerInsightOverlay.apk`, `global-cleaner-empty.jar`, `poweroff_charger_log.sh` |
+| joyui | 2 | `dump_cpufreq.sh`, `dump_thermal.sh` |
+| magicos | 37 | `bms_thermal.json`, `cgroups.json`, `disable_thermal.conf`, `disable_thermal_temp.conf`, `nnapi_powerhal.json`, `power_app_cfg.xml` (+20 more) |
+| myos | 2 | `PowerSaveMode.apk`, `getbatterystatus.sh` |
+| myux | 8 | `MotoSettingsPowerBottomOverlay.apk`, `MotoSettingsProviderOverlayBatteryCareRetin.apk`, `batterycare-rro-motobatterycare.apk`, `framework-rro-motobatterycare.apk`, `poweronlog.sh` |
+| oneui | 4 | `com.sec.android.sdhmssdk.framework-v1.jar` |
+| pixel | 4 | `PixelBatteryHealthOverlay.apk`, `PixelBatteryLotXOverlay.apk` |
+| sony | 13 | `DisplayBooster-Pdx223.apk`, `DisplayBooster-Pdx256.apk`, `DisplayBooster-Pdx267.apk`, `PowerSaveMode.apk`, `PowerSaveModule-PDX267-Overlay.apk`, `StaminaMode-TouchBoost-Overlay.apk` (+4 more) |
+| tclui | 6 | `cgroups.json`, `powerhint.xml`, `task_profiles.json`, `thermal-engine.conf` |
+| zenui | 5 | `BLPower.sh`, `WifiSARPower.sh`, `battery_activate_date_restore.sh` |
+| zui | 2 | `batterylog.sh`, `clean_aplog.sh` |
+
+Some of what is here is exactly the thing worth reading: Honor's `thermal_policy_*.conf`
+and `power_app_cfg.xml` tables, `task_profiles.json` and `cgroups.json` (the
+cgroup profiles AOSP's `CachedAppOptimizer` freezes processes into), Sony's
+`com.sonymobile.thermal_engine.jar` and `sysmonservice.thermal_impl.jar`,
+Samsung's `com.sec.android.sdhmssdk.framework-v1.jar` (Device Health Manager),
+Transsion's `screenfreezedetect.jar` and `tranaipowerlabservice.jar`, ColorOS's
+`thermald`, `subsys-power-plugin.jar` and `thermalmntcfg` jar, and working
+`PowerSaveMode.apk`s from Sony, nubia and others.
+
+### What could not be extracted, and why
+
+The archive truncates every response. Measured on 2026-12-04, against
+`dumps.tadiphone.dev` directly:
+
+| attempt | bytes delivered | file wanted |
+| --- | --- | --- |
+| `GET` plain view, `system_ext/bin/hans` | 24 227 | 35 264 |
+| `GET` plain view, Samsung `services.jar` | 24 216 | 24 615 992 |
+| `POST` `git-upload-pack`, same blob | 10 916 | 35 264 (pack) |
+| `git clone --single-branch` of one dump | 172 032 then stall | whole repo |
+
+and it does not move for: a browser User-Agent, an 8 MB socket receive buffer,
+HTTP/1.0 vs 1.1 vs 2, TLS 1.2 vs 1.3, `Range` requests (ignored — the server
+answers `200` from byte zero), a cache-busting query string, a forged
+`X-Forwarded-For`, a reduced TCP MSS, `side-band-64k`, `no-progress`, git
+protocol v2, or fetching through two independent third-party proxies (one of
+which returned 24 196 bytes — the same cut, from its own network). The value is
+deterministic per request shape and repeats exactly on every retry.
+
+So `oplus-services.jar` (20 MB, the Hans freezer), `services.jar` (24 MB,
+Freecess / CachedAppOptimizer), `PowerKeeper.apk`, `Athena.apk`, `HnIAware.apk`
+and the rest of the multi-megabyte components cannot be pulled here. Only files
+that fit under the cut arrive whole, which is what `files/` contains.
+
+### Getting the rest
+
+`tools/fetch_components.py` is the same verified fetch pointed at the CSVs, so it
+can be run wherever the archive is not cut short:
+
+```sh
+python3 tools/fetch_components.py --family coloros        # one per component
+python3 tools/fetch_components.py --component "Hans freezer"
+python3 tools/fetch_components.py --family oneui --max-size 25000000 --all
+```
+
+It prints `CUT <family> <size> <path> — truncated at N of M` for anything the
+host cut, and saves only bytes whose SHA-1 matches. If those lines still say
+`truncated at 24216 of 24615992` on another network, the cut is at the origin
+and the file is not obtainable over HTTP at all.
+
 ## Re-running
 
 ```sh
@@ -156,6 +234,10 @@ python3 tools/coverage.py            # coverage.csv
 python3 tools/make_readme.py         # README tables
 python3 tools/make_readme_components.py
 python3 tools/verify.py 30           # re-check rows against the archive
+python3 tools/harvest_files.py       # extract component files (verified)
+python3 tools/harvest_configs.py     # extract power/thermal configs
+python3 tools/organize.py            # lay files/ out and write INDEX.md
+python3 tools/fetch_components.py --family coloros   # fetch + verify
 python3 tools/find_component.py PowerGenie honor huawei   # is it in any dump?
 ```
 
