@@ -1,0 +1,24 @@
+family,oem,skin,devices,files,tiers,android
+coloros,OPPO / OnePlus / Realme,ColorOS / OxygenOS / Realme UI,7,40,"high:2, low:2, mid:2, untiered:1","15, 16, 17"
+hyperos,Xiaomi / Redmi / POCO,MIUI / HyperOS,8,55,"high:2, low:2, mid:2, untiered:2","14, 15, 17"
+oneui,Samsung,One UI,6,22,"high:2, low:2, mid:2","15, 16"
+magicos,Honor,MagicOS,2,6,mid:2,16
+emui,Huawei,EMUI / HarmonyOS,2,10,untiered:2,12
+funtouch,vivo / iQOO,Funtouch OS / OriginOS,3,6,high:3,"14, 16"
+hios,Tecno / Infinix / itel,HiOS / XOS / itel OS,5,16,low:5,"13, 14"
+zenui,ASUS,ZenUI / ROG UI,6,30,"high:2, low:2, mid:2","13, 14, 15, 16"
+flyme,Meizu,Flyme,4,23,"high:2, low:2","14, 15"
+myux,Motorola,My UX,6,17,"high:2, low:2, mid:2","16, 17, 18, 9"
+zui,Lenovo,ZUI,6,21,"high:2, low:2, mid:2","13, 14, 17"
+myos,nubia / RedMagic,MyOS / RedMagic OS,4,12,"high:2, mid:2","13, 14, 15"
+zte,ZTE,MyOS,2,6,untiered:2,12
+hmdnokia,HMD / Nokia,near-AOSP,4,11,"low:2, mid:2",15
+sony,Sony,near-AOSP,6,12,"high:2, low:2, mid:2","13, 14, 15, 16"
+nothing,Nothing,Nothing OS,5,5,"high:2, low:1, mid:2","15, 16, 17"
+pixel,Google Pixel,Pixel / AOSP,4,8,"high:2, mid:2","16, 17"
+lgux,LG,LG UX,3,6,"high:2, mid:1",13
+fairphone,Fairphone,near-AOSP,3,8,"low:1, mid:2","13, 14, 16"
+joyui,Black Shark,JOYUI,2,9,untiered:2,"11, 12"
+tclui,TCL,TCL UI,2,4,untiered:2,11
+aosp,AOSP reference,AOSP,1,2,untiered:1,13
+others,long-tail OEMs,vendor Android forks,28,60,"low:5, untiered:23","10, 11, 12, 13, 14, 15, 8, 9, ?"
